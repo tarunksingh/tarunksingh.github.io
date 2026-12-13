@@ -1,6 +1,6 @@
 # WealthLedger: Budget & Cash Privacy Policy
 
-**Effective date: November 13, 2026**
+**Effective date: December 13, 2026**
 
 > **Publication checklist:** Replace every bracketed placeholder in this document with accurate information before publishing it or submitting it to Google Play. This draft describes the current Android app and is not legal advice.
 
@@ -8,21 +8,18 @@ This Privacy Policy explains how **[developer or legal entity name]** ("WealthLe
 
 ## Information we handle
 
-Depending on how you use the app, WealthLedger: Budget & Cash may store or process:
+WealthLedger: Budget & Cash stores the following information locally on your device:
 
-- **Account information:** Your Google account identifier, name, email address, and profile information made available during Google Sign-In.
 - **Financial information you enter:** Budgets, income and savings goals, expenses, dates, categories, payment-method labels, notes, recurring expenses, yearly expenses, investments, cash flows, currency preferences, and any account number or receipt URL you choose to enter. Do not enter passwords, full payment-card details, or other credentials.
-- **App preferences and app data:** Your WealthLedger records and preferences are stored on your device by the app. If you sign in, the app synchronizes app data with its Firebase/Cloud Firestore service.
-- **Technical and service information:** Google and Firebase may process information such as IP address, device or app details, and service logs as part of authentication, cloud storage, security, and service operation. See the providers' privacy policies for details.
+- **App preferences and app data:** Your profile name, records, theme, and preferences are stored on your device by the app. The app does not upload or synchronize them to a cloud service.
 
-WealthLedger: Budget & Cash requests internet and network-state access to support sign-in and cloud synchronization, and vibration access for app feedback. The app does not request access to your contacts, camera, microphone, or location.
+When an internet connection is available, the app may load the Inter font from Google Fonts. The app also uses vibration access for feedback. It does not request access to your contacts, camera, microphone, or location.
 
 ## How information is used
 
 We use information to:
 
-- Provide Google sign-in and associate your records with your account.
-- Save, retrieve, and synchronize your budgets and financial records.
+- Save and display your budgets and financial records locally.
 - Provide app features, including calculations and user-requested CSV or PDF exports.
 - Maintain, troubleshoot, and protect the app and its services.
 - Respond to privacy or support requests.
@@ -31,10 +28,7 @@ WealthLedger: Budget & Cash is a record-keeping and budgeting tool, not a bank, 
 
 ## Where information is stored and shared
 
-App data is stored locally on your device. When you use Google Sign-In, the app synchronizes financial records and account information with Firebase Authentication and Cloud Firestore, services provided by Google. Google processes information under its own terms and privacy practices:
-
-- [Google Privacy Policy](https://policies.google.com/privacy)
-- [Firebase Privacy and Security](https://firebase.google.com/support/privacy)
+App data remains on your device and is not uploaded to a cloud storage service. When online, Google Fonts may receive standard connection information to serve the font. See the [Google Privacy Policy](https://policies.google.com/privacy).
 
 The app also lets you export or share records as CSV or PDF. An export is initiated by you; if you share it with another app or person, that recipient handles it under their own practices.
 
@@ -42,17 +36,15 @@ We do not sell your personal information. We do not use WealthLedger: Budget & C
 
 ## Your choices and data deletion
 
-You can choose what information to enter and can use the app without signing in, but cloud synchronization requires sign-in.
+You choose what information to enter. The app does not provide account sign-in or cloud synchronization.
 
-Signing out ends the app's Firebase sign-in session; it does **not** delete the records stored on your device or records already synchronized to Firestore. Uninstalling the app or clearing its storage may remove local app data, but does not by itself delete cloud data. Device backup and restore behavior may also depend on Android and your device settings.
-
-The app may provide controls to delete certain financial records. At present, it does not provide an in-app control to delete your account and all associated cloud data. To request access to, correction of, or deletion of account or cloud data, contact **[privacy contact email]** from the email address associated with your account. We may ask you to verify your identity before acting. We will handle requests subject to applicable law and any retention needed for security, legal, or dispute-resolution purposes.
+You can edit or remove records in the app. Clearing the app's storage or uninstalling it removes locally stored app data. Android backup and restore behavior may also depend on your device settings.
 
 ## Retention and security
 
-We retain locally stored information until it is removed from your device and retain cloud information until it is deleted or a verified deletion request is processed, subject to applicable legal requirements. Google may retain service data under its own policies.
+Information remains on your device until you remove it or clear the app's storage. The app does not retain a copy on a cloud service.
 
-We use Firebase Authentication and Firestore security controls to protect cloud data. No method of storage or transmission is completely secure; please protect your device and Google account and avoid entering information you do not want stored.
+No method of storage is completely secure. Please protect your device and avoid entering information you do not want stored.
 
 ## Children's privacy
 
