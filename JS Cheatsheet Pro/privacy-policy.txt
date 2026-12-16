@@ -1,0 +1,146 @@
+Privacy Policy for JS Cheatsheet Pro
+Last Updated: March 19, 2026
+Effective Date: March 19, 2026
+
+IMPORTANT NOTICE
+This Privacy Policy describes how JS Cheatsheet Pro ("the App") collects, uses, and protects your information when you use our educational JavaScript learning application.
+
+PRIVACY POLICY FOR JS CHEATSHEET PRO
+
+DATA COLLECTION AND USAGE
+This app is designed with privacy in mind and minimizes data collection:
+
+Information We DO NOT Collect:
+- No personal identification information (name, email, phone, etc.)
+- No location data or GPS tracking
+- No contact information or address book access
+- No social media account information
+- No biometric data or device identifiers
+- No microphone or camera access
+
+Information We Collect Locally:
+- Learning progress and quiz scores
+- User preferences and app settings
+- Bookmarked topics and favorites
+- Local study history and notes
+- App usage statistics (stored locally only)
+
+LOCAL STORAGE
+All user data is stored locally on your device:
+- Quiz results and learning progress
+- Personalized settings and preferences
+- Bookmark and favorite topics
+- Study notes and highlights
+- Performance tracking data
+
+All locally stored data remains on your device and is never transmitted to our servers without your explicit consent.
+
+THIRD-PARTY SERVICES
+This app uses minimal third-party services:
+
+Analytics and Performance:
+- No Google Analytics or similar tracking services
+- No user behavior tracking across apps
+- No crash reporting with personal data
+- No performance monitoring services
+
+Advertising:
+- Currently NO advertising integrated
+- Future ad integration will be clearly disclosed
+- Any future ads will be contextually appropriate
+- No behavioral advertising or user profiling
+
+Development Frameworks:
+- Ionic Framework: For cross-platform development
+- Angular: For application framework
+- No data collection from development frameworks
+
+CHILDREN'S PRIVACY
+This app is suitable for all ages including minors:
+- No collection of personal information from children under 13
+- No behavioral advertising targeting minors
+- Age-appropriate educational content only
+- COPPA (Children's Online Privacy Protection Act) compliant
+
+DATA SECURITY
+We implement appropriate security measures:
+- All data stored locally on device
+- No server storage of personal information
+- Regular security updates and patches
+- Secure coding practices throughout development
+- No transmission of sensitive data to external servers
+
+DATA RETENTION
+- User data is retained until app is uninstalled
+- Users can clear all data through app settings
+- No automatic data backup to cloud services
+- Local data management fully under user control
+
+USER RIGHTS AND CONTROLS
+You have complete control over your data:
+- Access all stored data through app settings
+- Export your learning progress and bookmarks
+- Delete all app data with one tap
+- Opt-out of any future data collection
+- Control app permissions through device settings
+
+INTERNET USAGE
+This app may use internet for:
+- Future content updates and improvements
+- Bug fixes and performance enhancements
+- Optional cloud backup features (user-controlled)
+- Community features (if implemented in future)
+
+No internet usage for data transmission without explicit user consent.
+
+CHANGES TO THIS PRIVACY POLICY
+We may update this privacy policy occasionally:
+- Changes will be posted in this document
+- Significant changes will be highlighted in the app
+- Last updated date will be modified
+- Users will be notified of material changes
+- No retroactive changes to data collection practices
+
+COMPLIANCE
+This privacy policy complies with:
+- GDPR (General Data Protection Regulation)
+- CCPA (California Consumer Privacy Act)
+- COPPA (Children's Online Privacy Protection Act)
+- Regional data protection laws
+
+CONTACT INFORMATION
+For privacy-related questions and concerns:
+
+Developer: Tarun Kumar Singh
+Email: mr.tksingh@gmail.com
+Privacy Questions: mr.tksingh@gmail.com
+Technical Support: mr.tksingh@gmail.com
+
+Response Time: We typically respond within 24-48 hours
+
+DATA PORTABILITY
+You can request:
+- Export of all your personal data
+- Deletion of your account and data
+- Information about data processing activities
+- Corrections to inaccurate data
+
+THIRD-PARTY LINKS
+The app may contain links to external resources:
+- Educational JavaScript documentation
+- Community forums and resources
+- Developer tools and references
+- These external sites have their own privacy policies
+
+OPEN SOURCE TRANSPARENCY
+This app is committed to transparency:
+- Source code available for review (where applicable)
+- Clear documentation of data practices
+- Regular privacy audits and assessments
+- Community feedback and contributions welcome
+
+ACKNOWLEDGMENT
+By using JS Cheatsheet Pro, you acknowledge that you have read, understood, and agree to this Privacy Policy.
+
+Thank you for trusting JS Cheatsheet Pro with your JavaScript learning journey!
+
