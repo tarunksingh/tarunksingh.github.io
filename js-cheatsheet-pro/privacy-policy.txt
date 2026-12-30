@@ -29,11 +29,14 @@ LOCAL STORAGE
 All user data is stored locally on your device:
 - Quiz results and learning progress
 - Personalized settings and preferences
+- Daily learning goal and appearance preference
+- Optional local study reminder schedule and time
 - Bookmark and favorite topics
 - Study notes and highlights
 - Performance tracking data
 
 All locally stored data remains on your device and is never transmitted to our servers without your explicit consent.
+Study reminders are scheduled locally on Android. Notification permission is requested only when you enable reminders, and reminders can be disabled in the app settings.
 
 THIRD-PARTY SERVICES
 This app uses minimal third-party services:
@@ -71,8 +74,8 @@ We implement appropriate security measures:
 - No transmission of sensitive data to external servers
 
 DATA RETENTION
-- User data is retained until app is uninstalled
-- Users can clear all data through app settings
+- Learning progress remains until reset or app uninstall
+- Bookmarks and app preferences remain until app storage is cleared in device settings or the app is uninstalled
 - No automatic data backup to cloud services
 - Local data management fully under user control
 
@@ -80,7 +83,7 @@ USER RIGHTS AND CONTROLS
 You have complete control over your data:
 - Access all stored data through app settings
 - Export your learning progress and bookmarks
-- Delete all app data with one tap
+- Reset learning progress in app settings or clear all app storage in device settings
 - Opt-out of any future data collection
 - Control app permissions through device settings
 
