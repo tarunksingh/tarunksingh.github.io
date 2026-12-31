@@ -1,0 +1,3019 @@
+{
+  "categories": [
+    {
+      "id": "nodejs-runtime",
+      "title": "Node.js Runtime and CLI",
+      "description": "Test your knowledge of Node.js Runtime and CLI",
+      "icon": "server-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-runtime-basics-1",
+          "question": "Which topic matches this Node.js Runtime and CLI description: Run JavaScript outside the browser with Node.js.",
+          "options": [
+            "The Node.js Runtime",
+            "Process and Environment",
+            "Build a CLI Tool",
+            "ES Modules"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Node.js Runtime: Node.js provides a JavaScript runtime built on V8 with server-side APIs. It exposes process, environment, filesystem, network, and operating-system capabilities."
+        },
+        {
+          "id": "nodejs-q-nodejs-runtime-basics-2",
+          "question": "Choose the Node.js Runtime and CLI topic described as: Run JavaScript outside the browser with Node.js.",
+          "options": [
+            "Process and Environment",
+            "Build a CLI Tool",
+            "ES Modules",
+            "The Node.js Runtime"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The Node.js Runtime: Node.js provides a JavaScript runtime built on V8 with server-side APIs. It exposes process, environment, filesystem, network, and operating-system capabilities."
+        },
+        {
+          "id": "nodejs-q-nodejs-runtime-basics-3",
+          "question": "Identify the Node.js Runtime and CLI topic for: Run JavaScript outside the browser with Node.js.",
+          "options": [
+            "Build a CLI Tool",
+            "ES Modules",
+            "The Node.js Runtime",
+            "Process and Environment"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The Node.js Runtime: Node.js provides a JavaScript runtime built on V8 with server-side APIs. It exposes process, environment, filesystem, network, and operating-system capabilities."
+        },
+        {
+          "id": "nodejs-q-nodejs-runtime-basics-4",
+          "question": "Which learning topic best fits this Node.js Runtime and CLI description: Run JavaScript outside the browser with Node.js.",
+          "options": [
+            "ES Modules",
+            "The Node.js Runtime",
+            "Process and Environment",
+            "Build a CLI Tool"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Node.js Runtime: Node.js provides a JavaScript runtime built on V8 with server-side APIs. It exposes process, environment, filesystem, network, and operating-system capabilities."
+        },
+        {
+          "id": "nodejs-q-nodejs-process-1",
+          "question": "Which topic matches this Node.js Runtime and CLI description: Read arguments, environment variables, exit codes, and process state.",
+          "options": [
+            "Process and Environment",
+            "ES Modules",
+            "CommonJS",
+            "npm and package.json"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Process and Environment: process.argv contains command-line arguments, process.env contains environment configuration, and process.exitCode controls the final process exit status."
+        },
+        {
+          "id": "nodejs-q-nodejs-process-2",
+          "question": "Choose the Node.js Runtime and CLI topic described as: Read arguments, environment variables, exit codes, and process state.",
+          "options": [
+            "ES Modules",
+            "CommonJS",
+            "npm and package.json",
+            "Process and Environment"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Process and Environment: process.argv contains command-line arguments, process.env contains environment configuration, and process.exitCode controls the final process exit status."
+        },
+        {
+          "id": "nodejs-q-nodejs-process-3",
+          "question": "Identify the Node.js Runtime and CLI topic for: Read arguments, environment variables, exit codes, and process state.",
+          "options": [
+            "CommonJS",
+            "npm and package.json",
+            "Process and Environment",
+            "ES Modules"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Process and Environment: process.argv contains command-line arguments, process.env contains environment configuration, and process.exitCode controls the final process exit status."
+        },
+        {
+          "id": "nodejs-q-nodejs-process-4",
+          "question": "Which learning topic best fits this Node.js Runtime and CLI description: Read arguments, environment variables, exit codes, and process state.",
+          "options": [
+            "npm and package.json",
+            "Process and Environment",
+            "ES Modules",
+            "CommonJS"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Process and Environment: process.argv contains command-line arguments, process.env contains environment configuration, and process.exitCode controls the final process exit status."
+        },
+        {
+          "id": "nodejs-q-nodejs-cli-1",
+          "question": "Which topic matches this Node.js Runtime and CLI description: Create command-line tools with arguments and standard I/O.",
+          "options": [
+            "Build a CLI Tool",
+            "npm and package.json",
+            "Package Exports and Resolution",
+            "Promises and async/await"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Build a CLI Tool: A Node.js CLI can read stdin, write stdout/stderr, parse arguments, and use package.json bin metadata for global or local command installation."
+        },
+        {
+          "id": "nodejs-q-nodejs-cli-2",
+          "question": "Choose the Node.js Runtime and CLI topic described as: Create command-line tools with arguments and standard I/O.",
+          "options": [
+            "npm and package.json",
+            "Package Exports and Resolution",
+            "Promises and async/await",
+            "Build a CLI Tool"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Build a CLI Tool: A Node.js CLI can read stdin, write stdout/stderr, parse arguments, and use package.json bin metadata for global or local command installation."
+        },
+        {
+          "id": "nodejs-q-nodejs-cli-3",
+          "question": "Identify the Node.js Runtime and CLI topic for: Create command-line tools with arguments and standard I/O.",
+          "options": [
+            "Package Exports and Resolution",
+            "Promises and async/await",
+            "Build a CLI Tool",
+            "npm and package.json"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Build a CLI Tool: A Node.js CLI can read stdin, write stdout/stderr, parse arguments, and use package.json bin metadata for global or local command installation."
+        },
+        {
+          "id": "nodejs-q-nodejs-cli-4",
+          "question": "Which learning topic best fits this Node.js Runtime and CLI description: Create command-line tools with arguments and standard I/O.",
+          "options": [
+            "Promises and async/await",
+            "Build a CLI Tool",
+            "npm and package.json",
+            "Package Exports and Resolution"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Build a CLI Tool: A Node.js CLI can read stdin, write stdout/stderr, parse arguments, and use package.json bin metadata for global or local command installation."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-modules",
+      "title": "Modules and Packages",
+      "description": "Test your knowledge of Modules and Packages",
+      "icon": "library-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-es-modules-1",
+          "question": "Which topic matches this Modules and Packages description: Use import and export for modern Node.js modules.",
+          "options": [
+            "ES Modules",
+            "CommonJS",
+            "npm and package.json",
+            "Package Exports and Resolution"
+          ],
+          "correctAnswer": 0,
+          "explanation": "ES Modules: ES modules are the standard module system. Node.js treats .js files as ES modules when package.json has type: module or when a file uses .mjs."
+        },
+        {
+          "id": "nodejs-q-nodejs-es-modules-2",
+          "question": "Choose the Modules and Packages topic described as: Use import and export for modern Node.js modules.",
+          "options": [
+            "CommonJS",
+            "npm and package.json",
+            "Package Exports and Resolution",
+            "ES Modules"
+          ],
+          "correctAnswer": 3,
+          "explanation": "ES Modules: ES modules are the standard module system. Node.js treats .js files as ES modules when package.json has type: module or when a file uses .mjs."
+        },
+        {
+          "id": "nodejs-q-nodejs-es-modules-3",
+          "question": "Identify the Modules and Packages topic for: Use import and export for modern Node.js modules.",
+          "options": [
+            "npm and package.json",
+            "Package Exports and Resolution",
+            "ES Modules",
+            "CommonJS"
+          ],
+          "correctAnswer": 2,
+          "explanation": "ES Modules: ES modules are the standard module system. Node.js treats .js files as ES modules when package.json has type: module or when a file uses .mjs."
+        },
+        {
+          "id": "nodejs-q-nodejs-es-modules-4",
+          "question": "Which learning topic best fits this Modules and Packages description: Use import and export for modern Node.js modules.",
+          "options": [
+            "Package Exports and Resolution",
+            "ES Modules",
+            "CommonJS",
+            "npm and package.json"
+          ],
+          "correctAnswer": 1,
+          "explanation": "ES Modules: ES modules are the standard module system. Node.js treats .js files as ES modules when package.json has type: module or when a file uses .mjs."
+        },
+        {
+          "id": "nodejs-q-nodejs-commonjs-1",
+          "question": "Which topic matches this Modules and Packages description: Understand require, module.exports, and legacy packages.",
+          "options": [
+            "CommonJS",
+            "Package Exports and Resolution",
+            "Promises and async/await",
+            "Promise Concurrency"
+          ],
+          "correctAnswer": 0,
+          "explanation": "CommonJS: CommonJS uses require() and module.exports. It remains widely used by older packages and .cjs files."
+        },
+        {
+          "id": "nodejs-q-nodejs-commonjs-2",
+          "question": "Choose the Modules and Packages topic described as: Understand require, module.exports, and legacy packages.",
+          "options": [
+            "Package Exports and Resolution",
+            "Promises and async/await",
+            "Promise Concurrency",
+            "CommonJS"
+          ],
+          "correctAnswer": 3,
+          "explanation": "CommonJS: CommonJS uses require() and module.exports. It remains widely used by older packages and .cjs files."
+        },
+        {
+          "id": "nodejs-q-nodejs-commonjs-3",
+          "question": "Identify the Modules and Packages topic for: Understand require, module.exports, and legacy packages.",
+          "options": [
+            "Promises and async/await",
+            "Promise Concurrency",
+            "CommonJS",
+            "Package Exports and Resolution"
+          ],
+          "correctAnswer": 2,
+          "explanation": "CommonJS: CommonJS uses require() and module.exports. It remains widely used by older packages and .cjs files."
+        },
+        {
+          "id": "nodejs-q-nodejs-commonjs-4",
+          "question": "Which learning topic best fits this Modules and Packages description: Understand require, module.exports, and legacy packages.",
+          "options": [
+            "Promise Concurrency",
+            "CommonJS",
+            "Package Exports and Resolution",
+            "Promises and async/await"
+          ],
+          "correctAnswer": 1,
+          "explanation": "CommonJS: CommonJS uses require() and module.exports. It remains widely used by older packages and .cjs files."
+        },
+        {
+          "id": "nodejs-q-nodejs-npm-1",
+          "question": "Which topic matches this Modules and Packages description: Manage dependencies, scripts, engines, and package metadata.",
+          "options": [
+            "npm and package.json",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling"
+          ],
+          "correctAnswer": 0,
+          "explanation": "npm and package.json: package.json defines metadata, scripts, dependencies, engines, exports, and module type. npm lockfiles preserve reproducible dependency resolution."
+        },
+        {
+          "id": "nodejs-q-nodejs-npm-2",
+          "question": "Choose the Modules and Packages topic described as: Manage dependencies, scripts, engines, and package metadata.",
+          "options": [
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "npm and package.json"
+          ],
+          "correctAnswer": 3,
+          "explanation": "npm and package.json: package.json defines metadata, scripts, dependencies, engines, exports, and module type. npm lockfiles preserve reproducible dependency resolution."
+        },
+        {
+          "id": "nodejs-q-nodejs-npm-3",
+          "question": "Identify the Modules and Packages topic for: Manage dependencies, scripts, engines, and package metadata.",
+          "options": [
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "npm and package.json",
+            "Promise Concurrency"
+          ],
+          "correctAnswer": 2,
+          "explanation": "npm and package.json: package.json defines metadata, scripts, dependencies, engines, exports, and module type. npm lockfiles preserve reproducible dependency resolution."
+        },
+        {
+          "id": "nodejs-q-nodejs-npm-4",
+          "question": "Which learning topic best fits this Modules and Packages description: Manage dependencies, scripts, engines, and package metadata.",
+          "options": [
+            "Timers and Scheduling",
+            "npm and package.json",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "npm and package.json: package.json defines metadata, scripts, dependencies, engines, exports, and module type. npm lockfiles preserve reproducible dependency resolution."
+        },
+        {
+          "id": "nodejs-q-nodejs-package-exports-1",
+          "question": "Which topic matches this Modules and Packages description: Control package entry points and module resolution.",
+          "options": [
+            "Package Exports and Resolution",
+            "Timers and Scheduling",
+            "The Event Loop",
+            "EventEmitter"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Package Exports and Resolution: The exports field controls public package entry points. Node.js resolves bare imports through node_modules and honors package scopes and conditional exports."
+        },
+        {
+          "id": "nodejs-q-nodejs-package-exports-2",
+          "question": "Choose the Modules and Packages topic described as: Control package entry points and module resolution.",
+          "options": [
+            "Timers and Scheduling",
+            "The Event Loop",
+            "EventEmitter",
+            "Package Exports and Resolution"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Package Exports and Resolution: The exports field controls public package entry points. Node.js resolves bare imports through node_modules and honors package scopes and conditional exports."
+        },
+        {
+          "id": "nodejs-q-nodejs-package-exports-3",
+          "question": "Identify the Modules and Packages topic for: Control package entry points and module resolution.",
+          "options": [
+            "The Event Loop",
+            "EventEmitter",
+            "Package Exports and Resolution",
+            "Timers and Scheduling"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Package Exports and Resolution: The exports field controls public package entry points. Node.js resolves bare imports through node_modules and honors package scopes and conditional exports."
+        },
+        {
+          "id": "nodejs-q-nodejs-package-exports-4",
+          "question": "Which learning topic best fits this Modules and Packages description: Control package entry points and module resolution.",
+          "options": [
+            "EventEmitter",
+            "Package Exports and Resolution",
+            "Timers and Scheduling",
+            "The Event Loop"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Package Exports and Resolution: The exports field controls public package entry points. Node.js resolves bare imports through node_modules and honors package scopes and conditional exports."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-async",
+      "title": "Asynchronous JavaScript",
+      "description": "Test your knowledge of Asynchronous JavaScript",
+      "icon": "time-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-promises-1",
+          "question": "Which topic matches this Asynchronous JavaScript description: Write readable code around asynchronous operations.",
+          "options": [
+            "Promises and async/await",
+            "Package Exports and Resolution",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promises and async/await: Promises represent eventual completion or failure. async/await makes promise chains readable, while try/catch handles rejected operations."
+        },
+        {
+          "id": "nodejs-q-nodejs-promises-2",
+          "question": "Choose the Asynchronous JavaScript topic described as: Write readable code around asynchronous operations.",
+          "options": [
+            "Package Exports and Resolution",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Promises and async/await"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Promises and async/await: Promises represent eventual completion or failure. async/await makes promise chains readable, while try/catch handles rejected operations."
+        },
+        {
+          "id": "nodejs-q-nodejs-promises-3",
+          "question": "Identify the Asynchronous JavaScript topic for: Write readable code around asynchronous operations.",
+          "options": [
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Promises and async/await",
+            "Package Exports and Resolution"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Promises and async/await: Promises represent eventual completion or failure. async/await makes promise chains readable, while try/catch handles rejected operations."
+        },
+        {
+          "id": "nodejs-q-nodejs-promises-4",
+          "question": "Which learning topic best fits this Asynchronous JavaScript description: Write readable code around asynchronous operations.",
+          "options": [
+            "Callbacks and Error-First APIs",
+            "Promises and async/await",
+            "Package Exports and Resolution",
+            "Promise Concurrency"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Promises and async/await: Promises represent eventual completion or failure. async/await makes promise chains readable, while try/catch handles rejected operations."
+        },
+        {
+          "id": "nodejs-q-nodejs-promise-concurrency-1",
+          "question": "Which topic matches this Asynchronous JavaScript description: Run independent operations with Promise.all, allSettled, race, and any.",
+          "options": [
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "The Event Loop"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promise Concurrency: Promise.all rejects on the first failure, allSettled waits for every result, race settles with the first result, and any resolves with the first fulfilled result."
+        },
+        {
+          "id": "nodejs-q-nodejs-promise-concurrency-2",
+          "question": "Choose the Asynchronous JavaScript topic described as: Run independent operations with Promise.all, allSettled, race, and any.",
+          "options": [
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "The Event Loop",
+            "Promise Concurrency"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Promise Concurrency: Promise.all rejects on the first failure, allSettled waits for every result, race settles with the first result, and any resolves with the first fulfilled result."
+        },
+        {
+          "id": "nodejs-q-nodejs-promise-concurrency-3",
+          "question": "Identify the Asynchronous JavaScript topic for: Run independent operations with Promise.all, allSettled, race, and any.",
+          "options": [
+            "Timers and Scheduling",
+            "The Event Loop",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Promise Concurrency: Promise.all rejects on the first failure, allSettled waits for every result, race settles with the first result, and any resolves with the first fulfilled result."
+        },
+        {
+          "id": "nodejs-q-nodejs-promise-concurrency-4",
+          "question": "Which learning topic best fits this Asynchronous JavaScript description: Run independent operations with Promise.all, allSettled, race, and any.",
+          "options": [
+            "The Event Loop",
+            "Promise Concurrency",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Promise Concurrency: Promise.all rejects on the first failure, allSettled waits for every result, race settles with the first result, and any resolves with the first fulfilled result."
+        },
+        {
+          "id": "nodejs-q-nodejs-callbacks-1",
+          "question": "Which topic matches this Asynchronous JavaScript description: Understand callback APIs and Node.js error-first conventions.",
+          "options": [
+            "Callbacks and Error-First APIs",
+            "The Event Loop",
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Callbacks and Error-First APIs: Older Node.js APIs use callbacks with an error as the first argument. Modern code should prefer promises or promisify callback APIs."
+        },
+        {
+          "id": "nodejs-q-nodejs-callbacks-2",
+          "question": "Choose the Asynchronous JavaScript topic described as: Understand callback APIs and Node.js error-first conventions.",
+          "options": [
+            "The Event Loop",
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work",
+            "Callbacks and Error-First APIs"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Callbacks and Error-First APIs: Older Node.js APIs use callbacks with an error as the first argument. Modern code should prefer promises or promisify callback APIs."
+        },
+        {
+          "id": "nodejs-q-nodejs-callbacks-3",
+          "question": "Identify the Asynchronous JavaScript topic for: Understand callback APIs and Node.js error-first conventions.",
+          "options": [
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work",
+            "Callbacks and Error-First APIs",
+            "The Event Loop"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Callbacks and Error-First APIs: Older Node.js APIs use callbacks with an error as the first argument. Modern code should prefer promises or promisify callback APIs."
+        },
+        {
+          "id": "nodejs-q-nodejs-callbacks-4",
+          "question": "Which learning topic best fits this Asynchronous JavaScript description: Understand callback APIs and Node.js error-first conventions.",
+          "options": [
+            "Blocking vs Non-Blocking Work",
+            "Callbacks and Error-First APIs",
+            "The Event Loop",
+            "EventEmitter"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Callbacks and Error-First APIs: Older Node.js APIs use callbacks with an error as the first argument. Modern code should prefer promises or promisify callback APIs."
+        },
+        {
+          "id": "nodejs-q-nodejs-timers-1",
+          "question": "Which topic matches this Asynchronous JavaScript description: Use setTimeout, setInterval, immediate, and scheduling APIs.",
+          "options": [
+            "Timers and Scheduling",
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "Readable Streams"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Timers and Scheduling: Timers schedule callbacks. Clear timers to avoid leaks, use unref() for timers that should not keep a process alive, and prefer AbortSignal where supported."
+        },
+        {
+          "id": "nodejs-q-nodejs-timers-2",
+          "question": "Choose the Asynchronous JavaScript topic described as: Use setTimeout, setInterval, immediate, and scheduling APIs.",
+          "options": [
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "Readable Streams",
+            "Timers and Scheduling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Timers and Scheduling: Timers schedule callbacks. Clear timers to avoid leaks, use unref() for timers that should not keep a process alive, and prefer AbortSignal where supported."
+        },
+        {
+          "id": "nodejs-q-nodejs-timers-3",
+          "question": "Identify the Asynchronous JavaScript topic for: Use setTimeout, setInterval, immediate, and scheduling APIs.",
+          "options": [
+            "Buffers",
+            "Readable Streams",
+            "Timers and Scheduling",
+            "Blocking vs Non-Blocking Work"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Timers and Scheduling: Timers schedule callbacks. Clear timers to avoid leaks, use unref() for timers that should not keep a process alive, and prefer AbortSignal where supported."
+        },
+        {
+          "id": "nodejs-q-nodejs-timers-4",
+          "question": "Which learning topic best fits this Asynchronous JavaScript description: Use setTimeout, setInterval, immediate, and scheduling APIs.",
+          "options": [
+            "Readable Streams",
+            "Timers and Scheduling",
+            "Blocking vs Non-Blocking Work",
+            "Buffers"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Timers and Scheduling: Timers schedule callbacks. Clear timers to avoid leaks, use unref() for timers that should not keep a process alive, and prefer AbortSignal where supported."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-event-loop",
+      "title": "Event Loop and Events",
+      "description": "Test your knowledge of Event Loop and Events",
+      "icon": "git-branch-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-event-loop-basics-1",
+          "question": "Which topic matches this Event Loop and Events description: Understand phases, callbacks, microtasks, and non-blocking I/O.",
+          "options": [
+            "The Event Loop",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "EventEmitter"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Event Loop: The event loop coordinates asynchronous callbacks. Promise microtasks run after the current call stack, while I/O callbacks run in event-loop phases."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-loop-basics-2",
+          "question": "Choose the Event Loop and Events topic described as: Understand phases, callbacks, microtasks, and non-blocking I/O.",
+          "options": [
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling",
+            "EventEmitter",
+            "The Event Loop"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The Event Loop: The event loop coordinates asynchronous callbacks. Promise microtasks run after the current call stack, while I/O callbacks run in event-loop phases."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-loop-basics-3",
+          "question": "Identify the Event Loop and Events topic for: Understand phases, callbacks, microtasks, and non-blocking I/O.",
+          "options": [
+            "Timers and Scheduling",
+            "EventEmitter",
+            "The Event Loop",
+            "Callbacks and Error-First APIs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The Event Loop: The event loop coordinates asynchronous callbacks. Promise microtasks run after the current call stack, while I/O callbacks run in event-loop phases."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-loop-basics-4",
+          "question": "Which learning topic best fits this Event Loop and Events description: Understand phases, callbacks, microtasks, and non-blocking I/O.",
+          "options": [
+            "EventEmitter",
+            "The Event Loop",
+            "Callbacks and Error-First APIs",
+            "Timers and Scheduling"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Event Loop: The event loop coordinates asynchronous callbacks. Promise microtasks run after the current call stack, while I/O callbacks run in event-loop phases."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-emitter-1",
+          "question": "Which topic matches this Event Loop and Events description: Build publish/subscribe behavior with EventEmitter.",
+          "options": [
+            "EventEmitter",
+            "The Event Loop",
+            "Blocking vs Non-Blocking Work",
+            "Buffers"
+          ],
+          "correctAnswer": 0,
+          "explanation": "EventEmitter: EventEmitter supports named events and listeners. Use once() for one-time listeners and removeListener() to prevent memory leaks."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-emitter-2",
+          "question": "Choose the Event Loop and Events topic described as: Build publish/subscribe behavior with EventEmitter.",
+          "options": [
+            "The Event Loop",
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "EventEmitter"
+          ],
+          "correctAnswer": 3,
+          "explanation": "EventEmitter: EventEmitter supports named events and listeners. Use once() for one-time listeners and removeListener() to prevent memory leaks."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-emitter-3",
+          "question": "Identify the Event Loop and Events topic for: Build publish/subscribe behavior with EventEmitter.",
+          "options": [
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "EventEmitter",
+            "The Event Loop"
+          ],
+          "correctAnswer": 2,
+          "explanation": "EventEmitter: EventEmitter supports named events and listeners. Use once() for one-time listeners and removeListener() to prevent memory leaks."
+        },
+        {
+          "id": "nodejs-q-nodejs-event-emitter-4",
+          "question": "Which learning topic best fits this Event Loop and Events description: Build publish/subscribe behavior with EventEmitter.",
+          "options": [
+            "Buffers",
+            "EventEmitter",
+            "The Event Loop",
+            "Blocking vs Non-Blocking Work"
+          ],
+          "correctAnswer": 1,
+          "explanation": "EventEmitter: EventEmitter supports named events and listeners. Use once() for one-time listeners and removeListener() to prevent memory leaks."
+        },
+        {
+          "id": "nodejs-q-nodejs-blocking-1",
+          "question": "Which topic matches this Event Loop and Events description: Avoid blocking the event loop with CPU-heavy work.",
+          "options": [
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "Readable Streams",
+            "Writable Streams and pipeline"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Blocking vs Non-Blocking Work: Synchronous filesystem APIs and expensive calculations block the event loop. Use promise APIs, worker threads, or child processes for heavy work."
+        },
+        {
+          "id": "nodejs-q-nodejs-blocking-2",
+          "question": "Choose the Event Loop and Events topic described as: Avoid blocking the event loop with CPU-heavy work.",
+          "options": [
+            "Buffers",
+            "Readable Streams",
+            "Writable Streams and pipeline",
+            "Blocking vs Non-Blocking Work"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Blocking vs Non-Blocking Work: Synchronous filesystem APIs and expensive calculations block the event loop. Use promise APIs, worker threads, or child processes for heavy work."
+        },
+        {
+          "id": "nodejs-q-nodejs-blocking-3",
+          "question": "Identify the Event Loop and Events topic for: Avoid blocking the event loop with CPU-heavy work.",
+          "options": [
+            "Readable Streams",
+            "Writable Streams and pipeline",
+            "Blocking vs Non-Blocking Work",
+            "Buffers"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Blocking vs Non-Blocking Work: Synchronous filesystem APIs and expensive calculations block the event loop. Use promise APIs, worker threads, or child processes for heavy work."
+        },
+        {
+          "id": "nodejs-q-nodejs-blocking-4",
+          "question": "Which learning topic best fits this Event Loop and Events description: Avoid blocking the event loop with CPU-heavy work.",
+          "options": [
+            "Writable Streams and pipeline",
+            "Blocking vs Non-Blocking Work",
+            "Buffers",
+            "Readable Streams"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Blocking vs Non-Blocking Work: Synchronous filesystem APIs and expensive calculations block the event loop. Use promise APIs, worker threads, or child processes for heavy work."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-buffers-streams",
+      "title": "Buffers and Streams",
+      "description": "Test your knowledge of Buffers and Streams",
+      "icon": "water-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-buffers-1",
+          "question": "Which topic matches this Buffers and Streams description: Work with binary data and encodings.",
+          "options": [
+            "Buffers",
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work",
+            "Readable Streams"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Buffers: Buffer stores raw bytes outside the JavaScript heap. Use Buffer.from() for strings and Buffer.alloc() for fixed-size binary storage."
+        },
+        {
+          "id": "nodejs-q-nodejs-buffers-2",
+          "question": "Choose the Buffers and Streams topic described as: Work with binary data and encodings.",
+          "options": [
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work",
+            "Readable Streams",
+            "Buffers"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Buffers: Buffer stores raw bytes outside the JavaScript heap. Use Buffer.from() for strings and Buffer.alloc() for fixed-size binary storage."
+        },
+        {
+          "id": "nodejs-q-nodejs-buffers-3",
+          "question": "Identify the Buffers and Streams topic for: Work with binary data and encodings.",
+          "options": [
+            "Blocking vs Non-Blocking Work",
+            "Readable Streams",
+            "Buffers",
+            "EventEmitter"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Buffers: Buffer stores raw bytes outside the JavaScript heap. Use Buffer.from() for strings and Buffer.alloc() for fixed-size binary storage."
+        },
+        {
+          "id": "nodejs-q-nodejs-buffers-4",
+          "question": "Which learning topic best fits this Buffers and Streams description: Work with binary data and encodings.",
+          "options": [
+            "Readable Streams",
+            "Buffers",
+            "EventEmitter",
+            "Blocking vs Non-Blocking Work"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Buffers: Buffer stores raw bytes outside the JavaScript heap. Use Buffer.from() for strings and Buffer.alloc() for fixed-size binary storage."
+        },
+        {
+          "id": "nodejs-q-nodejs-readable-stream-1",
+          "question": "Which topic matches this Buffers and Streams description: Consume data incrementally with readable streams.",
+          "options": [
+            "Readable Streams",
+            "Buffers",
+            "Writable Streams and pipeline",
+            "Transform Streams"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Readable Streams: Readable streams emit chunks and can be consumed with async iteration. They are useful for large files, network responses, and generated data."
+        },
+        {
+          "id": "nodejs-q-nodejs-readable-stream-2",
+          "question": "Choose the Buffers and Streams topic described as: Consume data incrementally with readable streams.",
+          "options": [
+            "Buffers",
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Readable Streams"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Readable Streams: Readable streams emit chunks and can be consumed with async iteration. They are useful for large files, network responses, and generated data."
+        },
+        {
+          "id": "nodejs-q-nodejs-readable-stream-3",
+          "question": "Identify the Buffers and Streams topic for: Consume data incrementally with readable streams.",
+          "options": [
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Readable Streams",
+            "Buffers"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Readable Streams: Readable streams emit chunks and can be consumed with async iteration. They are useful for large files, network responses, and generated data."
+        },
+        {
+          "id": "nodejs-q-nodejs-readable-stream-4",
+          "question": "Which learning topic best fits this Buffers and Streams description: Consume data incrementally with readable streams.",
+          "options": [
+            "Transform Streams",
+            "Readable Streams",
+            "Buffers",
+            "Writable Streams and pipeline"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Readable Streams: Readable streams emit chunks and can be consumed with async iteration. They are useful for large files, network responses, and generated data."
+        },
+        {
+          "id": "nodejs-q-nodejs-writable-pipeline-1",
+          "question": "Which topic matches this Buffers and Streams description: Write streams safely and propagate errors.",
+          "options": [
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Read and Write Files",
+            "Path and URL Handling"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Writable Streams and pipeline: Writable streams receive chunks. pipeline() connects streams, forwards errors, destroys incomplete streams, and resolves when complete."
+        },
+        {
+          "id": "nodejs-q-nodejs-writable-pipeline-2",
+          "question": "Choose the Buffers and Streams topic described as: Write streams safely and propagate errors.",
+          "options": [
+            "Transform Streams",
+            "Read and Write Files",
+            "Path and URL Handling",
+            "Writable Streams and pipeline"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Writable Streams and pipeline: Writable streams receive chunks. pipeline() connects streams, forwards errors, destroys incomplete streams, and resolves when complete."
+        },
+        {
+          "id": "nodejs-q-nodejs-writable-pipeline-3",
+          "question": "Identify the Buffers and Streams topic for: Write streams safely and propagate errors.",
+          "options": [
+            "Read and Write Files",
+            "Path and URL Handling",
+            "Writable Streams and pipeline",
+            "Transform Streams"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Writable Streams and pipeline: Writable streams receive chunks. pipeline() connects streams, forwards errors, destroys incomplete streams, and resolves when complete."
+        },
+        {
+          "id": "nodejs-q-nodejs-writable-pipeline-4",
+          "question": "Which learning topic best fits this Buffers and Streams description: Write streams safely and propagate errors.",
+          "options": [
+            "Path and URL Handling",
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Read and Write Files"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Writable Streams and pipeline: Writable streams receive chunks. pipeline() connects streams, forwards errors, destroys incomplete streams, and resolves when complete."
+        },
+        {
+          "id": "nodejs-q-nodejs-transform-1",
+          "question": "Which topic matches this Buffers and Streams description: Transform chunks while data flows through a pipeline.",
+          "options": [
+            "Transform Streams",
+            "Path and URL Handling",
+            "Directories and File Watching",
+            "Create an HTTP Server"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Transform Streams: A Transform stream reads input chunks and writes transformed output. It is useful for compression, encoding, parsing, and filtering."
+        },
+        {
+          "id": "nodejs-q-nodejs-transform-2",
+          "question": "Choose the Buffers and Streams topic described as: Transform chunks while data flows through a pipeline.",
+          "options": [
+            "Path and URL Handling",
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Transform Streams"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Transform Streams: A Transform stream reads input chunks and writes transformed output. It is useful for compression, encoding, parsing, and filtering."
+        },
+        {
+          "id": "nodejs-q-nodejs-transform-3",
+          "question": "Identify the Buffers and Streams topic for: Transform chunks while data flows through a pipeline.",
+          "options": [
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Transform Streams",
+            "Path and URL Handling"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Transform Streams: A Transform stream reads input chunks and writes transformed output. It is useful for compression, encoding, parsing, and filtering."
+        },
+        {
+          "id": "nodejs-q-nodejs-transform-4",
+          "question": "Which learning topic best fits this Buffers and Streams description: Transform chunks while data flows through a pipeline.",
+          "options": [
+            "Create an HTTP Server",
+            "Transform Streams",
+            "Path and URL Handling",
+            "Directories and File Watching"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Transform Streams: A Transform stream reads input chunks and writes transformed output. It is useful for compression, encoding, parsing, and filtering."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-filesystem",
+      "title": "Filesystem and Paths",
+      "description": "Test your knowledge of Filesystem and Paths",
+      "icon": "folder-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-files-1",
+          "question": "Which topic matches this Filesystem and Paths description: Use promise-based filesystem APIs.",
+          "options": [
+            "Read and Write Files",
+            "Readable Streams",
+            "Writable Streams and pipeline",
+            "Transform Streams"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Read and Write Files: node:fs/promises provides promise-based file operations. Use encoding for text and Buffer for binary data."
+        },
+        {
+          "id": "nodejs-q-nodejs-files-2",
+          "question": "Choose the Filesystem and Paths topic described as: Use promise-based filesystem APIs.",
+          "options": [
+            "Readable Streams",
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Read and Write Files"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Read and Write Files: node:fs/promises provides promise-based file operations. Use encoding for text and Buffer for binary data."
+        },
+        {
+          "id": "nodejs-q-nodejs-files-3",
+          "question": "Identify the Filesystem and Paths topic for: Use promise-based filesystem APIs.",
+          "options": [
+            "Writable Streams and pipeline",
+            "Transform Streams",
+            "Read and Write Files",
+            "Readable Streams"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Read and Write Files: node:fs/promises provides promise-based file operations. Use encoding for text and Buffer for binary data."
+        },
+        {
+          "id": "nodejs-q-nodejs-files-4",
+          "question": "Which learning topic best fits this Filesystem and Paths description: Use promise-based filesystem APIs.",
+          "options": [
+            "Transform Streams",
+            "Read and Write Files",
+            "Readable Streams",
+            "Writable Streams and pipeline"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Read and Write Files: node:fs/promises provides promise-based file operations. Use encoding for text and Buffer for binary data."
+        },
+        {
+          "id": "nodejs-q-nodejs-path-1",
+          "question": "Which topic matches this Filesystem and Paths description: Build portable paths with node:path and file URLs.",
+          "options": [
+            "Path and URL Handling",
+            "Transform Streams",
+            "Read and Write Files",
+            "Directories and File Watching"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Path and URL Handling: node:path handles platform-specific path separators. Use import.meta.url and fileURLToPath() for paths relative to the current module."
+        },
+        {
+          "id": "nodejs-q-nodejs-path-2",
+          "question": "Choose the Filesystem and Paths topic described as: Build portable paths with node:path and file URLs.",
+          "options": [
+            "Transform Streams",
+            "Read and Write Files",
+            "Directories and File Watching",
+            "Path and URL Handling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Path and URL Handling: node:path handles platform-specific path separators. Use import.meta.url and fileURLToPath() for paths relative to the current module."
+        },
+        {
+          "id": "nodejs-q-nodejs-path-3",
+          "question": "Identify the Filesystem and Paths topic for: Build portable paths with node:path and file URLs.",
+          "options": [
+            "Read and Write Files",
+            "Directories and File Watching",
+            "Path and URL Handling",
+            "Transform Streams"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Path and URL Handling: node:path handles platform-specific path separators. Use import.meta.url and fileURLToPath() for paths relative to the current module."
+        },
+        {
+          "id": "nodejs-q-nodejs-path-4",
+          "question": "Which learning topic best fits this Filesystem and Paths description: Build portable paths with node:path and file URLs.",
+          "options": [
+            "Directories and File Watching",
+            "Path and URL Handling",
+            "Transform Streams",
+            "Read and Write Files"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Path and URL Handling: node:path handles platform-specific path separators. Use import.meta.url and fileURLToPath() for paths relative to the current module."
+        },
+        {
+          "id": "nodejs-q-nodejs-directories-1",
+          "question": "Which topic matches this Filesystem and Paths description: Create directories, traverse files, and watch changes.",
+          "options": [
+            "Directories and File Watching",
+            "Path and URL Handling",
+            "Create an HTTP Server",
+            "HTTP Clients and fetch"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Directories and File Watching: The filesystem APIs can create, remove, and scan directories. fs.watch and watch() observe file changes but have platform-specific behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-directories-2",
+          "question": "Choose the Filesystem and Paths topic described as: Create directories, traverse files, and watch changes.",
+          "options": [
+            "Path and URL Handling",
+            "Create an HTTP Server",
+            "HTTP Clients and fetch",
+            "Directories and File Watching"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Directories and File Watching: The filesystem APIs can create, remove, and scan directories. fs.watch and watch() observe file changes but have platform-specific behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-directories-3",
+          "question": "Identify the Filesystem and Paths topic for: Create directories, traverse files, and watch changes.",
+          "options": [
+            "Create an HTTP Server",
+            "HTTP Clients and fetch",
+            "Directories and File Watching",
+            "Path and URL Handling"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Directories and File Watching: The filesystem APIs can create, remove, and scan directories. fs.watch and watch() observe file changes but have platform-specific behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-directories-4",
+          "question": "Which learning topic best fits this Filesystem and Paths description: Create directories, traverse files, and watch changes.",
+          "options": [
+            "HTTP Clients and fetch",
+            "Directories and File Watching",
+            "Path and URL Handling",
+            "Create an HTTP Server"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Directories and File Watching: The filesystem APIs can create, remove, and scan directories. fs.watch and watch() observe file changes but have platform-specific behavior."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-http",
+      "title": "HTTP and Networking",
+      "description": "Test your knowledge of HTTP and Networking",
+      "icon": "globe-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-http-server-1",
+          "question": "Which topic matches this HTTP and Networking description: Respond to requests using Node's built-in HTTP server.",
+          "options": [
+            "Create an HTTP Server",
+            "Read and Write Files",
+            "Path and URL Handling",
+            "Directories and File Watching"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Create an HTTP Server: node:http creates a server from request and response objects. Set status, headers, and response body, then listen on a port."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-server-2",
+          "question": "Choose the HTTP and Networking topic described as: Respond to requests using Node's built-in HTTP server.",
+          "options": [
+            "Read and Write Files",
+            "Path and URL Handling",
+            "Directories and File Watching",
+            "Create an HTTP Server"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Create an HTTP Server: node:http creates a server from request and response objects. Set status, headers, and response body, then listen on a port."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-server-3",
+          "question": "Identify the HTTP and Networking topic for: Respond to requests using Node's built-in HTTP server.",
+          "options": [
+            "Path and URL Handling",
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Read and Write Files"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Create an HTTP Server: node:http creates a server from request and response objects. Set status, headers, and response body, then listen on a port."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-server-4",
+          "question": "Which learning topic best fits this HTTP and Networking description: Respond to requests using Node's built-in HTTP server.",
+          "options": [
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Read and Write Files",
+            "Path and URL Handling"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Create an HTTP Server: node:http creates a server from request and response objects. Set status, headers, and response body, then listen on a port."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-client-1",
+          "question": "Which topic matches this HTTP and Networking description: Make outbound requests with fetch or node:http.",
+          "options": [
+            "HTTP Clients and fetch",
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Routing and Request Parsing"
+          ],
+          "correctAnswer": 0,
+          "explanation": "HTTP Clients and fetch: Modern Node.js includes fetch. node:http and node:https provide lower-level control for requests, redirects, timeouts, and connection behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-client-2",
+          "question": "Choose the HTTP and Networking topic described as: Make outbound requests with fetch or node:http.",
+          "options": [
+            "Directories and File Watching",
+            "Create an HTTP Server",
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch"
+          ],
+          "correctAnswer": 3,
+          "explanation": "HTTP Clients and fetch: Modern Node.js includes fetch. node:http and node:https provide lower-level control for requests, redirects, timeouts, and connection behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-client-3",
+          "question": "Identify the HTTP and Networking topic for: Make outbound requests with fetch or node:http.",
+          "options": [
+            "Create an HTTP Server",
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch",
+            "Directories and File Watching"
+          ],
+          "correctAnswer": 2,
+          "explanation": "HTTP Clients and fetch: Modern Node.js includes fetch. node:http and node:https provide lower-level control for requests, redirects, timeouts, and connection behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-http-client-4",
+          "question": "Which learning topic best fits this HTTP and Networking description: Make outbound requests with fetch or node:http.",
+          "options": [
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch",
+            "Directories and File Watching",
+            "Create an HTTP Server"
+          ],
+          "correctAnswer": 1,
+          "explanation": "HTTP Clients and fetch: Modern Node.js includes fetch. node:http and node:https provide lower-level control for requests, redirects, timeouts, and connection behavior."
+        },
+        {
+          "id": "nodejs-q-nodejs-routing-1",
+          "question": "Which topic matches this HTTP and Networking description: Parse URLs, methods, headers, query parameters, and JSON bodies.",
+          "options": [
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch",
+            "TCP, UDP, and WebSockets",
+            "Express Application"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Routing and Request Parsing: A basic server should route by method and URL, parse query strings, validate content types, and safely read request bodies with size limits."
+        },
+        {
+          "id": "nodejs-q-nodejs-routing-2",
+          "question": "Choose the HTTP and Networking topic described as: Parse URLs, methods, headers, query parameters, and JSON bodies.",
+          "options": [
+            "HTTP Clients and fetch",
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Routing and Request Parsing"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Routing and Request Parsing: A basic server should route by method and URL, parse query strings, validate content types, and safely read request bodies with size limits."
+        },
+        {
+          "id": "nodejs-q-nodejs-routing-3",
+          "question": "Identify the HTTP and Networking topic for: Parse URLs, methods, headers, query parameters, and JSON bodies.",
+          "options": [
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Routing and Request Parsing: A basic server should route by method and URL, parse query strings, validate content types, and safely read request bodies with size limits."
+        },
+        {
+          "id": "nodejs-q-nodejs-routing-4",
+          "question": "Which learning topic best fits this HTTP and Networking description: Parse URLs, methods, headers, query parameters, and JSON bodies.",
+          "options": [
+            "Express Application",
+            "Routing and Request Parsing",
+            "HTTP Clients and fetch",
+            "TCP, UDP, and WebSockets"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Routing and Request Parsing: A basic server should route by method and URL, parse query strings, validate content types, and safely read request bodies with size limits."
+        },
+        {
+          "id": "nodejs-q-nodejs-sockets-1",
+          "question": "Which topic matches this HTTP and Networking description: Use low-level networking and real-time connections.",
+          "options": [
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware",
+            "Routers and Controllers"
+          ],
+          "correctAnswer": 0,
+          "explanation": "TCP, UDP, and WebSockets: node:net and node:dgram expose TCP/UDP sockets. WebSocket libraries provide full-duplex browser/server communication for real-time features."
+        },
+        {
+          "id": "nodejs-q-nodejs-sockets-2",
+          "question": "Choose the HTTP and Networking topic described as: Use low-level networking and real-time connections.",
+          "options": [
+            "Express Application",
+            "Middleware",
+            "Routers and Controllers",
+            "TCP, UDP, and WebSockets"
+          ],
+          "correctAnswer": 3,
+          "explanation": "TCP, UDP, and WebSockets: node:net and node:dgram expose TCP/UDP sockets. WebSocket libraries provide full-duplex browser/server communication for real-time features."
+        },
+        {
+          "id": "nodejs-q-nodejs-sockets-3",
+          "question": "Identify the HTTP and Networking topic for: Use low-level networking and real-time connections.",
+          "options": [
+            "Middleware",
+            "Routers and Controllers",
+            "TCP, UDP, and WebSockets",
+            "Express Application"
+          ],
+          "correctAnswer": 2,
+          "explanation": "TCP, UDP, and WebSockets: node:net and node:dgram expose TCP/UDP sockets. WebSocket libraries provide full-duplex browser/server communication for real-time features."
+        },
+        {
+          "id": "nodejs-q-nodejs-sockets-4",
+          "question": "Which learning topic best fits this HTTP and Networking description: Use low-level networking and real-time connections.",
+          "options": [
+            "Routers and Controllers",
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware"
+          ],
+          "correctAnswer": 1,
+          "explanation": "TCP, UDP, and WebSockets: node:net and node:dgram expose TCP/UDP sockets. WebSocket libraries provide full-duplex browser/server communication for real-time features."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-express",
+      "title": "Express.js",
+      "description": "Test your knowledge of Express.js",
+      "icon": "rocket-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-express-basics-1",
+          "question": "Which topic matches this Express.js description: Create an Express app, routes, and responses.",
+          "options": [
+            "Express Application",
+            "Create an HTTP Server",
+            "HTTP Clients and fetch",
+            "Routing and Request Parsing"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Express Application: Express provides routing, middleware, request/response helpers, and an extensible application model."
+        },
+        {
+          "id": "nodejs-q-nodejs-express-basics-2",
+          "question": "Choose the Express.js topic described as: Create an Express app, routes, and responses.",
+          "options": [
+            "Create an HTTP Server",
+            "HTTP Clients and fetch",
+            "Routing and Request Parsing",
+            "Express Application"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Express Application: Express provides routing, middleware, request/response helpers, and an extensible application model."
+        },
+        {
+          "id": "nodejs-q-nodejs-express-basics-3",
+          "question": "Identify the Express.js topic for: Create an Express app, routes, and responses.",
+          "options": [
+            "HTTP Clients and fetch",
+            "Routing and Request Parsing",
+            "Express Application",
+            "Create an HTTP Server"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Express Application: Express provides routing, middleware, request/response helpers, and an extensible application model."
+        },
+        {
+          "id": "nodejs-q-nodejs-express-basics-4",
+          "question": "Which learning topic best fits this Express.js description: Create an Express app, routes, and responses.",
+          "options": [
+            "Routing and Request Parsing",
+            "Express Application",
+            "Create an HTTP Server",
+            "HTTP Clients and fetch"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Express Application: Express provides routing, middleware, request/response helpers, and an extensible application model."
+        },
+        {
+          "id": "nodejs-q-nodejs-middleware-1",
+          "question": "Which topic matches this Express.js description: Compose request processing with middleware functions.",
+          "options": [
+            "Middleware",
+            "Routing and Request Parsing",
+            "TCP, UDP, and WebSockets",
+            "Express Application"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Middleware: Middleware receives req, res, and next. It can log requests, parse bodies, authenticate users, handle errors, or terminate a response."
+        },
+        {
+          "id": "nodejs-q-nodejs-middleware-2",
+          "question": "Choose the Express.js topic described as: Compose request processing with middleware functions.",
+          "options": [
+            "Routing and Request Parsing",
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Middleware: Middleware receives req, res, and next. It can log requests, parse bodies, authenticate users, handle errors, or terminate a response."
+        },
+        {
+          "id": "nodejs-q-nodejs-middleware-3",
+          "question": "Identify the Express.js topic for: Compose request processing with middleware functions.",
+          "options": [
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware",
+            "Routing and Request Parsing"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Middleware: Middleware receives req, res, and next. It can log requests, parse bodies, authenticate users, handle errors, or terminate a response."
+        },
+        {
+          "id": "nodejs-q-nodejs-middleware-4",
+          "question": "Which learning topic best fits this Express.js description: Compose request processing with middleware functions.",
+          "options": [
+            "Express Application",
+            "Middleware",
+            "Routing and Request Parsing",
+            "TCP, UDP, and WebSockets"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Middleware: Middleware receives req, res, and next. It can log requests, parse bodies, authenticate users, handle errors, or terminate a response."
+        },
+        {
+          "id": "nodejs-q-nodejs-router-1",
+          "question": "Which topic matches this Express.js description: Organize routes into modules and controllers.",
+          "options": [
+            "Routers and Controllers",
+            "Express Application",
+            "Middleware",
+            "Error Handling Middleware"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Routers and Controllers: Express Router isolates route groups. Controllers keep request handling logic separate from routing and domain services."
+        },
+        {
+          "id": "nodejs-q-nodejs-router-2",
+          "question": "Choose the Express.js topic described as: Organize routes into modules and controllers.",
+          "options": [
+            "Express Application",
+            "Middleware",
+            "Error Handling Middleware",
+            "Routers and Controllers"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Routers and Controllers: Express Router isolates route groups. Controllers keep request handling logic separate from routing and domain services."
+        },
+        {
+          "id": "nodejs-q-nodejs-router-3",
+          "question": "Identify the Express.js topic for: Organize routes into modules and controllers.",
+          "options": [
+            "Middleware",
+            "Error Handling Middleware",
+            "Routers and Controllers",
+            "Express Application"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Routers and Controllers: Express Router isolates route groups. Controllers keep request handling logic separate from routing and domain services."
+        },
+        {
+          "id": "nodejs-q-nodejs-router-4",
+          "question": "Which learning topic best fits this Express.js description: Organize routes into modules and controllers.",
+          "options": [
+            "Error Handling Middleware",
+            "Routers and Controllers",
+            "Express Application",
+            "Middleware"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Routers and Controllers: Express Router isolates route groups. Controllers keep request handling logic separate from routing and domain services."
+        },
+        {
+          "id": "nodejs-q-nodejs-error-middleware-1",
+          "question": "Which topic matches this Express.js description: Centralize errors and return consistent responses.",
+          "options": [
+            "Error Handling Middleware",
+            "Routers and Controllers",
+            "REST API Design",
+            "Request Validation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Error Handling Middleware: Express error middleware has four parameters. It should log unexpected errors, hide internal details in production, and use consistent status/body formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-error-middleware-2",
+          "question": "Choose the Express.js topic described as: Centralize errors and return consistent responses.",
+          "options": [
+            "Routers and Controllers",
+            "REST API Design",
+            "Request Validation",
+            "Error Handling Middleware"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Error Handling Middleware: Express error middleware has four parameters. It should log unexpected errors, hide internal details in production, and use consistent status/body formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-error-middleware-3",
+          "question": "Identify the Express.js topic for: Centralize errors and return consistent responses.",
+          "options": [
+            "REST API Design",
+            "Request Validation",
+            "Error Handling Middleware",
+            "Routers and Controllers"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Error Handling Middleware: Express error middleware has four parameters. It should log unexpected errors, hide internal details in production, and use consistent status/body formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-error-middleware-4",
+          "question": "Which learning topic best fits this Express.js description: Centralize errors and return consistent responses.",
+          "options": [
+            "Request Validation",
+            "Error Handling Middleware",
+            "Routers and Controllers",
+            "REST API Design"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Error Handling Middleware: Express error middleware has four parameters. It should log unexpected errors, hide internal details in production, and use consistent status/body formats."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-api",
+      "title": "REST APIs and Validation",
+      "description": "Test your knowledge of REST APIs and Validation",
+      "icon": "code-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-rest-1",
+          "question": "Which topic matches this REST APIs and Validation description: Use resources, HTTP methods, status codes, and headers.",
+          "options": [
+            "REST API Design",
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware"
+          ],
+          "correctAnswer": 0,
+          "explanation": "REST API Design: REST APIs use stable resource URLs and HTTP semantics. Use 2xx for success, 4xx for client errors, 5xx for server failures, and pagination for large collections."
+        },
+        {
+          "id": "nodejs-q-nodejs-rest-2",
+          "question": "Choose the REST APIs and Validation topic described as: Use resources, HTTP methods, status codes, and headers.",
+          "options": [
+            "TCP, UDP, and WebSockets",
+            "Express Application",
+            "Middleware",
+            "REST API Design"
+          ],
+          "correctAnswer": 3,
+          "explanation": "REST API Design: REST APIs use stable resource URLs and HTTP semantics. Use 2xx for success, 4xx for client errors, 5xx for server failures, and pagination for large collections."
+        },
+        {
+          "id": "nodejs-q-nodejs-rest-3",
+          "question": "Identify the REST APIs and Validation topic for: Use resources, HTTP methods, status codes, and headers.",
+          "options": [
+            "Express Application",
+            "Middleware",
+            "REST API Design",
+            "TCP, UDP, and WebSockets"
+          ],
+          "correctAnswer": 2,
+          "explanation": "REST API Design: REST APIs use stable resource URLs and HTTP semantics. Use 2xx for success, 4xx for client errors, 5xx for server failures, and pagination for large collections."
+        },
+        {
+          "id": "nodejs-q-nodejs-rest-4",
+          "question": "Which learning topic best fits this REST APIs and Validation description: Use resources, HTTP methods, status codes, and headers.",
+          "options": [
+            "Middleware",
+            "REST API Design",
+            "TCP, UDP, and WebSockets",
+            "Express Application"
+          ],
+          "correctAnswer": 1,
+          "explanation": "REST API Design: REST APIs use stable resource URLs and HTTP semantics. Use 2xx for success, 4xx for client errors, 5xx for server failures, and pagination for large collections."
+        },
+        {
+          "id": "nodejs-q-nodejs-validation-1",
+          "question": "Which topic matches this REST APIs and Validation description: Validate input before it reaches business logic.",
+          "options": [
+            "Request Validation",
+            "Middleware",
+            "Routers and Controllers",
+            "Error Handling Middleware"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Request Validation: Validate body, query, params, headers, and file uploads. Reject unknown fields when appropriate and return field-specific errors."
+        },
+        {
+          "id": "nodejs-q-nodejs-validation-2",
+          "question": "Choose the REST APIs and Validation topic described as: Validate input before it reaches business logic.",
+          "options": [
+            "Middleware",
+            "Routers and Controllers",
+            "Error Handling Middleware",
+            "Request Validation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Request Validation: Validate body, query, params, headers, and file uploads. Reject unknown fields when appropriate and return field-specific errors."
+        },
+        {
+          "id": "nodejs-q-nodejs-validation-3",
+          "question": "Identify the REST APIs and Validation topic for: Validate input before it reaches business logic.",
+          "options": [
+            "Routers and Controllers",
+            "Error Handling Middleware",
+            "Request Validation",
+            "Middleware"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Request Validation: Validate body, query, params, headers, and file uploads. Reject unknown fields when appropriate and return field-specific errors."
+        },
+        {
+          "id": "nodejs-q-nodejs-validation-4",
+          "question": "Which learning topic best fits this REST APIs and Validation description: Validate input before it reaches business logic.",
+          "options": [
+            "Error Handling Middleware",
+            "Request Validation",
+            "Middleware",
+            "Routers and Controllers"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Request Validation: Validate body, query, params, headers, and file uploads. Reject unknown fields when appropriate and return field-specific errors."
+        },
+        {
+          "id": "nodejs-q-nodejs-pagination-1",
+          "question": "Which topic matches this REST APIs and Validation description: Return predictable slices of large collections.",
+          "options": [
+            "Pagination and Filtering",
+            "Error Handling Middleware",
+            "REST API Design",
+            "Request Validation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Pagination and Filtering: Offset pagination is simple but can drift under updates. Cursor pagination is better for large or frequently changing datasets."
+        },
+        {
+          "id": "nodejs-q-nodejs-pagination-2",
+          "question": "Choose the REST APIs and Validation topic described as: Return predictable slices of large collections.",
+          "options": [
+            "Error Handling Middleware",
+            "REST API Design",
+            "Request Validation",
+            "Pagination and Filtering"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Pagination and Filtering: Offset pagination is simple but can drift under updates. Cursor pagination is better for large or frequently changing datasets."
+        },
+        {
+          "id": "nodejs-q-nodejs-pagination-3",
+          "question": "Identify the REST APIs and Validation topic for: Return predictable slices of large collections.",
+          "options": [
+            "REST API Design",
+            "Request Validation",
+            "Pagination and Filtering",
+            "Error Handling Middleware"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Pagination and Filtering: Offset pagination is simple but can drift under updates. Cursor pagination is better for large or frequently changing datasets."
+        },
+        {
+          "id": "nodejs-q-nodejs-pagination-4",
+          "question": "Which learning topic best fits this REST APIs and Validation description: Return predictable slices of large collections.",
+          "options": [
+            "Request Validation",
+            "Pagination and Filtering",
+            "Error Handling Middleware",
+            "REST API Design"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pagination and Filtering: Offset pagination is simple but can drift under updates. Cursor pagination is better for large or frequently changing datasets."
+        },
+        {
+          "id": "nodejs-q-nodejs-cors-1",
+          "question": "Which topic matches this REST APIs and Validation description: Control browser cross-origin access and response formats.",
+          "options": [
+            "CORS and Content Negotiation",
+            "Request Validation",
+            "Pagination and Filtering",
+            "Authentication"
+          ],
+          "correctAnswer": 0,
+          "explanation": "CORS and Content Negotiation: CORS headers allow selected origins and methods. Content negotiation uses Accept headers and content-type to choose response formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-cors-2",
+          "question": "Choose the REST APIs and Validation topic described as: Control browser cross-origin access and response formats.",
+          "options": [
+            "Request Validation",
+            "Pagination and Filtering",
+            "Authentication",
+            "CORS and Content Negotiation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "CORS and Content Negotiation: CORS headers allow selected origins and methods. Content negotiation uses Accept headers and content-type to choose response formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-cors-3",
+          "question": "Identify the REST APIs and Validation topic for: Control browser cross-origin access and response formats.",
+          "options": [
+            "Pagination and Filtering",
+            "Authentication",
+            "CORS and Content Negotiation",
+            "Request Validation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "CORS and Content Negotiation: CORS headers allow selected origins and methods. Content negotiation uses Accept headers and content-type to choose response formats."
+        },
+        {
+          "id": "nodejs-q-nodejs-cors-4",
+          "question": "Which learning topic best fits this REST APIs and Validation description: Control browser cross-origin access and response formats.",
+          "options": [
+            "Authentication",
+            "CORS and Content Negotiation",
+            "Request Validation",
+            "Pagination and Filtering"
+          ],
+          "correctAnswer": 1,
+          "explanation": "CORS and Content Negotiation: CORS headers allow selected origins and methods. Content negotiation uses Accept headers and content-type to choose response formats."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-auth",
+      "title": "Authentication and Security",
+      "description": "Test your knowledge of Authentication and Security",
+      "icon": "lock-closed-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-authentication-1",
+          "question": "Which topic matches this Authentication and Security description: Authenticate users with passwords, sessions, or tokens.",
+          "options": [
+            "Authentication",
+            "Routers and Controllers",
+            "Error Handling Middleware",
+            "REST API Design"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Authentication: Authentication verifies identity. Passwords should be hashed with a slow adaptive algorithm, while sessions or signed tokens represent authenticated state."
+        },
+        {
+          "id": "nodejs-q-nodejs-authentication-2",
+          "question": "Choose the Authentication and Security topic described as: Authenticate users with passwords, sessions, or tokens.",
+          "options": [
+            "Routers and Controllers",
+            "Error Handling Middleware",
+            "REST API Design",
+            "Authentication"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Authentication: Authentication verifies identity. Passwords should be hashed with a slow adaptive algorithm, while sessions or signed tokens represent authenticated state."
+        },
+        {
+          "id": "nodejs-q-nodejs-authentication-3",
+          "question": "Identify the Authentication and Security topic for: Authenticate users with passwords, sessions, or tokens.",
+          "options": [
+            "Error Handling Middleware",
+            "REST API Design",
+            "Authentication",
+            "Routers and Controllers"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Authentication: Authentication verifies identity. Passwords should be hashed with a slow adaptive algorithm, while sessions or signed tokens represent authenticated state."
+        },
+        {
+          "id": "nodejs-q-nodejs-authentication-4",
+          "question": "Which learning topic best fits this Authentication and Security description: Authenticate users with passwords, sessions, or tokens.",
+          "options": [
+            "REST API Design",
+            "Authentication",
+            "Routers and Controllers",
+            "Error Handling Middleware"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Authentication: Authentication verifies identity. Passwords should be hashed with a slow adaptive algorithm, while sessions or signed tokens represent authenticated state."
+        },
+        {
+          "id": "nodejs-q-nodejs-authorization-1",
+          "question": "Which topic matches this Authentication and Security description: Enforce roles, permissions, and ownership.",
+          "options": [
+            "Authorization and RBAC",
+            "REST API Design",
+            "Request Validation",
+            "Pagination and Filtering"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Authorization and RBAC: Authorization determines what an authenticated identity may do. Check permissions at the service boundary and enforce ownership for user-specific resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-authorization-2",
+          "question": "Choose the Authentication and Security topic described as: Enforce roles, permissions, and ownership.",
+          "options": [
+            "REST API Design",
+            "Request Validation",
+            "Pagination and Filtering",
+            "Authorization and RBAC"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Authorization and RBAC: Authorization determines what an authenticated identity may do. Check permissions at the service boundary and enforce ownership for user-specific resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-authorization-3",
+          "question": "Identify the Authentication and Security topic for: Enforce roles, permissions, and ownership.",
+          "options": [
+            "Request Validation",
+            "Pagination and Filtering",
+            "Authorization and RBAC",
+            "REST API Design"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Authorization and RBAC: Authorization determines what an authenticated identity may do. Check permissions at the service boundary and enforce ownership for user-specific resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-authorization-4",
+          "question": "Which learning topic best fits this Authentication and Security description: Enforce roles, permissions, and ownership.",
+          "options": [
+            "Pagination and Filtering",
+            "Authorization and RBAC",
+            "REST API Design",
+            "Request Validation"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Authorization and RBAC: Authorization determines what an authenticated identity may do. Check permissions at the service boundary and enforce ownership for user-specific resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-jwt-1",
+          "question": "Which topic matches this Authentication and Security description: Use signed tokens carefully and rotate refresh credentials.",
+          "options": [
+            "JWTs and Refresh Tokens",
+            "Pagination and Filtering",
+            "CORS and Content Negotiation",
+            "Authentication"
+          ],
+          "correctAnswer": 0,
+          "explanation": "JWTs and Refresh Tokens: JWTs are signed claims, not encrypted. Keep secrets/keys secure, validate issuer/audience/expiry, and use refresh-token rotation for long sessions."
+        },
+        {
+          "id": "nodejs-q-nodejs-jwt-2",
+          "question": "Choose the Authentication and Security topic described as: Use signed tokens carefully and rotate refresh credentials.",
+          "options": [
+            "Pagination and Filtering",
+            "CORS and Content Negotiation",
+            "Authentication",
+            "JWTs and Refresh Tokens"
+          ],
+          "correctAnswer": 3,
+          "explanation": "JWTs and Refresh Tokens: JWTs are signed claims, not encrypted. Keep secrets/keys secure, validate issuer/audience/expiry, and use refresh-token rotation for long sessions."
+        },
+        {
+          "id": "nodejs-q-nodejs-jwt-3",
+          "question": "Identify the Authentication and Security topic for: Use signed tokens carefully and rotate refresh credentials.",
+          "options": [
+            "CORS and Content Negotiation",
+            "Authentication",
+            "JWTs and Refresh Tokens",
+            "Pagination and Filtering"
+          ],
+          "correctAnswer": 2,
+          "explanation": "JWTs and Refresh Tokens: JWTs are signed claims, not encrypted. Keep secrets/keys secure, validate issuer/audience/expiry, and use refresh-token rotation for long sessions."
+        },
+        {
+          "id": "nodejs-q-nodejs-jwt-4",
+          "question": "Which learning topic best fits this Authentication and Security description: Use signed tokens carefully and rotate refresh credentials.",
+          "options": [
+            "Authentication",
+            "JWTs and Refresh Tokens",
+            "Pagination and Filtering",
+            "CORS and Content Negotiation"
+          ],
+          "correctAnswer": 1,
+          "explanation": "JWTs and Refresh Tokens: JWTs are signed claims, not encrypted. Keep secrets/keys secure, validate issuer/audience/expiry, and use refresh-token rotation for long sessions."
+        },
+        {
+          "id": "nodejs-q-nodejs-security-hardening-1",
+          "question": "Which topic matches this Authentication and Security description: Protect against injection, XSS, CSRF, rate abuse, and leaks.",
+          "options": [
+            "Security Hardening",
+            "Authentication",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Security Hardening: Use parameterized queries, secure headers, CSRF protections where cookies are used, rate limits, input validation, and secret/config management."
+        },
+        {
+          "id": "nodejs-q-nodejs-security-hardening-2",
+          "question": "Choose the Authentication and Security topic described as: Protect against injection, XSS, CSRF, rate abuse, and leaks.",
+          "options": [
+            "Authentication",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Security Hardening"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Security Hardening: Use parameterized queries, secure headers, CSRF protections where cookies are used, rate limits, input validation, and secret/config management."
+        },
+        {
+          "id": "nodejs-q-nodejs-security-hardening-3",
+          "question": "Identify the Authentication and Security topic for: Protect against injection, XSS, CSRF, rate abuse, and leaks.",
+          "options": [
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Authentication"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Security Hardening: Use parameterized queries, secure headers, CSRF protections where cookies are used, rate limits, input validation, and secret/config management."
+        },
+        {
+          "id": "nodejs-q-nodejs-security-hardening-4",
+          "question": "Which learning topic best fits this Authentication and Security description: Protect against injection, XSS, CSRF, rate abuse, and leaks.",
+          "options": [
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Authentication",
+            "Authorization and RBAC"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Security Hardening: Use parameterized queries, secure headers, CSRF protections where cookies are used, rate limits, input validation, and secret/config management."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-data",
+      "title": "Databases and Data Access",
+      "description": "Test your knowledge of Databases and Data Access",
+      "icon": "server-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-database-drivers-1",
+          "question": "Which topic matches this Databases and Data Access description: Connect to SQL and NoSQL databases with official drivers.",
+          "options": [
+            "Database Drivers",
+            "Request Validation",
+            "Pagination and Filtering",
+            "CORS and Content Negotiation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Database Drivers: Database drivers provide low-level connection and query APIs. Use connection pools, parameterized queries, timeouts, and retry policies."
+        },
+        {
+          "id": "nodejs-q-nodejs-database-drivers-2",
+          "question": "Choose the Databases and Data Access topic described as: Connect to SQL and NoSQL databases with official drivers.",
+          "options": [
+            "Request Validation",
+            "Pagination and Filtering",
+            "CORS and Content Negotiation",
+            "Database Drivers"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Database Drivers: Database drivers provide low-level connection and query APIs. Use connection pools, parameterized queries, timeouts, and retry policies."
+        },
+        {
+          "id": "nodejs-q-nodejs-database-drivers-3",
+          "question": "Identify the Databases and Data Access topic for: Connect to SQL and NoSQL databases with official drivers.",
+          "options": [
+            "Pagination and Filtering",
+            "CORS and Content Negotiation",
+            "Database Drivers",
+            "Request Validation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Database Drivers: Database drivers provide low-level connection and query APIs. Use connection pools, parameterized queries, timeouts, and retry policies."
+        },
+        {
+          "id": "nodejs-q-nodejs-database-drivers-4",
+          "question": "Which learning topic best fits this Databases and Data Access description: Connect to SQL and NoSQL databases with official drivers.",
+          "options": [
+            "CORS and Content Negotiation",
+            "Database Drivers",
+            "Request Validation",
+            "Pagination and Filtering"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Database Drivers: Database drivers provide low-level connection and query APIs. Use connection pools, parameterized queries, timeouts, and retry policies."
+        },
+        {
+          "id": "nodejs-q-nodejs-orm-1",
+          "question": "Which topic matches this Databases and Data Access description: Use Prisma, Sequelize, TypeORM, Knex, or similar tools.",
+          "options": [
+            "ORMs and Query Builders",
+            "CORS and Content Negotiation",
+            "Authentication",
+            "Authorization and RBAC"
+          ],
+          "correctAnswer": 0,
+          "explanation": "ORMs and Query Builders: ORMs and query builders provide typed models, migrations, relationships, transactions, and query composition. Understand generated SQL and N+1 queries."
+        },
+        {
+          "id": "nodejs-q-nodejs-orm-2",
+          "question": "Choose the Databases and Data Access topic described as: Use Prisma, Sequelize, TypeORM, Knex, or similar tools.",
+          "options": [
+            "CORS and Content Negotiation",
+            "Authentication",
+            "Authorization and RBAC",
+            "ORMs and Query Builders"
+          ],
+          "correctAnswer": 3,
+          "explanation": "ORMs and Query Builders: ORMs and query builders provide typed models, migrations, relationships, transactions, and query composition. Understand generated SQL and N+1 queries."
+        },
+        {
+          "id": "nodejs-q-nodejs-orm-3",
+          "question": "Identify the Databases and Data Access topic for: Use Prisma, Sequelize, TypeORM, Knex, or similar tools.",
+          "options": [
+            "Authentication",
+            "Authorization and RBAC",
+            "ORMs and Query Builders",
+            "CORS and Content Negotiation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "ORMs and Query Builders: ORMs and query builders provide typed models, migrations, relationships, transactions, and query composition. Understand generated SQL and N+1 queries."
+        },
+        {
+          "id": "nodejs-q-nodejs-orm-4",
+          "question": "Which learning topic best fits this Databases and Data Access description: Use Prisma, Sequelize, TypeORM, Knex, or similar tools.",
+          "options": [
+            "Authorization and RBAC",
+            "ORMs and Query Builders",
+            "CORS and Content Negotiation",
+            "Authentication"
+          ],
+          "correctAnswer": 1,
+          "explanation": "ORMs and Query Builders: ORMs and query builders provide typed models, migrations, relationships, transactions, and query composition. Understand generated SQL and N+1 queries."
+        },
+        {
+          "id": "nodejs-q-nodejs-transactions-1",
+          "question": "Which topic matches this Databases and Data Access description: Keep multi-step database changes atomic.",
+          "options": [
+            "Transactions",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Security Hardening"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Transactions: Transactions group changes so they commit together or roll back together. Use isolation levels carefully and keep transactions short."
+        },
+        {
+          "id": "nodejs-q-nodejs-transactions-2",
+          "question": "Choose the Databases and Data Access topic described as: Keep multi-step database changes atomic.",
+          "options": [
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Transactions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Transactions: Transactions group changes so they commit together or roll back together. Use isolation levels carefully and keep transactions short."
+        },
+        {
+          "id": "nodejs-q-nodejs-transactions-3",
+          "question": "Identify the Databases and Data Access topic for: Keep multi-step database changes atomic.",
+          "options": [
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Transactions",
+            "Authorization and RBAC"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Transactions: Transactions group changes so they commit together or roll back together. Use isolation levels carefully and keep transactions short."
+        },
+        {
+          "id": "nodejs-q-nodejs-transactions-4",
+          "question": "Which learning topic best fits this Databases and Data Access description: Keep multi-step database changes atomic.",
+          "options": [
+            "Security Hardening",
+            "Transactions",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Transactions: Transactions group changes so they commit together or roll back together. Use isolation levels carefully and keep transactions short."
+        },
+        {
+          "id": "nodejs-q-nodejs-migrations-1",
+          "question": "Which topic matches this Databases and Data Access description: Version database schema changes and reproducible test data.",
+          "options": [
+            "Migrations and Seed Data",
+            "Security Hardening",
+            "Database Drivers",
+            "ORMs and Query Builders"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Migrations and Seed Data: Migrations describe schema evolution. Apply them in deployment order, make changes backward compatible where possible, and keep seed data separate."
+        },
+        {
+          "id": "nodejs-q-nodejs-migrations-2",
+          "question": "Choose the Databases and Data Access topic described as: Version database schema changes and reproducible test data.",
+          "options": [
+            "Security Hardening",
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Migrations and Seed Data"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Migrations and Seed Data: Migrations describe schema evolution. Apply them in deployment order, make changes backward compatible where possible, and keep seed data separate."
+        },
+        {
+          "id": "nodejs-q-nodejs-migrations-3",
+          "question": "Identify the Databases and Data Access topic for: Version database schema changes and reproducible test data.",
+          "options": [
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Migrations and Seed Data",
+            "Security Hardening"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Migrations and Seed Data: Migrations describe schema evolution. Apply them in deployment order, make changes backward compatible where possible, and keep seed data separate."
+        },
+        {
+          "id": "nodejs-q-nodejs-migrations-4",
+          "question": "Which learning topic best fits this Databases and Data Access description: Version database schema changes and reproducible test data.",
+          "options": [
+            "ORMs and Query Builders",
+            "Migrations and Seed Data",
+            "Security Hardening",
+            "Database Drivers"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Migrations and Seed Data: Migrations describe schema evolution. Apply them in deployment order, make changes backward compatible where possible, and keep seed data separate."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-caching-queues",
+      "title": "Caching and Background Jobs",
+      "description": "Test your knowledge of Caching and Background Jobs",
+      "icon": "layers-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-cache-1",
+          "question": "Which topic matches this Caching and Background Jobs description: Cache expensive reads with memory or Redis.",
+          "options": [
+            "Caching",
+            "Authentication",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Caching: Cache frequently read data with TTLs and explicit invalidation. Use Redis for shared caching and avoid caching mutable authorization decisions incorrectly."
+        },
+        {
+          "id": "nodejs-q-nodejs-cache-2",
+          "question": "Choose the Caching and Background Jobs topic described as: Cache expensive reads with memory or Redis.",
+          "options": [
+            "Authentication",
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Caching"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Caching: Cache frequently read data with TTLs and explicit invalidation. Use Redis for shared caching and avoid caching mutable authorization decisions incorrectly."
+        },
+        {
+          "id": "nodejs-q-nodejs-cache-3",
+          "question": "Identify the Caching and Background Jobs topic for: Cache expensive reads with memory or Redis.",
+          "options": [
+            "Authorization and RBAC",
+            "JWTs and Refresh Tokens",
+            "Caching",
+            "Authentication"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Caching: Cache frequently read data with TTLs and explicit invalidation. Use Redis for shared caching and avoid caching mutable authorization decisions incorrectly."
+        },
+        {
+          "id": "nodejs-q-nodejs-cache-4",
+          "question": "Which learning topic best fits this Caching and Background Jobs description: Cache expensive reads with memory or Redis.",
+          "options": [
+            "JWTs and Refresh Tokens",
+            "Caching",
+            "Authentication",
+            "Authorization and RBAC"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Caching: Cache frequently read data with TTLs and explicit invalidation. Use Redis for shared caching and avoid caching mutable authorization decisions incorrectly."
+        },
+        {
+          "id": "nodejs-q-nodejs-queues-1",
+          "question": "Which topic matches this Caching and Background Jobs description: Move slow work to background workers.",
+          "options": [
+            "Job Queues",
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Database Drivers"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Job Queues: Queues decouple request handling from expensive tasks. Jobs should be idempotent, retryable, observable, and use dead-letter handling."
+        },
+        {
+          "id": "nodejs-q-nodejs-queues-2",
+          "question": "Choose the Caching and Background Jobs topic described as: Move slow work to background workers.",
+          "options": [
+            "JWTs and Refresh Tokens",
+            "Security Hardening",
+            "Database Drivers",
+            "Job Queues"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Job Queues: Queues decouple request handling from expensive tasks. Jobs should be idempotent, retryable, observable, and use dead-letter handling."
+        },
+        {
+          "id": "nodejs-q-nodejs-queues-3",
+          "question": "Identify the Caching and Background Jobs topic for: Move slow work to background workers.",
+          "options": [
+            "Security Hardening",
+            "Database Drivers",
+            "Job Queues",
+            "JWTs and Refresh Tokens"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Job Queues: Queues decouple request handling from expensive tasks. Jobs should be idempotent, retryable, observable, and use dead-letter handling."
+        },
+        {
+          "id": "nodejs-q-nodejs-queues-4",
+          "question": "Which learning topic best fits this Caching and Background Jobs description: Move slow work to background workers.",
+          "options": [
+            "Database Drivers",
+            "Job Queues",
+            "JWTs and Refresh Tokens",
+            "Security Hardening"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Job Queues: Queues decouple request handling from expensive tasks. Jobs should be idempotent, retryable, observable, and use dead-letter handling."
+        },
+        {
+          "id": "nodejs-q-nodejs-scheduled-jobs-1",
+          "question": "Which topic matches this Caching and Background Jobs description: Run recurring tasks with cron or scheduler services.",
+          "options": [
+            "Scheduled Jobs",
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Transactions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Scheduled Jobs: Scheduled jobs run cleanup, reporting, synchronization, and reminders. In distributed systems, use locking or a scheduler to prevent duplicate runs."
+        },
+        {
+          "id": "nodejs-q-nodejs-scheduled-jobs-2",
+          "question": "Choose the Caching and Background Jobs topic described as: Run recurring tasks with cron or scheduler services.",
+          "options": [
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Transactions",
+            "Scheduled Jobs"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Scheduled Jobs: Scheduled jobs run cleanup, reporting, synchronization, and reminders. In distributed systems, use locking or a scheduler to prevent duplicate runs."
+        },
+        {
+          "id": "nodejs-q-nodejs-scheduled-jobs-3",
+          "question": "Identify the Caching and Background Jobs topic for: Run recurring tasks with cron or scheduler services.",
+          "options": [
+            "ORMs and Query Builders",
+            "Transactions",
+            "Scheduled Jobs",
+            "Database Drivers"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Scheduled Jobs: Scheduled jobs run cleanup, reporting, synchronization, and reminders. In distributed systems, use locking or a scheduler to prevent duplicate runs."
+        },
+        {
+          "id": "nodejs-q-nodejs-scheduled-jobs-4",
+          "question": "Which learning topic best fits this Caching and Background Jobs description: Run recurring tasks with cron or scheduler services.",
+          "options": [
+            "Transactions",
+            "Scheduled Jobs",
+            "Database Drivers",
+            "ORMs and Query Builders"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Scheduled Jobs: Scheduled jobs run cleanup, reporting, synchronization, and reminders. In distributed systems, use locking or a scheduler to prevent duplicate runs."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-testing",
+      "title": "Testing and Debugging",
+      "description": "Test your knowledge of Testing and Debugging",
+      "icon": "flask-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-test-runner-1",
+          "question": "Which topic matches this Testing and Debugging description: Write unit and integration tests with node:test.",
+          "options": [
+            "Node Test Runner",
+            "Security Hardening",
+            "Database Drivers",
+            "ORMs and Query Builders"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Node Test Runner: Node.js includes a test runner with describe, test, hooks, assertions, concurrency controls, and coverage support."
+        },
+        {
+          "id": "nodejs-q-nodejs-test-runner-2",
+          "question": "Choose the Testing and Debugging topic described as: Write unit and integration tests with node:test.",
+          "options": [
+            "Security Hardening",
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Node Test Runner"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Node Test Runner: Node.js includes a test runner with describe, test, hooks, assertions, concurrency controls, and coverage support."
+        },
+        {
+          "id": "nodejs-q-nodejs-test-runner-3",
+          "question": "Identify the Testing and Debugging topic for: Write unit and integration tests with node:test.",
+          "options": [
+            "Database Drivers",
+            "ORMs and Query Builders",
+            "Node Test Runner",
+            "Security Hardening"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Node Test Runner: Node.js includes a test runner with describe, test, hooks, assertions, concurrency controls, and coverage support."
+        },
+        {
+          "id": "nodejs-q-nodejs-test-runner-4",
+          "question": "Which learning topic best fits this Testing and Debugging description: Write unit and integration tests with node:test.",
+          "options": [
+            "ORMs and Query Builders",
+            "Node Test Runner",
+            "Security Hardening",
+            "Database Drivers"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Node Test Runner: Node.js includes a test runner with describe, test, hooks, assertions, concurrency controls, and coverage support."
+        },
+        {
+          "id": "nodejs-q-nodejs-mocking-1",
+          "question": "Which topic matches this Testing and Debugging description: Replace dependencies and verify interactions.",
+          "options": [
+            "Mocks and Test Doubles",
+            "ORMs and Query Builders",
+            "Transactions",
+            "Migrations and Seed Data"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Mocks and Test Doubles: Mocks, stubs, and spies isolate units. Prefer dependency injection and test real integration boundaries where practical."
+        },
+        {
+          "id": "nodejs-q-nodejs-mocking-2",
+          "question": "Choose the Testing and Debugging topic described as: Replace dependencies and verify interactions.",
+          "options": [
+            "ORMs and Query Builders",
+            "Transactions",
+            "Migrations and Seed Data",
+            "Mocks and Test Doubles"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Mocks and Test Doubles: Mocks, stubs, and spies isolate units. Prefer dependency injection and test real integration boundaries where practical."
+        },
+        {
+          "id": "nodejs-q-nodejs-mocking-3",
+          "question": "Identify the Testing and Debugging topic for: Replace dependencies and verify interactions.",
+          "options": [
+            "Transactions",
+            "Migrations and Seed Data",
+            "Mocks and Test Doubles",
+            "ORMs and Query Builders"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Mocks and Test Doubles: Mocks, stubs, and spies isolate units. Prefer dependency injection and test real integration boundaries where practical."
+        },
+        {
+          "id": "nodejs-q-nodejs-mocking-4",
+          "question": "Which learning topic best fits this Testing and Debugging description: Replace dependencies and verify interactions.",
+          "options": [
+            "Migrations and Seed Data",
+            "Mocks and Test Doubles",
+            "ORMs and Query Builders",
+            "Transactions"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mocks and Test Doubles: Mocks, stubs, and spies isolate units. Prefer dependency injection and test real integration boundaries where practical."
+        },
+        {
+          "id": "nodejs-q-nodejs-debugging-1",
+          "question": "Which topic matches this Testing and Debugging description: Use inspector, breakpoints, tracing, and diagnostic reports.",
+          "options": [
+            "Debugging and Diagnostics",
+            "Migrations and Seed Data",
+            "Caching",
+            "Job Queues"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Debugging and Diagnostics: node --inspect opens the debugger. Diagnostic reports, async_hooks, tracing, and profiling can investigate crashes and performance."
+        },
+        {
+          "id": "nodejs-q-nodejs-debugging-2",
+          "question": "Choose the Testing and Debugging topic described as: Use inspector, breakpoints, tracing, and diagnostic reports.",
+          "options": [
+            "Migrations and Seed Data",
+            "Caching",
+            "Job Queues",
+            "Debugging and Diagnostics"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Debugging and Diagnostics: node --inspect opens the debugger. Diagnostic reports, async_hooks, tracing, and profiling can investigate crashes and performance."
+        },
+        {
+          "id": "nodejs-q-nodejs-debugging-3",
+          "question": "Identify the Testing and Debugging topic for: Use inspector, breakpoints, tracing, and diagnostic reports.",
+          "options": [
+            "Caching",
+            "Job Queues",
+            "Debugging and Diagnostics",
+            "Migrations and Seed Data"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Debugging and Diagnostics: node --inspect opens the debugger. Diagnostic reports, async_hooks, tracing, and profiling can investigate crashes and performance."
+        },
+        {
+          "id": "nodejs-q-nodejs-debugging-4",
+          "question": "Which learning topic best fits this Testing and Debugging description: Use inspector, breakpoints, tracing, and diagnostic reports.",
+          "options": [
+            "Job Queues",
+            "Debugging and Diagnostics",
+            "Migrations and Seed Data",
+            "Caching"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Debugging and Diagnostics: node --inspect opens the debugger. Diagnostic reports, async_hooks, tracing, and profiling can investigate crashes and performance."
+        },
+        {
+          "id": "nodejs-q-nodejs-api-testing-1",
+          "question": "Which topic matches this Testing and Debugging description: Test HTTP routes with a real server and HTTP client.",
+          "options": [
+            "API Integration Testing",
+            "Job Queues",
+            "Scheduled Jobs",
+            "Node Test Runner"
+          ],
+          "correctAnswer": 0,
+          "explanation": "API Integration Testing: Integration tests should start the app on a random port, send real HTTP requests, verify status/headers/body, and clean up resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-api-testing-2",
+          "question": "Choose the Testing and Debugging topic described as: Test HTTP routes with a real server and HTTP client.",
+          "options": [
+            "Job Queues",
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "API Integration Testing"
+          ],
+          "correctAnswer": 3,
+          "explanation": "API Integration Testing: Integration tests should start the app on a random port, send real HTTP requests, verify status/headers/body, and clean up resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-api-testing-3",
+          "question": "Identify the Testing and Debugging topic for: Test HTTP routes with a real server and HTTP client.",
+          "options": [
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "API Integration Testing",
+            "Job Queues"
+          ],
+          "correctAnswer": 2,
+          "explanation": "API Integration Testing: Integration tests should start the app on a random port, send real HTTP requests, verify status/headers/body, and clean up resources."
+        },
+        {
+          "id": "nodejs-q-nodejs-api-testing-4",
+          "question": "Which learning topic best fits this Testing and Debugging description: Test HTTP routes with a real server and HTTP client.",
+          "options": [
+            "Node Test Runner",
+            "API Integration Testing",
+            "Job Queues",
+            "Scheduled Jobs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "API Integration Testing: Integration tests should start the app on a random port, send real HTTP requests, verify status/headers/body, and clean up resources."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-performance",
+      "title": "Performance and Scaling",
+      "description": "Test your knowledge of Performance and Scaling",
+      "icon": "speedometer-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-profiling-1",
+          "question": "Which topic matches this Performance and Scaling description: Measure CPU, memory, latency, and event-loop delay.",
+          "options": [
+            "Profiling",
+            "Transactions",
+            "Migrations and Seed Data",
+            "Caching"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Profiling: Profile before optimizing. Use CPU profiles, heap snapshots, event-loop delay metrics, and application telemetry to locate bottlenecks."
+        },
+        {
+          "id": "nodejs-q-nodejs-profiling-2",
+          "question": "Choose the Performance and Scaling topic described as: Measure CPU, memory, latency, and event-loop delay.",
+          "options": [
+            "Transactions",
+            "Migrations and Seed Data",
+            "Caching",
+            "Profiling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Profiling: Profile before optimizing. Use CPU profiles, heap snapshots, event-loop delay metrics, and application telemetry to locate bottlenecks."
+        },
+        {
+          "id": "nodejs-q-nodejs-profiling-3",
+          "question": "Identify the Performance and Scaling topic for: Measure CPU, memory, latency, and event-loop delay.",
+          "options": [
+            "Migrations and Seed Data",
+            "Caching",
+            "Profiling",
+            "Transactions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Profiling: Profile before optimizing. Use CPU profiles, heap snapshots, event-loop delay metrics, and application telemetry to locate bottlenecks."
+        },
+        {
+          "id": "nodejs-q-nodejs-profiling-4",
+          "question": "Which learning topic best fits this Performance and Scaling description: Measure CPU, memory, latency, and event-loop delay.",
+          "options": [
+            "Caching",
+            "Profiling",
+            "Transactions",
+            "Migrations and Seed Data"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Profiling: Profile before optimizing. Use CPU profiles, heap snapshots, event-loop delay metrics, and application telemetry to locate bottlenecks."
+        },
+        {
+          "id": "nodejs-q-nodejs-worker-threads-1",
+          "question": "Which topic matches this Performance and Scaling description: Run CPU-heavy JavaScript in parallel threads.",
+          "options": [
+            "Worker Threads",
+            "Caching",
+            "Job Queues",
+            "Scheduled Jobs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Worker Threads: Worker threads run JavaScript in separate threads with shared memory when desired. Use workers for CPU-heavy parsing, compression, or image work."
+        },
+        {
+          "id": "nodejs-q-nodejs-worker-threads-2",
+          "question": "Choose the Performance and Scaling topic described as: Run CPU-heavy JavaScript in parallel threads.",
+          "options": [
+            "Caching",
+            "Job Queues",
+            "Scheduled Jobs",
+            "Worker Threads"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Worker Threads: Worker threads run JavaScript in separate threads with shared memory when desired. Use workers for CPU-heavy parsing, compression, or image work."
+        },
+        {
+          "id": "nodejs-q-nodejs-worker-threads-3",
+          "question": "Identify the Performance and Scaling topic for: Run CPU-heavy JavaScript in parallel threads.",
+          "options": [
+            "Job Queues",
+            "Scheduled Jobs",
+            "Worker Threads",
+            "Caching"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Worker Threads: Worker threads run JavaScript in separate threads with shared memory when desired. Use workers for CPU-heavy parsing, compression, or image work."
+        },
+        {
+          "id": "nodejs-q-nodejs-worker-threads-4",
+          "question": "Which learning topic best fits this Performance and Scaling description: Run CPU-heavy JavaScript in parallel threads.",
+          "options": [
+            "Scheduled Jobs",
+            "Worker Threads",
+            "Caching",
+            "Job Queues"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Worker Threads: Worker threads run JavaScript in separate threads with shared memory when desired. Use workers for CPU-heavy parsing, compression, or image work."
+        },
+        {
+          "id": "nodejs-q-nodejs-child-process-1",
+          "question": "Which topic matches this Performance and Scaling description: Run external programs with spawn, exec, and fork.",
+          "options": [
+            "Child Processes",
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "Mocks and Test Doubles"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Child Processes: spawn streams output, exec buffers output, and fork creates a Node.js child with IPC. Avoid shell interpolation and validate arguments."
+        },
+        {
+          "id": "nodejs-q-nodejs-child-process-2",
+          "question": "Choose the Performance and Scaling topic described as: Run external programs with spawn, exec, and fork.",
+          "options": [
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "Mocks and Test Doubles",
+            "Child Processes"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Child Processes: spawn streams output, exec buffers output, and fork creates a Node.js child with IPC. Avoid shell interpolation and validate arguments."
+        },
+        {
+          "id": "nodejs-q-nodejs-child-process-3",
+          "question": "Identify the Performance and Scaling topic for: Run external programs with spawn, exec, and fork.",
+          "options": [
+            "Node Test Runner",
+            "Mocks and Test Doubles",
+            "Child Processes",
+            "Scheduled Jobs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Child Processes: spawn streams output, exec buffers output, and fork creates a Node.js child with IPC. Avoid shell interpolation and validate arguments."
+        },
+        {
+          "id": "nodejs-q-nodejs-child-process-4",
+          "question": "Which learning topic best fits this Performance and Scaling description: Run external programs with spawn, exec, and fork.",
+          "options": [
+            "Mocks and Test Doubles",
+            "Child Processes",
+            "Scheduled Jobs",
+            "Node Test Runner"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Child Processes: spawn streams output, exec buffers output, and fork creates a Node.js child with IPC. Avoid shell interpolation and validate arguments."
+        },
+        {
+          "id": "nodejs-q-nodejs-clustering-1",
+          "question": "Which topic matches this Performance and Scaling description: Use multiple worker processes across CPU cores.",
+          "options": [
+            "Cluster and Multi-Core Scaling",
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics",
+            "API Integration Testing"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Cluster and Multi-Core Scaling: The cluster module creates workers that share a listening port. Use a process manager or container orchestrator for production restarts and scaling."
+        },
+        {
+          "id": "nodejs-q-nodejs-clustering-2",
+          "question": "Choose the Performance and Scaling topic described as: Use multiple worker processes across CPU cores.",
+          "options": [
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics",
+            "API Integration Testing",
+            "Cluster and Multi-Core Scaling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Cluster and Multi-Core Scaling: The cluster module creates workers that share a listening port. Use a process manager or container orchestrator for production restarts and scaling."
+        },
+        {
+          "id": "nodejs-q-nodejs-clustering-3",
+          "question": "Identify the Performance and Scaling topic for: Use multiple worker processes across CPU cores.",
+          "options": [
+            "Debugging and Diagnostics",
+            "API Integration Testing",
+            "Cluster and Multi-Core Scaling",
+            "Mocks and Test Doubles"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Cluster and Multi-Core Scaling: The cluster module creates workers that share a listening port. Use a process manager or container orchestrator for production restarts and scaling."
+        },
+        {
+          "id": "nodejs-q-nodejs-clustering-4",
+          "question": "Which learning topic best fits this Performance and Scaling description: Use multiple worker processes across CPU cores.",
+          "options": [
+            "API Integration Testing",
+            "Cluster and Multi-Core Scaling",
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Cluster and Multi-Core Scaling: The cluster module creates workers that share a listening port. Use a process manager or container orchestrator for production restarts and scaling."
+        },
+        {
+          "id": "nodejs-q-nodejs-load-balancing-1",
+          "question": "Which topic matches this Performance and Scaling description: Distribute traffic across instances and regions.",
+          "options": [
+            "Load Balancing",
+            "API Integration Testing",
+            "Profiling",
+            "Worker Threads"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Load Balancing: A reverse proxy or load balancer distributes traffic. Keep instances stateless, store sessions externally, and support health checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-load-balancing-2",
+          "question": "Choose the Performance and Scaling topic described as: Distribute traffic across instances and regions.",
+          "options": [
+            "API Integration Testing",
+            "Profiling",
+            "Worker Threads",
+            "Load Balancing"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Load Balancing: A reverse proxy or load balancer distributes traffic. Keep instances stateless, store sessions externally, and support health checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-load-balancing-3",
+          "question": "Identify the Performance and Scaling topic for: Distribute traffic across instances and regions.",
+          "options": [
+            "Profiling",
+            "Worker Threads",
+            "Load Balancing",
+            "API Integration Testing"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Load Balancing: A reverse proxy or load balancer distributes traffic. Keep instances stateless, store sessions externally, and support health checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-load-balancing-4",
+          "question": "Which learning topic best fits this Performance and Scaling description: Distribute traffic across instances and regions.",
+          "options": [
+            "Worker Threads",
+            "Load Balancing",
+            "API Integration Testing",
+            "Profiling"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Load Balancing: A reverse proxy or load balancer distributes traffic. Keep instances stateless, store sessions externally, and support health checks."
+        }
+      ]
+    },
+    {
+      "id": "nodejs-operations",
+      "title": "Logging, Deployment, and Operations",
+      "description": "Test your knowledge of Logging, Deployment, and Operations",
+      "icon": "cloud-upload-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "nodejs-q-nodejs-logging-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Emit JSON logs with levels, request IDs, and context.",
+          "options": [
+            "Structured Logging",
+            "Job Queues",
+            "Scheduled Jobs",
+            "Node Test Runner"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Structured Logging: Structured logs are easier to search and correlate. Include request IDs, service/version fields, severity, and error stacks without secrets."
+        },
+        {
+          "id": "nodejs-q-nodejs-logging-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Emit JSON logs with levels, request IDs, and context.",
+          "options": [
+            "Job Queues",
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "Structured Logging"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Structured Logging: Structured logs are easier to search and correlate. Include request IDs, service/version fields, severity, and error stacks without secrets."
+        },
+        {
+          "id": "nodejs-q-nodejs-logging-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Emit JSON logs with levels, request IDs, and context.",
+          "options": [
+            "Scheduled Jobs",
+            "Node Test Runner",
+            "Structured Logging",
+            "Job Queues"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Structured Logging: Structured logs are easier to search and correlate. Include request IDs, service/version fields, severity, and error stacks without secrets."
+        },
+        {
+          "id": "nodejs-q-nodejs-logging-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Emit JSON logs with levels, request IDs, and context.",
+          "options": [
+            "Node Test Runner",
+            "Structured Logging",
+            "Job Queues",
+            "Scheduled Jobs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Structured Logging: Structured logs are easier to search and correlate. Include request IDs, service/version fields, severity, and error stacks without secrets."
+        },
+        {
+          "id": "nodejs-q-nodejs-config-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Read environment configuration and avoid hard-coded secrets.",
+          "options": [
+            "Configuration and Secrets",
+            "Node Test Runner",
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Configuration and Secrets: Validate required configuration at startup. Keep secrets in environment/secret managers and never commit credentials to source control."
+        },
+        {
+          "id": "nodejs-q-nodejs-config-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Read environment configuration and avoid hard-coded secrets.",
+          "options": [
+            "Node Test Runner",
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics",
+            "Configuration and Secrets"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Configuration and Secrets: Validate required configuration at startup. Keep secrets in environment/secret managers and never commit credentials to source control."
+        },
+        {
+          "id": "nodejs-q-nodejs-config-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Read environment configuration and avoid hard-coded secrets.",
+          "options": [
+            "Mocks and Test Doubles",
+            "Debugging and Diagnostics",
+            "Configuration and Secrets",
+            "Node Test Runner"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Configuration and Secrets: Validate required configuration at startup. Keep secrets in environment/secret managers and never commit credentials to source control."
+        },
+        {
+          "id": "nodejs-q-nodejs-config-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Read environment configuration and avoid hard-coded secrets.",
+          "options": [
+            "Debugging and Diagnostics",
+            "Configuration and Secrets",
+            "Node Test Runner",
+            "Mocks and Test Doubles"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Configuration and Secrets: Validate required configuration at startup. Keep secrets in environment/secret managers and never commit credentials to source control."
+        },
+        {
+          "id": "nodejs-q-nodejs-env-secrets-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Read environment configuration and avoid hard-coding secrets.",
+          "options": [
+            "Environment Configuration and Secrets",
+            "Debugging and Diagnostics",
+            "API Integration Testing",
+            "Profiling"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Environment Configuration and Secrets: Read deployment-specific configuration from process.env. Keep credentials out of source control and validate required settings at startup."
+        },
+        {
+          "id": "nodejs-q-nodejs-env-secrets-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Read environment configuration and avoid hard-coding secrets.",
+          "options": [
+            "Debugging and Diagnostics",
+            "API Integration Testing",
+            "Profiling",
+            "Environment Configuration and Secrets"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Environment Configuration and Secrets: Read deployment-specific configuration from process.env. Keep credentials out of source control and validate required settings at startup."
+        },
+        {
+          "id": "nodejs-q-nodejs-env-secrets-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Read environment configuration and avoid hard-coding secrets.",
+          "options": [
+            "API Integration Testing",
+            "Profiling",
+            "Environment Configuration and Secrets",
+            "Debugging and Diagnostics"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Environment Configuration and Secrets: Read deployment-specific configuration from process.env. Keep credentials out of source control and validate required settings at startup."
+        },
+        {
+          "id": "nodejs-q-nodejs-env-secrets-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Read environment configuration and avoid hard-coding secrets.",
+          "options": [
+            "Profiling",
+            "Environment Configuration and Secrets",
+            "Debugging and Diagnostics",
+            "API Integration Testing"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Environment Configuration and Secrets: Read deployment-specific configuration from process.env. Keep credentials out of source control and validate required settings at startup."
+        },
+        {
+          "id": "nodejs-q-nodejs-graceful-shutdown-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Close servers, connections, and workers before exiting.",
+          "options": [
+            "Graceful Shutdown",
+            "Profiling",
+            "Worker Threads",
+            "Child Processes"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Graceful Shutdown: Handle SIGTERM/SIGINT, stop accepting traffic, finish active requests, close database/queue connections, and set a forced shutdown timeout."
+        },
+        {
+          "id": "nodejs-q-nodejs-graceful-shutdown-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Close servers, connections, and workers before exiting.",
+          "options": [
+            "Profiling",
+            "Worker Threads",
+            "Child Processes",
+            "Graceful Shutdown"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Graceful Shutdown: Handle SIGTERM/SIGINT, stop accepting traffic, finish active requests, close database/queue connections, and set a forced shutdown timeout."
+        },
+        {
+          "id": "nodejs-q-nodejs-graceful-shutdown-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Close servers, connections, and workers before exiting.",
+          "options": [
+            "Worker Threads",
+            "Child Processes",
+            "Graceful Shutdown",
+            "Profiling"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Graceful Shutdown: Handle SIGTERM/SIGINT, stop accepting traffic, finish active requests, close database/queue connections, and set a forced shutdown timeout."
+        },
+        {
+          "id": "nodejs-q-nodejs-graceful-shutdown-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Close servers, connections, and workers before exiting.",
+          "options": [
+            "Child Processes",
+            "Graceful Shutdown",
+            "Profiling",
+            "Worker Threads"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Graceful Shutdown: Handle SIGTERM/SIGINT, stop accepting traffic, finish active requests, close database/queue connections, and set a forced shutdown timeout."
+        },
+        {
+          "id": "nodejs-q-nodejs-health-checks-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Expose liveness and readiness probes.",
+          "options": [
+            "Health Checks and Readiness",
+            "Child Processes",
+            "Cluster and Multi-Core Scaling",
+            "Load Balancing"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Health Checks and Readiness: Liveness says the process is running. Readiness says dependencies are available and traffic can be served. Avoid expensive checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-health-checks-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Expose liveness and readiness probes.",
+          "options": [
+            "Child Processes",
+            "Cluster and Multi-Core Scaling",
+            "Load Balancing",
+            "Health Checks and Readiness"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Health Checks and Readiness: Liveness says the process is running. Readiness says dependencies are available and traffic can be served. Avoid expensive checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-health-checks-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Expose liveness and readiness probes.",
+          "options": [
+            "Cluster and Multi-Core Scaling",
+            "Load Balancing",
+            "Health Checks and Readiness",
+            "Child Processes"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Health Checks and Readiness: Liveness says the process is running. Readiness says dependencies are available and traffic can be served. Avoid expensive checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-health-checks-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Expose liveness and readiness probes.",
+          "options": [
+            "Load Balancing",
+            "Health Checks and Readiness",
+            "Child Processes",
+            "Cluster and Multi-Core Scaling"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Health Checks and Readiness: Liveness says the process is running. Readiness says dependencies are available and traffic can be served. Avoid expensive checks."
+        },
+        {
+          "id": "nodejs-q-nodejs-docker-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Package Node.js applications with reproducible containers.",
+          "options": [
+            "Docker Deployment",
+            "Load Balancing",
+            "Structured Logging",
+            "Configuration and Secrets"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Docker Deployment: Use a pinned Node.js base image, install dependencies reproducibly, run as a non-root user, and use multi-stage builds to reduce image size."
+        },
+        {
+          "id": "nodejs-q-nodejs-docker-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Package Node.js applications with reproducible containers.",
+          "options": [
+            "Load Balancing",
+            "Structured Logging",
+            "Configuration and Secrets",
+            "Docker Deployment"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Docker Deployment: Use a pinned Node.js base image, install dependencies reproducibly, run as a non-root user, and use multi-stage builds to reduce image size."
+        },
+        {
+          "id": "nodejs-q-nodejs-docker-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Package Node.js applications with reproducible containers.",
+          "options": [
+            "Structured Logging",
+            "Configuration and Secrets",
+            "Docker Deployment",
+            "Load Balancing"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Docker Deployment: Use a pinned Node.js base image, install dependencies reproducibly, run as a non-root user, and use multi-stage builds to reduce image size."
+        },
+        {
+          "id": "nodejs-q-nodejs-docker-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Package Node.js applications with reproducible containers.",
+          "options": [
+            "Configuration and Secrets",
+            "Docker Deployment",
+            "Load Balancing",
+            "Structured Logging"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Docker Deployment: Use a pinned Node.js base image, install dependencies reproducibly, run as a non-root user, and use multi-stage builds to reduce image size."
+        },
+        {
+          "id": "nodejs-q-nodejs-production-1",
+          "question": "Which topic matches this Logging, Deployment, and Operations description: Run Node.js behind a reverse proxy with process supervision.",
+          "options": [
+            "Production Hosting",
+            "Configuration and Secrets",
+            "Environment Configuration and Secrets",
+            "Graceful Shutdown"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Production Hosting: Production hosting uses process managers or containers, reverse proxies, TLS, health checks, logs, metrics, restarts, and rolling deployments."
+        },
+        {
+          "id": "nodejs-q-nodejs-production-2",
+          "question": "Choose the Logging, Deployment, and Operations topic described as: Run Node.js behind a reverse proxy with process supervision.",
+          "options": [
+            "Configuration and Secrets",
+            "Environment Configuration and Secrets",
+            "Graceful Shutdown",
+            "Production Hosting"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Production Hosting: Production hosting uses process managers or containers, reverse proxies, TLS, health checks, logs, metrics, restarts, and rolling deployments."
+        },
+        {
+          "id": "nodejs-q-nodejs-production-3",
+          "question": "Identify the Logging, Deployment, and Operations topic for: Run Node.js behind a reverse proxy with process supervision.",
+          "options": [
+            "Environment Configuration and Secrets",
+            "Graceful Shutdown",
+            "Production Hosting",
+            "Configuration and Secrets"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Production Hosting: Production hosting uses process managers or containers, reverse proxies, TLS, health checks, logs, metrics, restarts, and rolling deployments."
+        },
+        {
+          "id": "nodejs-q-nodejs-production-4",
+          "question": "Which learning topic best fits this Logging, Deployment, and Operations description: Run Node.js behind a reverse proxy with process supervision.",
+          "options": [
+            "Graceful Shutdown",
+            "Production Hosting",
+            "Configuration and Secrets",
+            "Environment Configuration and Secrets"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Production Hosting: Production hosting uses process managers or containers, reverse proxies, TLS, health checks, logs, metrics, restarts, and rolling deployments."
+        }
+      ]
+    }
+  ]
+}

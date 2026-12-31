@@ -1,0 +1,235 @@
+{
+  "categories": [
+    {
+      "id": "js-basics",
+      "title": "JavaScript Fundamentals",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "variables-constants",
+          "title": "Variables & Constants",
+          "description": "Learn about let, const, and var declarations",
+          "details": "JavaScript provides three ways to declare variables: var, let, and const. Each has different scoping rules and use cases.",
+          "code": "// Variable declarations\nvar name = 'John'; // function scoped\nlet age = 25;      // block scoped\nconst PI = 3.14159; // block scoped, cannot be reassigned\n\n// Example usage\nfunction example() {\n  if (true) {\n    var localVar = 'var scoped';\n    let letVar = 'let scoped';\n    const constVar = 'const scoped';\n  }\n  console.log(localVar); // accessible\n  // console.log(letVar); // ReferenceError\n  // console.log(constVar); // ReferenceError\n}"
+        },
+        {
+          "id": "data-types",
+          "title": "Data Types",
+          "description": "Understanding JavaScript data types and type conversion",
+          "details": "JavaScript has primitive and reference data types. Understanding type coercion and conversion is crucial for writing robust code.",
+          "code": "// Primitive types\nlet str = 'Hello';           // String\nlet num = 42;                // Number\nlet bool = true;              // Boolean\nlet nothing = null;           // Null\nlet notDefined;               // Undefined\nlet sym = Symbol('id');       // Symbol\nlet bigInt = 123n;            // BigInt\n\n// Reference types\nlet obj = { name: 'John' };   // Object\nlet arr = [1, 2, 3];         // Array\nlet func = function() {};     // Function\n\n// Type checking\nconsole.log(typeof str);      // 'string'\nconsole.log(typeof num);      // 'number'\nconsole.log(typeof obj);      // 'object'"
+        },
+        {
+          "id": "operators",
+          "title": "Operators",
+          "description": "Arithmetic, comparison, and logical operators",
+          "details": "JavaScript provides various operators for performing operations on values and variables.",
+          "code": "// Arithmetic operators\nlet a = 10, b = 5;\nconsole.log(a + b);  // 15 (addition)\nconsole.log(a - b);  // 5  (subtraction)\nconsole.log(a * b);  // 50 (multiplication)\nconsole.log(a / b);  // 2  (division)\nconsole.log(a % b);  // 0  (modulus)\n\n// Comparison operators\nconsole.log(a === b); // false (strict equality)\nconsole.log(a !== b); // true  (strict inequality)\nconsole.log(a > b);   // true  (greater than)\nconsole.log(a <= b);  // false (less than or equal)\n\n// Logical operators\nlet x = true, y = false;\nconsole.log(x && y);  // false (logical AND)\nconsole.log(x || y);  // true  (logical OR)\nconsole.log(!x);      // false (logical NOT)"
+        },
+        {
+          "id": "control-flow",
+          "title": "Control Flow",
+          "description": "Conditional statements and loops",
+          "details": "Control flow statements allow you to control the execution flow of your code based on conditions and iterations.",
+          "code": "// If/else statements\nlet score = 85;\nif (score >= 90) {\n  console.log('Excellent');\n} else if (score >= 70) {\n  console.log('Good');\n} else {\n  console.log('Needs improvement');\n}\n\n// Switch statement\nlet day = 'Monday';\nswitch (day) {\n  case 'Monday':\n    console.log('Start of week');\n    break;\n  case 'Friday':\n    console.log('End of week');\n    break;\n  default:\n    console.log('Middle of week');\n}\n\n// For loop\nfor (let i = 0; i < 5; i++) {\n  console.log(i);\n}\n\n// While loop\nlet count = 0;\nwhile (count < 3) {\n  console.log(count);\n  count++;\n}"
+        },
+        {
+          "id": "functions",
+          "title": "Functions",
+          "description": "Function declarations, expressions, and arrow functions",
+          "details": "Functions are reusable blocks of code that perform specific tasks. JavaScript provides multiple ways to define functions.",
+          "code": "// Function declaration\nfunction greet(name) {\n  return `Hello, ${name}!`;\n}\n\n// Function expression\nconst add = function(a, b) {\n  return a + b;\n};\n\n// Arrow function\nconst multiply = (a, b) => a * b;\n\n// Function with default parameters\nfunction greetWithDefault(name = 'Guest') {\n  return `Hello, ${name}!`;\n}\n\n// Function with rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\n\n// Usage\nconsole.log(greet('John'));           // Hello, John!\nconsole.log(greetWithDefault());     // Hello, Guest!\nconsole.log(sum(1, 2, 3, 4, 5));     // 15"
+        }
+      ]
+    },
+    {
+      "id": "js-arrays",
+      "title": "Arrays & Objects",
+      "icon": "list-outline",
+      "topics": [
+        {
+          "id": "array-methods",
+          "title": "Array Methods",
+          "description": "Essential array manipulation methods",
+          "details": "JavaScript provides powerful array methods for transformation, filtering, and reduction operations.",
+          "code": "// Map - transform each element\nconst numbers = [1, 2, 3, 4];\nconst doubled = numbers.map(x => x * 2); // [2, 4, 6, 8]\n\n// Filter - select elements\nconst evens = numbers.filter(x => x % 2 === 0); // [2, 4]\n\n// Reduce - accumulate values\nconst sum = numbers.reduce((total, x) => total + x, 0); // 10\n\n// ForEach - execute function for each element\nnumbers.forEach(x => console.log(x));\n\n// Find - search for element\nconst found = numbers.find(x => x > 2); // 3\n\n// Some/Every - test conditions\nconst hasEven = numbers.some(x => x % 2 === 0); // true\nconst allPositive = numbers.every(x => x > 0); // true"
+        },
+        {
+          "id": "object-manipulation",
+          "title": "Object Manipulation",
+          "description": "Working with objects and their properties",
+          "details": "Objects are fundamental in JavaScript. Learn how to manipulate, create, and work with object properties.",
+          "code": "// Object creation\nconst person = {\n  name: 'John',\n  age: 30,\n  greet() {\n    return `Hello, I'm ${this.name}`;\n  }\n};\n\n// Object methods\nconst keys = Object.keys(person); // ['name', 'age', 'greet']\nconst values = Object.values(person); // ['John', 30, function]\nconst entries = Object.entries(person); // [['name', 'John'], ...]\n\n// Object.assign - merge objects\nconst merged = Object.assign({}, person, { city: 'New York' });\n\n// Object spread operator (ES2018+)\nconst spread = { ...person, country: 'USA' };\n\n// Property access\nconsole.log(person.name); // dot notation\nconsole.log(person['age']); // bracket notation\n\n// Dynamic properties\nconst propName = 'name';\nconsole.log(person[propName]); // 'John'"
+        },
+        {
+          "id": "destructuring",
+          "title": "Destructuring",
+          "description": "Extract values from arrays and objects",
+          "details": "Destructuring provides a clean syntax for extracting values from arrays and objects into distinct variables.",
+          "code": "// Array destructuring\nconst [first, second, ...rest] = [1, 2, 3, 4, 5];\nconsole.log(first, second, rest); // 1, 2, [3, 4, 5]\n\n// Skip elements\nconst [, , third] = [1, 2, 3, 4]; // third = 3\n\n// Default values\nconst [x = 0, y = 0] = [5]; // x = 5, y = 0\n\n// Object destructuring\nconst { name, age } = { name: 'John', age: 30, city: 'NYC' };\nconsole.log(name, age); // 'John', 30\n\n// Rename variables\nconst { name: fullName, age: years } = person;\n\n// Default values\nconst { country = 'USA' } = person;\n\n// Nested destructuring\nconst user = {\n  profile: {\n    name: 'Jane',\n    address: {\n      city: 'Boston'\n    }\n  }\n};\nconst { profile: { name, address: { city } } } = user;"
+        },
+        {
+          "id": "spread-operator",
+          "title": "Spread Operator",
+          "description": "Expand arrays and objects",
+          "details": "The spread operator (...) allows you to expand arrays and objects into individual elements or properties.",
+          "code": "// Array spread\nconst arr1 = [1, 2, 3];\nconst arr2 = [4, 5, 6];\nconst combined = [...arr1, ...arr2]; // [1, 2, 3, 4, 5, 6]\n\n// Copy array\nconst copy = [...arr1];\n\n// Add elements\nconst withExtra = [0, ...arr1, 7]; // [0, 1, 2, 3, 7]\n\n// Object spread\nconst obj1 = { a: 1, b: 2 };\nconst obj2 = { c: 3, d: 4 };\nconst merged = { ...obj1, ...obj2 }; // { a: 1, b: 2, c: 3, d: 4 }\n\n// Override properties\nconst overridden = { ...obj1, b: 99 }; // { a: 1, b: 99 }\n\n// Function arguments\nfunction sum(...numbers) {\n  return numbers.reduce((total, x) => total + x, 0);\n}\nconsole.log(sum(1, 2, 3, 4, 5)); // 15"
+        }
+      ]
+    },
+    {
+      "id": "js-async",
+      "title": "Asynchronous JavaScript",
+      "icon": "time-outline",
+      "topics": [
+        {
+          "id": "callbacks",
+          "title": "Callbacks",
+          "description": "Functions as parameters for async operations",
+          "details": "Callbacks are the foundation of asynchronous programming in JavaScript, though they can lead to callback hell.",
+          "code": "// Basic callback\nfunction fetchData(callback) {\n  setTimeout(() => {\n    callback('Data loaded');\n  }, 1000);\n}\n\nfetchData((data) => {\n  console.log(data); // 'Data loaded'\n});\n\n// Callback hell example\nloadUser((user) => {\n  loadPosts(user.id, (posts) => {\n    loadComments(posts[0].id, (comments) => {\n      console.log(comments);\n    });\n  });\n});\n\n// Error handling with callbacks\nfunction fetchWithError(callback) {\n  setTimeout(() => {\n    const error = Math.random() > 0.5;\n    if (error) {\n      callback(new Error('Failed to load'));\n    } else {\n      callback(null, 'Success');\n    }\n  }, 1000);\n}"
+        },
+        {
+          "id": "promises",
+          "title": "Promises",
+          "description": "Better way to handle async operations",
+          "details": "Promises provide a cleaner way to handle asynchronous operations and avoid callback hell.",
+          "code": "// Creating promises\nconst promise = new Promise((resolve, reject) => {\n  setTimeout(() => {\n    const success = true;\n    if (success) {\n      resolve('Operation successful');\n    } else {\n      reject(new Error('Operation failed'));\n    }\n  }, 1000);\n});\n\n// Consuming promises\npromise\n  .then(result => console.log(result))\n  .catch(error => console.error(error))\n  .finally(() => console.log('Cleanup'));\n\n// Promise chaining\nfetchData()\n  .then(data => processData(data))\n  .then(processed => saveData(processed))\n  .then(saved => console.log('Saved:', saved))\n  .catch(error => console.error('Error:', error));\n\n// Static methods\nPromise.resolve('Immediate success');\nPromise.reject(new Error('Immediate failure'));\nPromise.all([promise1, promise2, promise3]); // Wait for all\nPromise.race([promise1, promise2]); // Wait for first"
+        },
+        {
+          "id": "async-await",
+          "title": "Async/Await",
+          "description": "Syntactic sugar for promises",
+          "details": "Async/await makes asynchronous code look and behave like synchronous code, making it easier to read and maintain.",
+          "code": "// Async function\nasync function fetchData() {\n  try {\n    const response = await fetch('/api/data');\n    const data = await response.json();\n    return data;\n  } catch (error) {\n    console.error('Error:', error);\n    throw error;\n  }\n}\n\n// Using async function\nasync function main() {\n  try {\n    const data = await fetchData();\n    console.log(data);\n  } catch (error) {\n    console.error('Failed to fetch data');\n  }\n}\n\n// Parallel execution\nasync function fetchMultiple() {\n  const [users, posts, comments] = await Promise.all([\n    fetch('/api/users'),\n    fetch('/api/posts'),\n    fetch('/api/comments')\n  ]);\n  return { users, posts, comments };\n}\n\n// Sequential execution\nasync function processItems(items) {\n  for (const item of items) {\n    await processItem(item);\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "interview-basics",
+      "title": "Common Interview Questions",
+      "icon": "checkmark-circle-outline",
+      "topics": [
+        {
+          "id": "hoisting",
+          "title": "Hoisting",
+          "description": "Understanding variable and function hoisting in JavaScript",
+          "details": "Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope (script or function).",
+          "code": "// Function hoisting\nhoistedFunction(); // Works because function declarations are hoisted\n\nfunction hoistedFunction() {\n  console.log('I am hoisted!');\n}\n\n// Variable hoisting\nconsole.log(hoistedVar); // undefined (not ReferenceError)\nvar hoistedVar = 'I am hoisted';\n\nconsole.log(notHoistedLet); // ReferenceError\nlet notHoistedLet = 'I am not hoisted';"
+        },
+        {
+          "id": "closures",
+          "title": "Closures",
+          "description": "Understanding closures and lexical scope",
+          "details": "A closure is the combination of a function bundled together with references to its surrounding state (the lexical environment).",
+          "code": "// Basic closure\nfunction outerFunction(x) {\n  return function(y) {\n    return x + y; // x is remembered from outer scope\n  };\n}\n\nconst addFive = outerFunction(5);\nconsole.log(addFive(3)); // 8\n\n// Closure with private variables\nfunction counter() {\n  let count = 0;\n  return {\n    increment: function() { count++; return count; },\n    decrement: function() { count--; return count; },\n    getCount: function() { return count; }\n  };\n}"
+        },
+        {
+          "id": "this-keyword",
+          "title": "This Keyword",
+          "description": "Understanding the 'this' keyword in different contexts",
+          "details": "The 'this' keyword refers to the object it belongs to, depending on how the function is called.",
+          "code": "// Global context\nconsole.log(this); // Window object (in browser)\n\n// Function context\nfunction regularFunction() {\n  return this; // undefined in strict mode, Window in non-strict\n}\n\n// Method context\nconst obj = {\n  name: 'John',\n  getName: function() {\n    return this.name; // 'this' refers to obj\n  }\n};\n\n// Constructor context\nfunction Person(name) {\n  this.name = name; // 'this' refers to new instance\n}\n\n// Arrow function context\nconst arrowFunction = () => {\n  return this; // Inherits 'this' from surrounding scope\n};"
+        },
+        {
+          "id": "type-coercion",
+          "title": "Type Coercion",
+          "description": "Understanding JavaScript's automatic type conversion",
+          "details": "Type coercion is the process of converting a value from one type to another, either implicitly or explicitly.",
+          "code": "== vs ===\nconsole.log(5 == '5');    // true (type coercion)\nconsole.log(5 === '5');   // false (strict equality)\n\n// Implicit coercion\nconsole.log('5' * 2);     // 10 (string to number)\nconsole.log('5' + 2);     // '52' (number to string)\nconsole.log(true + 1);    // 2 (boolean to number)\nconsole.log(false + 1);   // 1 (boolean to number)\n\n// Falsy values\nconsole.log(Boolean(0));        // false\nconsole.log(Boolean(''));       // false\nconsole.log(Boolean(null));      // false\nconsole.log(Boolean(undefined)); // false\nconsole.log(Boolean(false));     // false\nconsole.log(Boolean(NaN));       // false"
+        }
+      ]
+    },
+    {
+      "id": "problem-solving",
+      "title": "Problem Solving Patterns",
+      "icon": "build-outline",
+      "topics": [
+        {
+          "id": "two-pointers",
+          "title": "Two Pointers",
+          "description": "Array/string traversal technique using two pointers",
+          "details": "Two pointers technique is used to search pairs in a sorted array or string by maintaining two indices.",
+          "code": "// Two sum problem with two pointers\nfunction twoSum(numbers, target) {\n  let left = 0;\n  let right = numbers.length - 1;\n  \n  while (left < right) {\n    const sum = numbers[left] + numbers[right];\n    if (sum === target) {\n      return [left + 1, right + 1];\n    } else if (sum < target) {\n      left++;\n    } else {\n      right--;\n    }\n  }\n  return [];\n}"
+        },
+        {
+          "id": "sliding-window",
+          "title": "Sliding Window",
+          "description": "Fixed-size window technique for array problems",
+          "details": "Sliding window is used to find subarrays of a given size that meet certain conditions.",
+          "code": "// Maximum sum of subarray of size k\nfunction maxSumSubarray(arr, k) {\n  let maxSum = 0;\n  let windowSum = 0;\n  \n  // Calculate sum of first window\n  for (let i = 0; i < k; i++) {\n    windowSum += arr[i];\n  }\n  maxSum = windowSum;\n  \n  // Slide the window\n  for (let i = k; i < arr.length; i++) {\n    windowSum = windowSum - arr[i - k] + arr[i];\n    maxSum = Math.max(maxSum, windowSum);\n  }\n  \n  return maxSum;\n}"
+        },
+        {
+          "id": "recursion",
+          "title": "Recursion",
+          "description": "Function calling itself to solve problems",
+          "details": "Recursion breaks down problems into smaller subproblems until reaching a base case.",
+          "code": "// Factorial using recursion\nfunction factorial(n) {\n  if (n <= 1) return 1; // Base case\n  return n * factorial(n - 1); // Recursive case\n}\n\n// Fibonacci using recursion\nfunction fibonacci(n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\n// Tree traversal\nfunction traverseTree(node) {\n  if (!node) return;\n  console.log(node.value);\n  traverseTree(node.left);\n  traverseTree(node.right);\n}"
+        }
+      ]
+    },
+    {
+      "id": "es6-features",
+      "title": "ES6+ Features",
+      "icon": "rocket-outline",
+      "topics": [
+        {
+          "id": "arrow-functions",
+          "title": "Arrow Functions",
+          "description": "Concise function syntax with lexical 'this'",
+          "details": "Arrow functions provide a shorter syntax and don't have their own 'this' binding.",
+          "code": "// Traditional function\nfunction add(a, b) {\n  return a + b;\n}\n\n// Arrow function\nconst addArrow = (a, b) => a + b;\n\n// Single parameter (no parentheses needed)\nconst square = x => x * x;\n\n// No parameters\nconst getRandom = () => Math.random();\n\n// Multiple statements (need braces and return)\nconst complex = (a, b) => {\n  const result = a + b;\n  return result * 2;\n};"
+        },
+        {
+          "id": "template-literals",
+          "title": "Template Literals",
+          "description": "String interpolation and multi-line strings",
+          "details": "Template literals allow embedded expressions and multi-line strings using backticks.",
+          "code": "// String interpolation\nconst name = 'John';\nconst age = 25;\nconst message = `Hello, I'm ${name} and I'm ${age} years old`;\n\n// Multi-line strings\nconst html = `\n  <div>\n    <h1>${name}</h1>\n    <p>Age: ${age}</p>\n  </div>\n`;\n\n// Expression evaluation\nconst price = 19.99;\nconst tax = 0.08;\nconst total = `Total: $${(price * (1 + tax)).toFixed(2)}`;"
+        },
+        {
+          "id": "destructuring",
+          "title": "Destructuring",
+          "description": "Extract values from arrays and objects",
+          "details": "Destructuring provides a clean syntax for unpacking values from arrays and objects.",
+          "code": "// Array destructuring\nconst [first, second, ...rest] = [1, 2, 3, 4, 5];\nconsole.log(first, second, rest); // 1, 2, [3, 4, 5]\n\n// Object destructuring\nconst person = { name: 'John', age: 30, city: 'NYC' };\nconst { name, age } = person;\n\n// Renaming\nconst { name: fullName, age: years } = person;\n\n// Default values\nconst { country = 'USA' } = person;"
+        },
+        {
+          "id": "modules",
+          "title": "ES6 Modules",
+          "description": "Import and export syntax for modular code",
+          "details": "ES6 modules provide a standardized way to organize and share code between files.",
+          "code": "// Exporting (math.js)\nexport const PI = 3.14159;\nexport function add(a, b) {\n  return a + b;\n}\nexport default function multiply(a, b) {\n  return a * b;\n}\n\n// Importing\nimport multiply, { PI, add } from './math';\nimport * as math from './math';\n\n// Re-exporting\nexport { add, PI } from './math';"
+        }
+      ]
+    },
+    {
+      "id": "syntax-cheatsheet",
+      "title": "Syntax Cheatsheet",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "variable-declaration",
+          "title": "Variable Declaration",
+          "description": "Different ways to declare variables in JavaScript",
+          "details": "JavaScript provides multiple ways to declare variables with different scopes and behaviors.",
+          "code": "// Variable declarations\nvar x = 5;        // Function scoped, can be redeclared\nlet y = 10;       // Block scoped, cannot be redeclared\nconst z = 15;      // Block scoped, cannot be reassigned\n\n// Hoisting behavior\nconsole.log(a);    // undefined (var is hoisted)\nconsole.log(b);    // ReferenceError (let is not hoisted)\nconsole.log(c);    // ReferenceError (const is not hoisted)\n\nvar a = 1;\nlet b = 2;\nconst c = 3;"
+        },
+        {
+          "id": "function-syntax",
+          "title": "Function Syntax",
+          "description": "Different ways to define functions in JavaScript",
+          "details": "JavaScript provides multiple function declaration and expression syntaxes.",
+          "code": "// Function declaration\nfunction declaration(a, b) {\n  return a + b;\n}\n\n// Function expression\nconst expression = function(a, b) {\n  return a + b;\n};\n\n// Arrow function\nconst arrow = (a, b) => a + b;\n\n// Method shorthand\nconst obj = {\n  method(a, b) {\n    return a + b;\n  }\n};"
+        },
+        {
+          "id": "loop-patterns",
+          "title": "Loop Patterns",
+          "description": "Different ways to iterate over data structures",
+          "details": "JavaScript provides multiple loop constructs for different iteration needs.",
+          "code": "// For loop\nfor (let i = 0; i < 5; i++) {\n  console.log(i);\n}\n\n// While loop\nlet count = 0;\nwhile (count < 5) {\n  console.log(count);\n  count++;\n}\n\n// For...of loop (iterables)\nconst arr = [1, 2, 3];\nfor (const item of arr) {\n  console.log(item);\n}\n\n// For...in loop (objects)\nconst obj = { a: 1, b: 2 };\nfor (const key in obj) {\n  console.log(key, obj[key]);\n}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "categories": [
+    {
+      "id": "react-components",
+      "title": "Components and JSX",
+      "icon": "code-slash-outline",
+      "topics": [
+        {
+          "id": "react-function-components",
+          "title": "Function Components",
+          "description": "Create reusable UI with JavaScript function components.",
+          "details": "A React component is a function that returns UI. Component names begin with a capital letter, and components can be composed to build larger interfaces.",
+          "code": "function Greeting() {\n  return <h1>Hello, React</h1>;\n}\n\nfunction App() {\n  return <main><Greeting /></main>;\n}"
+        },
+        {
+          "id": "react-jsx",
+          "title": "JSX and Expressions",
+          "description": "Combine markup and JavaScript expressions in JSX.",
+          "details": "JSX is syntax for describing UI. JavaScript expressions can be embedded inside braces, and attributes use JSX naming conventions.",
+          "code": "const user = { name: 'Ada' };\n\nfunction Greeting() {\n  return <p className=\"greeting\">Hello, {user.name}</p>;\n}"
+        },
+        {
+          "id": "react-props",
+          "title": "Props and Component Composition",
+          "description": "Pass values and nested content between components.",
+          "details": "Props are read-only inputs from a parent. The special children prop lets a component wrap and compose other UI.",
+          "code": "function Panel({ title, children }) {\n  return <section><h2>{title}</h2>{children}</section>;\n}\n\n<Panel title=\"Profile\"><p>Welcome</p></Panel>"
+        },
+        {
+          "id": "react-children",
+          "title": "Children and Slots",
+          "description": "Compose layouts with children, named slots, and render props.",
+          "details": "children supports nested UI. Named slots can be represented by separate props, and render props can delegate rendering behavior.",
+          "code": "function Card({ header, children }) {\n  return <article><header>{header}</header>{children}</article>;\n}"
+        },
+        {
+          "id": "react-fragments",
+          "title": "Fragments",
+          "description": "Return multiple elements without adding a DOM wrapper.",
+          "details": "Fragments group elements without a wrapper node. Short syntax <>...</> is convenient, while Fragment supports keys.",
+          "code": "function Details() {\n  return <><h2>Details</h2><p>Content</p></>;\n}"
+        }
+      ]
+    },
+    {
+      "id": "react-state",
+      "title": "State and Events",
+      "icon": "code-outline",
+      "topics": [
+        {
+          "id": "react-usestate",
+          "title": "State with useState",
+          "description": "Keep component data and update the UI in response to actions.",
+          "details": "useState returns the current state and a setter. Calling the setter schedules a render with the new state; do not mutate state directly.",
+          "code": "import { useState } from 'react';\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  return <button onClick={() => setCount(value => value + 1)}>Count: {count}</button>;\n}"
+        },
+        {
+          "id": "react-forms",
+          "title": "Handling Form Input",
+          "description": "Connect an input element to component state.",
+          "details": "A controlled input receives its value from state and updates that state in its change handler.",
+          "code": "function NameField() {\n  const [name, setName] = useState('');\n  return <input value={name} onChange={event => setName(event.target.value)} />;\n}"
+        },
+        {
+          "id": "react-events",
+          "title": "Events and SyntheticEvent",
+          "description": "Handle clicks, forms, keyboard events, and event propagation.",
+          "details": "React uses a unified SyntheticEvent system. event.preventDefault and stopPropagation control browser/default behavior.",
+          "code": "function SubmitForm() {\n  function submit(event) {\n    event.preventDefault();\n    console.log('submitted');\n  }\n  return <form onSubmit={submit}><button>Submit</button></form>;\n}"
+        },
+        {
+          "id": "react-state-updater",
+          "title": "State Updater Functions",
+          "description": "Use functional updates for sequential state changes.",
+          "details": "When the next state depends on the previous state, pass a function to the setter so React processes queued updates in order.",
+          "code": "setCount(previous => previous + 1);\nsetCount(previous => previous + 1);"
+        },
+        {
+          "id": "react-state-immutability",
+          "title": "Immutable State Updates",
+          "description": "Update objects and arrays without mutating existing state.",
+          "details": "Create new objects/arrays for state updates. Immutable updates allow React to detect changes and avoid accidental shared mutation.",
+          "code": "setUser(previous => ({ ...previous, name: 'Ada' }));\nsetItems(previous => [...previous, newItem]);"
+        },
+        {
+          "id": "react-reducer",
+          "title": "State with useReducer",
+          "description": "Model complex state transitions with actions and a reducer.",
+          "details": "useReducer is useful for complex state with many transitions. A reducer receives previous state and an action and returns next state.",
+          "code": "function reducer(state, action) {\n  if (action.type === 'increment') return { count: state.count + 1 };\n  return state;\n}\nconst [state, dispatch] = useReducer(reducer, { count: 0 });"
+        }
+      ]
+    },
+    {
+      "id": "react-rendering",
+      "title": "Rendering Patterns",
+      "icon": "grid-outline",
+      "topics": [
+        {
+          "id": "react-conditional-lists",
+          "title": "Conditional and List Rendering",
+          "description": "Render UI based on state and give list items stable keys.",
+          "details": "Use JavaScript expressions for conditional UI. Provide a stable key so React can identify list items between renders.",
+          "code": "function TaskList({ tasks }) {\n  if (tasks.length === 0) return <p>No tasks yet.</p>;\n  return <ul>{tasks.map(task => <li key={task.id}>{task.title}</li>)}</ul>;\n}"
+        },
+        {
+          "id": "react-key",
+          "title": "Keys and Reconciliation",
+          "description": "Use stable keys so React preserves the correct component state.",
+          "details": "Keys identify list items across renders. They should be stable, unique among siblings, and not derived from array position when items reorder.",
+          "code": "items.map(item => <Todo key={item.id} todo={item} />)"
+        },
+        {
+          "id": "react-rendering-process",
+          "title": "Render and Commit",
+          "description": "Understand rendering, reconciliation, and DOM commit.",
+          "details": "React renders component output, reconciles it with the previous tree, and commits DOM changes. Rendering should be pure.",
+          "code": "function Price({ amount }) {\n  return <strong>{amount.toFixed(2)}</strong>;\n}"
+        },
+        {
+          "id": "react-purity",
+          "title": "Pure Components and Strict Mode",
+          "description": "Keep render functions pure and use StrictMode for development checks.",
+          "details": "A component render should not mutate external values. StrictMode calls render functions twice in development to expose impure behavior.",
+          "code": "<StrictMode><App /></StrictMode>"
+        }
+      ]
+    },
+    {
+      "id": "react-hooks",
+      "title": "Core Hooks",
+      "icon": "git-branch-outline",
+      "topics": [
+        {
+          "id": "react-useeffect",
+          "title": "Synchronizing with Effects",
+          "description": "Use useEffect to synchronize with external systems.",
+          "details": "Effects are for synchronizing a component with systems outside React. Return cleanup to release subscriptions or timers.",
+          "code": "useEffect(() => {\n  const timer = setInterval(() => setNow(new Date()), 1000);\n  return () => clearInterval(timer);\n}, []);"
+        },
+        {
+          "id": "react-usememo",
+          "title": "useMemo",
+          "description": "Memoize expensive calculations.",
+          "details": "useMemo caches a calculation until dependencies change. It is a performance optimization, not a semantic guarantee.",
+          "code": "const visible = useMemo(() => items.filter(item => item.active), [items]);"
+        },
+        {
+          "id": "react-usecallback",
+          "title": "useCallback",
+          "description": "Preserve callback identity between renders.",
+          "details": "useCallback returns a memoized callback until dependencies change. Use it when a stable function identity matters, such as memoized child props.",
+          "code": "const save = useCallback(() => api.save(item), [item]);"
+        },
+        {
+          "id": "react-uselayouteffect",
+          "title": "useLayoutEffect",
+          "description": "Measure layout before the browser paints.",
+          "details": "useLayoutEffect runs synchronously after DOM mutations before paint. Prefer useEffect for normal synchronization.",
+          "code": "useLayoutEffect(() => {\n  setHeight(element.getBoundingClientRect().height);\n}, []);"
+        },
+        {
+          "id": "react-useimperativehandle",
+          "title": "useImperativeHandle",
+          "description": "Expose a controlled imperative API through a ref.",
+          "details": "useImperativeHandle customizes the ref value exposed by a component. Prefer declarative props unless imperative control is necessary.",
+          "code": "useImperativeHandle(ref, () => ({ focus: () => input.current?.focus() }), []);"
+        },
+        {
+          "id": "react-custom-hooks",
+          "title": "Custom Hooks",
+          "description": "Reuse stateful logic in functions beginning with use.",
+          "details": "A custom hook extracts reusable stateful behavior. Hook rules apply inside custom hooks and all hooks must run in a stable order.",
+          "code": "function useLocalStorage(key, initial) {\n  const [value, setValue] = useState(() => JSON.parse(localStorage.getItem(key)) ?? initial);\n  useEffect(() => localStorage.setItem(key, JSON.stringify(value)), [key, value]);\n  return [value, setValue];\n}"
+        }
+      ]
+    },
+    {
+      "id": "react-context",
+      "title": "Context and Dependency Sharing",
+      "icon": "layers-outline",
+      "topics": [
+        {
+          "id": "react-context-basics",
+          "title": "createContext and Provider",
+          "description": "Share values through a component tree without prop drilling.",
+          "details": "Context supplies values to descendants. A Provider updates consumers, and useContext reads the nearest provider value.",
+          "code": "const ThemeContext = createContext('light');\n<ThemeContext.Provider value=\"dark\"><App /></ThemeContext.Provider>"
+        },
+        {
+          "id": "react-context-performance",
+          "title": "Context Performance",
+          "description": "Avoid unnecessary context renders with value design.",
+          "details": "Every context consumer renders when its provider value changes. Split contexts and memoize provider values for stable dependencies.",
+          "code": "const value = useMemo(() => ({ user, login }), [user, login]);"
+        },
+        {
+          "id": "react-composition",
+          "title": "Composition over Inheritance",
+          "description": "Reuse behavior through composition and component boundaries.",
+          "details": "React favors composition. Build reusable layouts and behavior by passing components/children rather than using class inheritance.",
+          "code": "function Page({ sidebar, content }) {\n  return <main><aside>{sidebar}</aside><section>{content}</section></main>;\n}"
+        }
+      ]
+    },
+    {
+      "id": "react-refs",
+      "title": "Refs and DOM Access",
+      "icon": "locate-outline",
+      "topics": [
+        {
+          "id": "react-useref",
+          "title": "useRef",
+          "description": "Store mutable values and access DOM nodes.",
+          "details": "useRef returns a stable object with a current property. Updating ref.current does not render; refs are useful for DOM access and instance values.",
+          "code": "const input = useRef(null);\ninput.current?.focus();"
+        },
+        {
+          "id": "react-forward-ref",
+          "title": "Forwarding Refs",
+          "description": "Pass a ref through a custom component to a DOM element.",
+          "details": "forwardRef lets a parent access a DOM element or imperative handle inside a child component.",
+          "code": "const Input = forwardRef((props, ref) => <input ref={ref} {...props} />);"
+        },
+        {
+          "id": "react-dom-apis",
+          "title": "React DOM APIs",
+          "description": "Use createPortal, flushSync, and DOM integration APIs.",
+          "details": "createPortal renders UI into another DOM node. flushSync forces a synchronous update for integration with non-React APIs.",
+          "code": "createPortal(<Modal />, document.body)"
+        }
+      ]
+    },
+    {
+      "id": "react-data",
+      "title": "Data Fetching and Async UI",
+      "icon": "cloud-outline",
+      "topics": [
+        {
+          "id": "react-fetch-effect",
+          "title": "Fetching with Effects",
+          "description": "Load data with fetch and handle loading/error states.",
+          "details": "An effect can fetch data, but it should ignore stale responses and abort requests during cleanup.",
+          "code": "useEffect(() => {\n  const controller = new AbortController();\n  fetch('/api/users', { signal: controller.signal }).then(...);\n  return () => controller.abort();\n}, []);"
+        },
+        {
+          "id": "react-suspense",
+          "title": "Suspense",
+          "description": "Show fallback UI while content is loading.",
+          "details": "Suspense catches a component's suspended rendering and displays fallback UI. It is commonly used with lazy components and data libraries.",
+          "code": "<Suspense fallback={<p>Loading…</p>}><Profile /></Suspense>"
+        },
+        {
+          "id": "react-lazy",
+          "title": "lazy and Code Splitting",
+          "description": "Load components only when they are needed.",
+          "details": "React.lazy dynamically imports a component. Suspense supplies fallback UI while the module loads.",
+          "code": "const Reports = lazy(() => import('./Reports'));"
+        },
+        {
+          "id": "react-error-boundary",
+          "title": "Error Boundaries",
+          "description": "Catch render/lifecycle errors in a component subtree.",
+          "details": "A class error boundary catches rendering, lifecycle, and child constructor errors. It cannot catch event-handler or asynchronous errors.",
+          "code": "class Boundary extends Component {\n  state = { failed: false };\n  static getDerivedStateFromError() { return { failed: true }; }\n  render() { return this.state.failed ? <p>Failed</p> : this.props.children; }\n}"
+        },
+        {
+          "id": "react-server-data",
+          "title": "Data Libraries",
+          "description": "Use React Query, SWR, or similar libraries for caching and synchronization.",
+          "details": "Data libraries manage caching, deduplication, retries, invalidation, optimistic updates, and background refetching.",
+          "code": "const { data, isLoading } = useQuery({ queryKey: ['users'], queryFn: loadUsers });"
+        }
+      ]
+    },
+    {
+      "id": "react-routing",
+      "title": "Routing",
+      "icon": "navigate-outline",
+      "topics": [
+        {
+          "id": "react-router-basics",
+          "title": "React Router Basics",
+          "description": "Define routes, links, and nested layouts.",
+          "details": "React Router maps URLs to components. BrowserRouter enables history navigation, Routes matches paths, and Link avoids full page reloads.",
+          "code": "<BrowserRouter><Routes><Route path=\"/\" element={<Home />} /><Route path=\"/users/:id\" element={<User />} /></Routes></BrowserRouter>"
+        },
+        {
+          "id": "react-router-params",
+          "title": "Params and Search",
+          "description": "Read route params, query strings, and location state.",
+          "details": "useParams reads path parameters, useSearchParams reads query values, and useLocation exposes the current location.",
+          "code": "const { id } = useParams();\nconst [searchParams] = useSearchParams();"
+        },
+        {
+          "id": "react-router-navigation",
+          "title": "Navigation and Guards",
+          "description": "Navigate programmatically and protect routes.",
+          "details": "useNavigate performs imperative navigation. Route guards can redirect unauthenticated users or block navigation.",
+          "code": "const navigate = useNavigate();\nnavigate('/dashboard', { replace: true });"
+        },
+        {
+          "id": "react-router-loaders",
+          "title": "Loaders and Actions",
+          "description": "Load route data and process route mutations.",
+          "details": "Modern React Router loaders fetch route data before rendering, while actions handle form submissions and mutations.",
+          "code": "const router = createBrowserRouter([{ path: '/users', loader: loadUsers, element: <Users /> }]);"
+        }
+      ]
+    },
+    {
+      "id": "react-state-management",
+      "title": "State Management",
+      "icon": "git-branch-outline",
+      "topics": [
+        {
+          "id": "react-redux",
+          "title": "Redux Toolkit",
+          "description": "Manage global state with slices, reducers, and selectors.",
+          "details": "Redux Toolkit simplifies store setup, immutable updates, async thunks, and selector logic.",
+          "code": "const counterSlice = createSlice({ name: 'counter', initialState: 0, reducers: { increment: state => state + 1 } });"
+        },
+        {
+          "id": "react-zustand",
+          "title": "Zustand",
+          "description": "Use a small external store with hooks.",
+          "details": "Zustand provides a compact store API and selector-based subscriptions without a provider.",
+          "code": "const useCart = create(set => ({ count: 0, add: () => set(state => ({ count: state.count + 1 })) }));"
+        },
+        {
+          "id": "react-recoil-jotai",
+          "title": "Atomic State",
+          "description": "Use atoms and derived state for fine-grained updates.",
+          "details": "Atomic state libraries split state into small units and derive values. They can reduce broad subscriptions.",
+          "code": "const countAtom = atom(0);\nconst doubleAtom = atom(get => get(countAtom) * 2);"
+        },
+        {
+          "id": "react-state-choice",
+          "title": "Choosing State Architecture",
+          "description": "Choose local, context, server, URL, or external state appropriately.",
+          "details": "Keep state at the lowest useful level. Server state belongs in a cache/data library, URL state belongs in routing, and global UI state should be deliberate.",
+          "code": "const [open, setOpen] = useState(false); // local UI state\nconst user = useQuery(...); // server state"
+        }
+      ]
+    },
+    {
+      "id": "react-forms-advanced",
+      "title": "Forms and Validation",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "react-controlled-forms",
+          "title": "Controlled Forms",
+          "description": "Drive form values with React state.",
+          "details": "Controlled forms keep values in state and validate on change or submit.",
+          "code": "const [email, setEmail] = useState('');\n<input value={email} onChange={event => setEmail(event.target.value)} />"
+        },
+        {
+          "id": "react-uncontrolled",
+          "title": "Uncontrolled Forms",
+          "description": "Use DOM form values and refs for simple forms.",
+          "details": "Uncontrolled inputs keep their own DOM value. Use FormData or refs to read values at submit.",
+          "code": "function Form() {\n  function submit(event) { event.preventEvent; const data = new FormData(event.currentTarget); }\n}"
+        },
+        {
+          "id": "react-form-libraries",
+          "title": "React Hook Form",
+          "description": "Build complex forms with registered fields and validation.",
+          "details": "React Hook Form minimizes re-renders and supports schemas, errors, arrays, and async validation.",
+          "code": "const { register, handleSubmit } = useForm();\n<form onSubmit={handleSubmit(onSubmit)}><input {...register('email', { required: true })} /></form>"
+        },
+        {
+          "id": "react-validation",
+          "title": "Schema Validation",
+          "description": "Validate form data with Zod, Yup, or a schema library.",
+          "details": "Schema validation gives consistent parsing and field errors. Resolve schema errors to form fields.",
+          "code": "const schema = z.object({ email: z.string().email() });\nconst input = schema.parse(formData);"
+        }
+      ]
+    },
+    {
+      "id": "react-performance",
+      "title": "Performance",
+      "icon": "speedometer-outline",
+      "topics": [
+        {
+          "id": "react-memo",
+          "title": "React.memo",
+          "description": "Skip re-rendering a component when props are unchanged.",
+          "details": "React.memo compares props. It is useful with stable props and expensive child rendering, but does not replace good state design.",
+          "code": "const UserRow = memo(function UserRow({ user }) { return <li>{user.name}</li>; });"
+        },
+        {
+          "id": "react-list-performance",
+          "title": "Large Lists",
+          "description": "Optimize large lists with keys, memoization, and virtualization.",
+          "details": "Stable keys and memoized rows help. Virtualization renders only visible rows for very large collections.",
+          "code": "<FixedSizeList height={400} itemCount={items.length} itemSize={35}>{Row}</FixedSizeList>"
+        },
+        {
+          "id": "react-transition",
+          "title": "useTransition",
+          "description": "Keep urgent UI responsive during expensive updates.",
+          "details": "useTransition marks a state update as non-urgent. The UI remains responsive while React processes the transition.",
+          "code": "const [isPending, startTransition] = useTransition();\nstartTransition(() => setQuery(value));"
+        },
+        {
+          "id": "react-deferred-value",
+          "title": "useDeferredValue",
+          "description": "Defer a value during expensive rendering.",
+          "details": "useDeferredValue returns a delayed value that React updates during lower-priority work.",
+          "code": "const deferredQuery = useDeferredValue(query);"
+        },
+        {
+          "id": "react-profiler",
+          "title": "Profiler and DevTools",
+          "description": "Measure render timing and inspect component updates.",
+          "details": "React Profiler records render timings. React DevTools shows component trees, props, state, and why components rendered.",
+          "code": "<Profiler id=\"Users\" onRender={onRender}><Users /></Profiler>"
+        }
+      ]
+    },
+    {
+      "id": "react-testing",
+      "title": "Testing",
+      "icon": "flask-outline",
+      "topics": [
+        {
+          "id": "react-testing-library",
+          "title": "React Testing Library",
+          "description": "Test behavior through accessible DOM queries.",
+          "details": "Testing Library encourages tests that interact with UI like a user and query accessible roles/text.",
+          "code": "render(<Login />);\nawait user.click(screen.getByRole('button', { name: 'Sign in' }));"
+        },
+        {
+          "id": "react-user-events",
+          "title": "User Events",
+          "description": "Simulate realistic pointer, keyboard, and form interactions.",
+          "details": "user-event performs realistic browser-like interactions and awaits event processing.",
+          "code": "const user = userEvent.setup();\nawait user.type(screen.getByLabelText('Email'), 'a@example.com');"
+        },
+        {
+          "id": "react-mock-api",
+          "title": "Mocking APIs",
+          "description": "Mock network boundaries and test loading/error/success states.",
+          "details": "Mock fetch or an API client at the network boundary. Test loading, success, error, retry, and stale response behavior.",
+          "code": "vi.spyOn(api, 'getUsers').mockResolvedValue([{ id: 1, name: 'Ada' }]);"
+        },
+        {
+          "id": "react-e2e",
+          "title": "End-to-End Testing",
+          "description": "Test complete flows in a real browser.",
+          "details": "E2E tests use Playwright or Cypress to verify routing, authentication, forms, APIs, and persistence across the full application.",
+          "code": "await page.goto('/login');\nawait page.getByLabel('Email').fill('a@example.com');\nawait page.getByRole('button', { name: 'Sign in' }).click();"
+        }
+      ]
+    },
+    {
+      "id": "react-server",
+      "title": "Server Components and Frameworks",
+      "icon": "server-outline",
+      "topics": [
+        {
+          "id": "react-server-components",
+          "title": "React Server Components",
+          "description": "Render components on the server and stream UI.",
+          "details": "Server Components can access server resources and send component output without a client bundle. Client Components use 'use client'.",
+          "code": "// Server Component\nexport default async function Page() {\n  const data = await db.query();\n  return <List data={data} />;\n}"
+        },
+        {
+          "id": "react-use-client",
+          "title": "Client Components",
+          "description": "Mark components that require browser state or effects.",
+          "details": "use client makes a component and its imports part of the client bundle. Use it for hooks, event handlers, browser APIs, and state.",
+          "code": "'use client';\nexport function Counter() {\n  const [count, setCount] = useState(0);\n  return <button onClick={() => setCount(count + 1)}>{count}</button>;\n}"
+        },
+        {
+          "id": "react-server-actions",
+          "title": "Server Actions",
+          "description": "Invoke server functions from forms and components.",
+          "details": "Server Actions allow a client to call server functions, often with form actions and progressive enhancement.",
+          "code": "'use server';\nexport async function createTodo(formData) {\n  await db.todos.add(formData.get('title'));\n}"
+        },
+        {
+          "id": "react-next",
+          "title": "Next.js",
+          "description": "Use React with routing, server rendering, and server components.",
+          "details": "Next.js provides file-system routing, server/client components, server actions, rendering strategies, metadata, and deployment tooling.",
+          "code": "export default async function Page() {\n  const posts = await getPosts();\n  return <PostList posts={posts} />;\n}"
+        }
+      ]
+    },
+    {
+      "id": "react-production",
+      "title": "Production Patterns",
+      "icon": "rocket-outline",
+      "topics": [
+        {
+          "id": "react-accessibility",
+          "title": "Accessibility",
+          "description": "Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+          "details": "Use semantic HTML, accessible names, focus management, keyboard support, and ARIA only where native semantics are insufficient.",
+          "code": "<button aria-label=\"Close dialog\" onClick={close}>×</button>"
+        },
+        {
+          "id": "react-security",
+          "title": "Security",
+          "description": "Avoid XSS, unsafe HTML, and insecure token handling.",
+          "details": "React escapes JSX text by default. dangerouslySetInnerHTML requires sanitization. Never expose secrets in client bundles.",
+          "code": "<div dangerouslySetInnerHTML={{ __html: sanitizedHtml }} />"
+        },
+        {
+          "id": "react-internationalization",
+          "title": "Internationalization",
+          "description": "Format dates, numbers, and translated strings.",
+          "details": "Use an i18n library and Intl APIs. Handle pluralization, direction, locale-aware formatting, and extraction.",
+          "code": "new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD' }).format(amount)"
+        },
+        {
+          "id": "react-error-monitoring",
+          "title": "Error Monitoring",
+          "description": "Report errors and monitor application health.",
+          "details": "Send error boundary and event-handler failures to monitoring. Include release/build context and redact sensitive data.",
+          "code": "errorReporter.captureException(error, { component: 'Checkout' });"
+        },
+        {
+          "id": "react-deployment",
+          "title": "Build and Deployment",
+          "description": "Build optimized bundles and deploy static or server-rendered apps.",
+          "details": "Use production builds, environment configuration, CDN/static hosting or server deployment, caching, and health checks.",
+          "code": "npm run build\nnpm run preview"
+        }
+      ]
+    }
+  ]
+}

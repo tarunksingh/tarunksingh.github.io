@@ -1,0 +1,3106 @@
+{
+  "categories": [
+    {
+      "id": "react-components",
+      "title": "Components and JSX",
+      "description": "Test your knowledge of Components and JSX",
+      "icon": "code-slash-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "react-q-react-function-components-1",
+          "question": "Which topic matches this Components and JSX description: Create reusable UI with JavaScript function components.",
+          "options": [
+            "Function Components",
+            "JSX and Expressions",
+            "Props and Component Composition",
+            "Children and Slots"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Function Components: A React component is a function that returns UI. Component names begin with a capital letter, and components can be composed to build larger interfaces."
+        },
+        {
+          "id": "react-q-react-function-components-2",
+          "question": "Choose the Components and JSX topic described as: Create reusable UI with JavaScript function components.",
+          "options": [
+            "JSX and Expressions",
+            "Props and Component Composition",
+            "Children and Slots",
+            "Function Components"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Function Components: A React component is a function that returns UI. Component names begin with a capital letter, and components can be composed to build larger interfaces."
+        },
+        {
+          "id": "react-q-react-function-components-3",
+          "question": "Identify the Components and JSX topic for: Create reusable UI with JavaScript function components.",
+          "options": [
+            "Props and Component Composition",
+            "Children and Slots",
+            "Function Components",
+            "JSX and Expressions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Function Components: A React component is a function that returns UI. Component names begin with a capital letter, and components can be composed to build larger interfaces."
+        },
+        {
+          "id": "react-q-react-function-components-4",
+          "question": "Which learning topic best fits this Components and JSX description: Create reusable UI with JavaScript function components.",
+          "options": [
+            "Children and Slots",
+            "Function Components",
+            "JSX and Expressions",
+            "Props and Component Composition"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Function Components: A React component is a function that returns UI. Component names begin with a capital letter, and components can be composed to build larger interfaces."
+        },
+        {
+          "id": "react-q-react-jsx-1",
+          "question": "Which topic matches this Components and JSX description: Combine markup and JavaScript expressions in JSX.",
+          "options": [
+            "JSX and Expressions",
+            "Children and Slots",
+            "Fragments",
+            "State with useState"
+          ],
+          "correctAnswer": 0,
+          "explanation": "JSX and Expressions: JSX is syntax for describing UI. JavaScript expressions can be embedded inside braces, and attributes use JSX naming conventions."
+        },
+        {
+          "id": "react-q-react-jsx-2",
+          "question": "Choose the Components and JSX topic described as: Combine markup and JavaScript expressions in JSX.",
+          "options": [
+            "Children and Slots",
+            "Fragments",
+            "State with useState",
+            "JSX and Expressions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "JSX and Expressions: JSX is syntax for describing UI. JavaScript expressions can be embedded inside braces, and attributes use JSX naming conventions."
+        },
+        {
+          "id": "react-q-react-jsx-3",
+          "question": "Identify the Components and JSX topic for: Combine markup and JavaScript expressions in JSX.",
+          "options": [
+            "Fragments",
+            "State with useState",
+            "JSX and Expressions",
+            "Children and Slots"
+          ],
+          "correctAnswer": 2,
+          "explanation": "JSX and Expressions: JSX is syntax for describing UI. JavaScript expressions can be embedded inside braces, and attributes use JSX naming conventions."
+        },
+        {
+          "id": "react-q-react-jsx-4",
+          "question": "Which learning topic best fits this Components and JSX description: Combine markup and JavaScript expressions in JSX.",
+          "options": [
+            "State with useState",
+            "JSX and Expressions",
+            "Children and Slots",
+            "Fragments"
+          ],
+          "correctAnswer": 1,
+          "explanation": "JSX and Expressions: JSX is syntax for describing UI. JavaScript expressions can be embedded inside braces, and attributes use JSX naming conventions."
+        },
+        {
+          "id": "react-q-react-props-1",
+          "question": "Which topic matches this Components and JSX description: Pass values and nested content between components.",
+          "options": [
+            "Props and Component Composition",
+            "State with useState",
+            "Handling Form Input",
+            "Events and SyntheticEvent"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Props and Component Composition: Props are read-only inputs from a parent. The special children prop lets a component wrap and compose other UI."
+        },
+        {
+          "id": "react-q-react-props-2",
+          "question": "Choose the Components and JSX topic described as: Pass values and nested content between components.",
+          "options": [
+            "State with useState",
+            "Handling Form Input",
+            "Events and SyntheticEvent",
+            "Props and Component Composition"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Props and Component Composition: Props are read-only inputs from a parent. The special children prop lets a component wrap and compose other UI."
+        },
+        {
+          "id": "react-q-react-props-3",
+          "question": "Identify the Components and JSX topic for: Pass values and nested content between components.",
+          "options": [
+            "Handling Form Input",
+            "Events and SyntheticEvent",
+            "Props and Component Composition",
+            "State with useState"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Props and Component Composition: Props are read-only inputs from a parent. The special children prop lets a component wrap and compose other UI."
+        },
+        {
+          "id": "react-q-react-props-4",
+          "question": "Which learning topic best fits this Components and JSX description: Pass values and nested content between components.",
+          "options": [
+            "Events and SyntheticEvent",
+            "Props and Component Composition",
+            "State with useState",
+            "Handling Form Input"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Props and Component Composition: Props are read-only inputs from a parent. The special children prop lets a component wrap and compose other UI."
+        },
+        {
+          "id": "react-q-react-children-1",
+          "question": "Which topic matches this Components and JSX description: Compose layouts with children, named slots, and render props.",
+          "options": [
+            "Children and Slots",
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Children and Slots: children supports nested UI. Named slots can be represented by separate props, and render props can delegate rendering behavior."
+        },
+        {
+          "id": "react-q-react-children-2",
+          "question": "Choose the Components and JSX topic described as: Compose layouts with children, named slots, and render props.",
+          "options": [
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Immutable State Updates",
+            "Children and Slots"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Children and Slots: children supports nested UI. Named slots can be represented by separate props, and render props can delegate rendering behavior."
+        },
+        {
+          "id": "react-q-react-children-3",
+          "question": "Identify the Components and JSX topic for: Compose layouts with children, named slots, and render props.",
+          "options": [
+            "State Updater Functions",
+            "Immutable State Updates",
+            "Children and Slots",
+            "Events and SyntheticEvent"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Children and Slots: children supports nested UI. Named slots can be represented by separate props, and render props can delegate rendering behavior."
+        },
+        {
+          "id": "react-q-react-children-4",
+          "question": "Which learning topic best fits this Components and JSX description: Compose layouts with children, named slots, and render props.",
+          "options": [
+            "Immutable State Updates",
+            "Children and Slots",
+            "Events and SyntheticEvent",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Children and Slots: children supports nested UI. Named slots can be represented by separate props, and render props can delegate rendering behavior."
+        },
+        {
+          "id": "react-q-react-fragments-1",
+          "question": "Which topic matches this Components and JSX description: Return multiple elements without adding a DOM wrapper.",
+          "options": [
+            "Fragments",
+            "Immutable State Updates",
+            "State with useReducer",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Fragments: Fragments group elements without a wrapper node. Short syntax <>...</> is convenient, while Fragment supports keys."
+        },
+        {
+          "id": "react-q-react-fragments-2",
+          "question": "Choose the Components and JSX topic described as: Return multiple elements without adding a DOM wrapper.",
+          "options": [
+            "Immutable State Updates",
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Fragments"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Fragments: Fragments group elements without a wrapper node. Short syntax <>...</> is convenient, while Fragment supports keys."
+        },
+        {
+          "id": "react-q-react-fragments-3",
+          "question": "Identify the Components and JSX topic for: Return multiple elements without adding a DOM wrapper.",
+          "options": [
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Fragments",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Fragments: Fragments group elements without a wrapper node. Short syntax <>...</> is convenient, while Fragment supports keys."
+        },
+        {
+          "id": "react-q-react-fragments-4",
+          "question": "Which learning topic best fits this Components and JSX description: Return multiple elements without adding a DOM wrapper.",
+          "options": [
+            "Conditional and List Rendering",
+            "Fragments",
+            "Immutable State Updates",
+            "State with useReducer"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Fragments: Fragments group elements without a wrapper node. Short syntax <>...</> is convenient, while Fragment supports keys."
+        }
+      ]
+    },
+    {
+      "id": "react-state",
+      "title": "State and Events",
+      "description": "Test your knowledge of State and Events",
+      "icon": "code-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "react-q-react-usestate-1",
+          "question": "Which topic matches this State and Events description: Keep component data and update the UI in response to actions.",
+          "options": [
+            "State with useState",
+            "Children and Slots",
+            "Fragments",
+            "Handling Form Input"
+          ],
+          "correctAnswer": 0,
+          "explanation": "State with useState: useState returns the current state and a setter. Calling the setter schedules a render with the new state; do not mutate state directly."
+        },
+        {
+          "id": "react-q-react-usestate-2",
+          "question": "Choose the State and Events topic described as: Keep component data and update the UI in response to actions.",
+          "options": [
+            "Children and Slots",
+            "Fragments",
+            "Handling Form Input",
+            "State with useState"
+          ],
+          "correctAnswer": 3,
+          "explanation": "State with useState: useState returns the current state and a setter. Calling the setter schedules a render with the new state; do not mutate state directly."
+        },
+        {
+          "id": "react-q-react-usestate-3",
+          "question": "Identify the State and Events topic for: Keep component data and update the UI in response to actions.",
+          "options": [
+            "Fragments",
+            "Handling Form Input",
+            "State with useState",
+            "Children and Slots"
+          ],
+          "correctAnswer": 2,
+          "explanation": "State with useState: useState returns the current state and a setter. Calling the setter schedules a render with the new state; do not mutate state directly."
+        },
+        {
+          "id": "react-q-react-usestate-4",
+          "question": "Which learning topic best fits this State and Events description: Keep component data and update the UI in response to actions.",
+          "options": [
+            "Handling Form Input",
+            "State with useState",
+            "Children and Slots",
+            "Fragments"
+          ],
+          "correctAnswer": 1,
+          "explanation": "State with useState: useState returns the current state and a setter. Calling the setter schedules a render with the new state; do not mutate state directly."
+        },
+        {
+          "id": "react-q-react-forms-1",
+          "question": "Which topic matches this State and Events description: Connect an input element to component state.",
+          "options": [
+            "Handling Form Input",
+            "State with useState",
+            "Events and SyntheticEvent",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Handling Form Input: A controlled input receives its value from state and updates that state in its change handler."
+        },
+        {
+          "id": "react-q-react-forms-2",
+          "question": "Choose the State and Events topic described as: Connect an input element to component state.",
+          "options": [
+            "State with useState",
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Handling Form Input"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Handling Form Input: A controlled input receives its value from state and updates that state in its change handler."
+        },
+        {
+          "id": "react-q-react-forms-3",
+          "question": "Identify the State and Events topic for: Connect an input element to component state.",
+          "options": [
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Handling Form Input",
+            "State with useState"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Handling Form Input: A controlled input receives its value from state and updates that state in its change handler."
+        },
+        {
+          "id": "react-q-react-forms-4",
+          "question": "Which learning topic best fits this State and Events description: Connect an input element to component state.",
+          "options": [
+            "State Updater Functions",
+            "Handling Form Input",
+            "State with useState",
+            "Events and SyntheticEvent"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Handling Form Input: A controlled input receives its value from state and updates that state in its change handler."
+        },
+        {
+          "id": "react-q-react-events-1",
+          "question": "Which topic matches this State and Events description: Handle clicks, forms, keyboard events, and event propagation.",
+          "options": [
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Immutable State Updates",
+            "State with useReducer"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Events and SyntheticEvent: React uses a unified SyntheticEvent system. event.preventDefault and stopPropagation control browser/default behavior."
+        },
+        {
+          "id": "react-q-react-events-2",
+          "question": "Choose the State and Events topic described as: Handle clicks, forms, keyboard events, and event propagation.",
+          "options": [
+            "State Updater Functions",
+            "Immutable State Updates",
+            "State with useReducer",
+            "Events and SyntheticEvent"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Events and SyntheticEvent: React uses a unified SyntheticEvent system. event.preventDefault and stopPropagation control browser/default behavior."
+        },
+        {
+          "id": "react-q-react-events-3",
+          "question": "Identify the State and Events topic for: Handle clicks, forms, keyboard events, and event propagation.",
+          "options": [
+            "Immutable State Updates",
+            "State with useReducer",
+            "Events and SyntheticEvent",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Events and SyntheticEvent: React uses a unified SyntheticEvent system. event.preventDefault and stopPropagation control browser/default behavior."
+        },
+        {
+          "id": "react-q-react-events-4",
+          "question": "Which learning topic best fits this State and Events description: Handle clicks, forms, keyboard events, and event propagation.",
+          "options": [
+            "State with useReducer",
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Events and SyntheticEvent: React uses a unified SyntheticEvent system. event.preventDefault and stopPropagation control browser/default behavior."
+        },
+        {
+          "id": "react-q-react-state-updater-1",
+          "question": "Which topic matches this State and Events description: Use functional updates for sequential state changes.",
+          "options": [
+            "State Updater Functions",
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "State Updater Functions: When the next state depends on the previous state, pass a function to the setter so React processes queued updates in order."
+        },
+        {
+          "id": "react-q-react-state-updater-2",
+          "question": "Choose the State and Events topic described as: Use functional updates for sequential state changes.",
+          "options": [
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "State Updater Functions: When the next state depends on the previous state, pass a function to the setter so React processes queued updates in order."
+        },
+        {
+          "id": "react-q-react-state-updater-3",
+          "question": "Identify the State and Events topic for: Use functional updates for sequential state changes.",
+          "options": [
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "State Updater Functions",
+            "State with useReducer"
+          ],
+          "correctAnswer": 2,
+          "explanation": "State Updater Functions: When the next state depends on the previous state, pass a function to the setter so React processes queued updates in order."
+        },
+        {
+          "id": "react-q-react-state-updater-4",
+          "question": "Which learning topic best fits this State and Events description: Use functional updates for sequential state changes.",
+          "options": [
+            "Keys and Reconciliation",
+            "State Updater Functions",
+            "State with useReducer",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 1,
+          "explanation": "State Updater Functions: When the next state depends on the previous state, pass a function to the setter so React processes queued updates in order."
+        },
+        {
+          "id": "react-q-react-state-immutability-1",
+          "question": "Which topic matches this State and Events description: Update objects and arrays without mutating existing state.",
+          "options": [
+            "Immutable State Updates",
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Immutable State Updates: Create new objects/arrays for state updates. Immutable updates allow React to detect changes and avoid accidental shared mutation."
+        },
+        {
+          "id": "react-q-react-state-immutability-2",
+          "question": "Choose the State and Events topic described as: Update objects and arrays without mutating existing state.",
+          "options": [
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Immutable State Updates: Create new objects/arrays for state updates. Immutable updates allow React to detect changes and avoid accidental shared mutation."
+        },
+        {
+          "id": "react-q-react-state-immutability-3",
+          "question": "Identify the State and Events topic for: Update objects and arrays without mutating existing state.",
+          "options": [
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "Immutable State Updates",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Immutable State Updates: Create new objects/arrays for state updates. Immutable updates allow React to detect changes and avoid accidental shared mutation."
+        },
+        {
+          "id": "react-q-react-state-immutability-4",
+          "question": "Which learning topic best fits this State and Events description: Update objects and arrays without mutating existing state.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "Immutable State Updates",
+            "Keys and Reconciliation",
+            "Render and Commit"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Immutable State Updates: Create new objects/arrays for state updates. Immutable updates allow React to detect changes and avoid accidental shared mutation."
+        },
+        {
+          "id": "react-q-react-reducer-1",
+          "question": "Which topic matches this State and Events description: Model complex state transitions with actions and a reducer.",
+          "options": [
+            "State with useReducer",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useMemo"
+          ],
+          "correctAnswer": 0,
+          "explanation": "State with useReducer: useReducer is useful for complex state with many transitions. A reducer receives previous state and an action and returns next state."
+        },
+        {
+          "id": "react-q-react-reducer-2",
+          "question": "Choose the State and Events topic described as: Model complex state transitions with actions and a reducer.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useMemo",
+            "State with useReducer"
+          ],
+          "correctAnswer": 3,
+          "explanation": "State with useReducer: useReducer is useful for complex state with many transitions. A reducer receives previous state and an action and returns next state."
+        },
+        {
+          "id": "react-q-react-reducer-3",
+          "question": "Identify the State and Events topic for: Model complex state transitions with actions and a reducer.",
+          "options": [
+            "Synchronizing with Effects",
+            "useMemo",
+            "State with useReducer",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 2,
+          "explanation": "State with useReducer: useReducer is useful for complex state with many transitions. A reducer receives previous state and an action and returns next state."
+        },
+        {
+          "id": "react-q-react-reducer-4",
+          "question": "Which learning topic best fits this State and Events description: Model complex state transitions with actions and a reducer.",
+          "options": [
+            "useMemo",
+            "State with useReducer",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 1,
+          "explanation": "State with useReducer: useReducer is useful for complex state with many transitions. A reducer receives previous state and an action and returns next state."
+        }
+      ]
+    },
+    {
+      "id": "react-rendering",
+      "title": "Rendering Patterns",
+      "description": "Test your knowledge of Rendering Patterns",
+      "icon": "grid-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "react-q-react-conditional-lists-1",
+          "question": "Which topic matches this Rendering Patterns description: Render UI based on state and give list items stable keys.",
+          "options": [
+            "Conditional and List Rendering",
+            "Handling Form Input",
+            "Events and SyntheticEvent",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Conditional and List Rendering: Use JavaScript expressions for conditional UI. Provide a stable key so React can identify list items between renders."
+        },
+        {
+          "id": "react-q-react-conditional-lists-2",
+          "question": "Choose the Rendering Patterns topic described as: Render UI based on state and give list items stable keys.",
+          "options": [
+            "Handling Form Input",
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Conditional and List Rendering: Use JavaScript expressions for conditional UI. Provide a stable key so React can identify list items between renders."
+        },
+        {
+          "id": "react-q-react-conditional-lists-3",
+          "question": "Identify the Rendering Patterns topic for: Render UI based on state and give list items stable keys.",
+          "options": [
+            "Events and SyntheticEvent",
+            "State Updater Functions",
+            "Conditional and List Rendering",
+            "Handling Form Input"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Conditional and List Rendering: Use JavaScript expressions for conditional UI. Provide a stable key so React can identify list items between renders."
+        },
+        {
+          "id": "react-q-react-conditional-lists-4",
+          "question": "Which learning topic best fits this Rendering Patterns description: Render UI based on state and give list items stable keys.",
+          "options": [
+            "State Updater Functions",
+            "Conditional and List Rendering",
+            "Handling Form Input",
+            "Events and SyntheticEvent"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Conditional and List Rendering: Use JavaScript expressions for conditional UI. Provide a stable key so React can identify list items between renders."
+        },
+        {
+          "id": "react-q-react-key-1",
+          "question": "Which topic matches this Rendering Patterns description: Use stable keys so React preserves the correct component state.",
+          "options": [
+            "Keys and Reconciliation",
+            "State Updater Functions",
+            "Immutable State Updates",
+            "State with useReducer"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Keys and Reconciliation: Keys identify list items across renders. They should be stable, unique among siblings, and not derived from array position when items reorder."
+        },
+        {
+          "id": "react-q-react-key-2",
+          "question": "Choose the Rendering Patterns topic described as: Use stable keys so React preserves the correct component state.",
+          "options": [
+            "State Updater Functions",
+            "Immutable State Updates",
+            "State with useReducer",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Keys and Reconciliation: Keys identify list items across renders. They should be stable, unique among siblings, and not derived from array position when items reorder."
+        },
+        {
+          "id": "react-q-react-key-3",
+          "question": "Identify the Rendering Patterns topic for: Use stable keys so React preserves the correct component state.",
+          "options": [
+            "Immutable State Updates",
+            "State with useReducer",
+            "Keys and Reconciliation",
+            "State Updater Functions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Keys and Reconciliation: Keys identify list items across renders. They should be stable, unique among siblings, and not derived from array position when items reorder."
+        },
+        {
+          "id": "react-q-react-key-4",
+          "question": "Which learning topic best fits this Rendering Patterns description: Use stable keys so React preserves the correct component state.",
+          "options": [
+            "State with useReducer",
+            "Keys and Reconciliation",
+            "State Updater Functions",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Keys and Reconciliation: Keys identify list items across renders. They should be stable, unique among siblings, and not derived from array position when items reorder."
+        },
+        {
+          "id": "react-q-react-rendering-process-1",
+          "question": "Which topic matches this Rendering Patterns description: Understand rendering, reconciliation, and DOM commit.",
+          "options": [
+            "Render and Commit",
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Render and Commit: React renders component output, reconciles it with the previous tree, and commits DOM changes. Rendering should be pure."
+        },
+        {
+          "id": "react-q-react-rendering-process-2",
+          "question": "Choose the Rendering Patterns topic described as: Understand rendering, reconciliation, and DOM commit.",
+          "options": [
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "Render and Commit"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Render and Commit: React renders component output, reconciles it with the previous tree, and commits DOM changes. Rendering should be pure."
+        },
+        {
+          "id": "react-q-react-rendering-process-3",
+          "question": "Identify the Rendering Patterns topic for: Understand rendering, reconciliation, and DOM commit.",
+          "options": [
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "State with useReducer"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Render and Commit: React renders component output, reconciles it with the previous tree, and commits DOM changes. Rendering should be pure."
+        },
+        {
+          "id": "react-q-react-rendering-process-4",
+          "question": "Which learning topic best fits this Rendering Patterns description: Understand rendering, reconciliation, and DOM commit.",
+          "options": [
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "State with useReducer",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Render and Commit: React renders component output, reconciles it with the previous tree, and commits DOM changes. Rendering should be pure."
+        },
+        {
+          "id": "react-q-react-purity-1",
+          "question": "Which topic matches this Rendering Patterns description: Keep render functions pure and use StrictMode for development checks.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Pure Components and Strict Mode: A component render should not mutate external values. StrictMode calls render functions twice in development to expose impure behavior."
+        },
+        {
+          "id": "react-q-react-purity-2",
+          "question": "Choose the Rendering Patterns topic described as: Keep render functions pure and use StrictMode for development checks.",
+          "options": [
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Synchronizing with Effects",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Pure Components and Strict Mode: A component render should not mutate external values. StrictMode calls render functions twice in development to expose impure behavior."
+        },
+        {
+          "id": "react-q-react-purity-3",
+          "question": "Identify the Rendering Patterns topic for: Keep render functions pure and use StrictMode for development checks.",
+          "options": [
+            "Render and Commit",
+            "Synchronizing with Effects",
+            "Pure Components and Strict Mode",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Pure Components and Strict Mode: A component render should not mutate external values. StrictMode calls render functions twice in development to expose impure behavior."
+        },
+        {
+          "id": "react-q-react-purity-4",
+          "question": "Which learning topic best fits this Rendering Patterns description: Keep render functions pure and use StrictMode for development checks.",
+          "options": [
+            "Synchronizing with Effects",
+            "Pure Components and Strict Mode",
+            "Keys and Reconciliation",
+            "Render and Commit"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pure Components and Strict Mode: A component render should not mutate external values. StrictMode calls render functions twice in development to expose impure behavior."
+        }
+      ]
+    },
+    {
+      "id": "react-hooks",
+      "title": "Core Hooks",
+      "description": "Test your knowledge of Core Hooks",
+      "icon": "git-branch-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "react-q-react-useeffect-1",
+          "question": "Which topic matches this Core Hooks description: Use useEffect to synchronize with external systems.",
+          "options": [
+            "Synchronizing with Effects",
+            "Immutable State Updates",
+            "State with useReducer",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Synchronizing with Effects: Effects are for synchronizing a component with systems outside React. Return cleanup to release subscriptions or timers."
+        },
+        {
+          "id": "react-q-react-useeffect-2",
+          "question": "Choose the Core Hooks topic described as: Use useEffect to synchronize with external systems.",
+          "options": [
+            "Immutable State Updates",
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Synchronizing with Effects: Effects are for synchronizing a component with systems outside React. Return cleanup to release subscriptions or timers."
+        },
+        {
+          "id": "react-q-react-useeffect-3",
+          "question": "Identify the Core Hooks topic for: Use useEffect to synchronize with external systems.",
+          "options": [
+            "State with useReducer",
+            "Conditional and List Rendering",
+            "Synchronizing with Effects",
+            "Immutable State Updates"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Synchronizing with Effects: Effects are for synchronizing a component with systems outside React. Return cleanup to release subscriptions or timers."
+        },
+        {
+          "id": "react-q-react-useeffect-4",
+          "question": "Which learning topic best fits this Core Hooks description: Use useEffect to synchronize with external systems.",
+          "options": [
+            "Conditional and List Rendering",
+            "Synchronizing with Effects",
+            "Immutable State Updates",
+            "State with useReducer"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Synchronizing with Effects: Effects are for synchronizing a component with systems outside React. Return cleanup to release subscriptions or timers."
+        },
+        {
+          "id": "react-q-react-usememo-1",
+          "question": "Which topic matches this Core Hooks description: Memoize expensive calculations.",
+          "options": [
+            "useMemo",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "Render and Commit"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useMemo: useMemo caches a calculation until dependencies change. It is a performance optimization, not a semantic guarantee."
+        },
+        {
+          "id": "react-q-react-usememo-2",
+          "question": "Choose the Core Hooks topic described as: Memoize expensive calculations.",
+          "options": [
+            "Conditional and List Rendering",
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "useMemo"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useMemo: useMemo caches a calculation until dependencies change. It is a performance optimization, not a semantic guarantee."
+        },
+        {
+          "id": "react-q-react-usememo-3",
+          "question": "Identify the Core Hooks topic for: Memoize expensive calculations.",
+          "options": [
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "useMemo",
+            "Conditional and List Rendering"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useMemo: useMemo caches a calculation until dependencies change. It is a performance optimization, not a semantic guarantee."
+        },
+        {
+          "id": "react-q-react-usememo-4",
+          "question": "Which learning topic best fits this Core Hooks description: Memoize expensive calculations.",
+          "options": [
+            "Render and Commit",
+            "useMemo",
+            "Conditional and List Rendering",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useMemo: useMemo caches a calculation until dependencies change. It is a performance optimization, not a semantic guarantee."
+        },
+        {
+          "id": "react-q-react-usecallback-1",
+          "question": "Which topic matches this Core Hooks description: Preserve callback identity between renders.",
+          "options": [
+            "useCallback",
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useCallback: useCallback returns a memoized callback until dependencies change. Use it when a stable function identity matters, such as memoized child props."
+        },
+        {
+          "id": "react-q-react-usecallback-2",
+          "question": "Choose the Core Hooks topic described as: Preserve callback identity between renders.",
+          "options": [
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useCallback"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useCallback: useCallback returns a memoized callback until dependencies change. Use it when a stable function identity matters, such as memoized child props."
+        },
+        {
+          "id": "react-q-react-usecallback-3",
+          "question": "Identify the Core Hooks topic for: Preserve callback identity between renders.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useCallback",
+            "Render and Commit"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useCallback: useCallback returns a memoized callback until dependencies change. Use it when a stable function identity matters, such as memoized child props."
+        },
+        {
+          "id": "react-q-react-usecallback-4",
+          "question": "Which learning topic best fits this Core Hooks description: Preserve callback identity between renders.",
+          "options": [
+            "Synchronizing with Effects",
+            "useCallback",
+            "Render and Commit",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useCallback: useCallback returns a memoized callback until dependencies change. Use it when a stable function identity matters, such as memoized child props."
+        },
+        {
+          "id": "react-q-react-uselayouteffect-1",
+          "question": "Which topic matches this Core Hooks description: Measure layout before the browser paints.",
+          "options": [
+            "useLayoutEffect",
+            "Synchronizing with Effects",
+            "useMemo",
+            "useCallback"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useLayoutEffect: useLayoutEffect runs synchronously after DOM mutations before paint. Prefer useEffect for normal synchronization."
+        },
+        {
+          "id": "react-q-react-uselayouteffect-2",
+          "question": "Choose the Core Hooks topic described as: Measure layout before the browser paints.",
+          "options": [
+            "Synchronizing with Effects",
+            "useMemo",
+            "useCallback",
+            "useLayoutEffect"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useLayoutEffect: useLayoutEffect runs synchronously after DOM mutations before paint. Prefer useEffect for normal synchronization."
+        },
+        {
+          "id": "react-q-react-uselayouteffect-3",
+          "question": "Identify the Core Hooks topic for: Measure layout before the browser paints.",
+          "options": [
+            "useMemo",
+            "useCallback",
+            "useLayoutEffect",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useLayoutEffect: useLayoutEffect runs synchronously after DOM mutations before paint. Prefer useEffect for normal synchronization."
+        },
+        {
+          "id": "react-q-react-uselayouteffect-4",
+          "question": "Which learning topic best fits this Core Hooks description: Measure layout before the browser paints.",
+          "options": [
+            "useCallback",
+            "useLayoutEffect",
+            "Synchronizing with Effects",
+            "useMemo"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useLayoutEffect: useLayoutEffect runs synchronously after DOM mutations before paint. Prefer useEffect for normal synchronization."
+        },
+        {
+          "id": "react-q-react-useimperativehandle-1",
+          "question": "Which topic matches this Core Hooks description: Expose a controlled imperative API through a ref.",
+          "options": [
+            "useImperativeHandle",
+            "useCallback",
+            "useLayoutEffect",
+            "Custom Hooks"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useImperativeHandle: useImperativeHandle customizes the ref value exposed by a component. Prefer declarative props unless imperative control is necessary."
+        },
+        {
+          "id": "react-q-react-useimperativehandle-2",
+          "question": "Choose the Core Hooks topic described as: Expose a controlled imperative API through a ref.",
+          "options": [
+            "useCallback",
+            "useLayoutEffect",
+            "Custom Hooks",
+            "useImperativeHandle"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useImperativeHandle: useImperativeHandle customizes the ref value exposed by a component. Prefer declarative props unless imperative control is necessary."
+        },
+        {
+          "id": "react-q-react-useimperativehandle-3",
+          "question": "Identify the Core Hooks topic for: Expose a controlled imperative API through a ref.",
+          "options": [
+            "useLayoutEffect",
+            "Custom Hooks",
+            "useImperativeHandle",
+            "useCallback"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useImperativeHandle: useImperativeHandle customizes the ref value exposed by a component. Prefer declarative props unless imperative control is necessary."
+        },
+        {
+          "id": "react-q-react-useimperativehandle-4",
+          "question": "Which learning topic best fits this Core Hooks description: Expose a controlled imperative API through a ref.",
+          "options": [
+            "Custom Hooks",
+            "useImperativeHandle",
+            "useCallback",
+            "useLayoutEffect"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useImperativeHandle: useImperativeHandle customizes the ref value exposed by a component. Prefer declarative props unless imperative control is necessary."
+        },
+        {
+          "id": "react-q-react-custom-hooks-1",
+          "question": "Which topic matches this Core Hooks description: Reuse stateful logic in functions beginning with use.",
+          "options": [
+            "Custom Hooks",
+            "useImperativeHandle",
+            "createContext and Provider",
+            "Context Performance"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Custom Hooks: A custom hook extracts reusable stateful behavior. Hook rules apply inside custom hooks and all hooks must run in a stable order."
+        },
+        {
+          "id": "react-q-react-custom-hooks-2",
+          "question": "Choose the Core Hooks topic described as: Reuse stateful logic in functions beginning with use.",
+          "options": [
+            "useImperativeHandle",
+            "createContext and Provider",
+            "Context Performance",
+            "Custom Hooks"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Custom Hooks: A custom hook extracts reusable stateful behavior. Hook rules apply inside custom hooks and all hooks must run in a stable order."
+        },
+        {
+          "id": "react-q-react-custom-hooks-3",
+          "question": "Identify the Core Hooks topic for: Reuse stateful logic in functions beginning with use.",
+          "options": [
+            "createContext and Provider",
+            "Context Performance",
+            "Custom Hooks",
+            "useImperativeHandle"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Custom Hooks: A custom hook extracts reusable stateful behavior. Hook rules apply inside custom hooks and all hooks must run in a stable order."
+        },
+        {
+          "id": "react-q-react-custom-hooks-4",
+          "question": "Which learning topic best fits this Core Hooks description: Reuse stateful logic in functions beginning with use.",
+          "options": [
+            "Context Performance",
+            "Custom Hooks",
+            "useImperativeHandle",
+            "createContext and Provider"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Custom Hooks: A custom hook extracts reusable stateful behavior. Hook rules apply inside custom hooks and all hooks must run in a stable order."
+        }
+      ]
+    },
+    {
+      "id": "react-context",
+      "title": "Context and Dependency Sharing",
+      "description": "Test your knowledge of Context and Dependency Sharing",
+      "icon": "layers-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "react-q-react-context-basics-1",
+          "question": "Which topic matches this Context and Dependency Sharing description: Share values through a component tree without prop drilling.",
+          "options": [
+            "createContext and Provider",
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 0,
+          "explanation": "createContext and Provider: Context supplies values to descendants. A Provider updates consumers, and useContext reads the nearest provider value."
+        },
+        {
+          "id": "react-q-react-context-basics-2",
+          "question": "Choose the Context and Dependency Sharing topic described as: Share values through a component tree without prop drilling.",
+          "options": [
+            "Keys and Reconciliation",
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "createContext and Provider"
+          ],
+          "correctAnswer": 3,
+          "explanation": "createContext and Provider: Context supplies values to descendants. A Provider updates consumers, and useContext reads the nearest provider value."
+        },
+        {
+          "id": "react-q-react-context-basics-3",
+          "question": "Identify the Context and Dependency Sharing topic for: Share values through a component tree without prop drilling.",
+          "options": [
+            "Render and Commit",
+            "Pure Components and Strict Mode",
+            "createContext and Provider",
+            "Keys and Reconciliation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "createContext and Provider: Context supplies values to descendants. A Provider updates consumers, and useContext reads the nearest provider value."
+        },
+        {
+          "id": "react-q-react-context-basics-4",
+          "question": "Which learning topic best fits this Context and Dependency Sharing description: Share values through a component tree without prop drilling.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "createContext and Provider",
+            "Keys and Reconciliation",
+            "Render and Commit"
+          ],
+          "correctAnswer": 1,
+          "explanation": "createContext and Provider: Context supplies values to descendants. A Provider updates consumers, and useContext reads the nearest provider value."
+        },
+        {
+          "id": "react-q-react-context-performance-1",
+          "question": "Which topic matches this Context and Dependency Sharing description: Avoid unnecessary context renders with value design.",
+          "options": [
+            "Context Performance",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useMemo"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Context Performance: Every context consumer renders when its provider value changes. Split contexts and memoize provider values for stable dependencies."
+        },
+        {
+          "id": "react-q-react-context-performance-2",
+          "question": "Choose the Context and Dependency Sharing topic described as: Avoid unnecessary context renders with value design.",
+          "options": [
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects",
+            "useMemo",
+            "Context Performance"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Context Performance: Every context consumer renders when its provider value changes. Split contexts and memoize provider values for stable dependencies."
+        },
+        {
+          "id": "react-q-react-context-performance-3",
+          "question": "Identify the Context and Dependency Sharing topic for: Avoid unnecessary context renders with value design.",
+          "options": [
+            "Synchronizing with Effects",
+            "useMemo",
+            "Context Performance",
+            "Pure Components and Strict Mode"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Context Performance: Every context consumer renders when its provider value changes. Split contexts and memoize provider values for stable dependencies."
+        },
+        {
+          "id": "react-q-react-context-performance-4",
+          "question": "Which learning topic best fits this Context and Dependency Sharing description: Avoid unnecessary context renders with value design.",
+          "options": [
+            "useMemo",
+            "Context Performance",
+            "Pure Components and Strict Mode",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Context Performance: Every context consumer renders when its provider value changes. Split contexts and memoize provider values for stable dependencies."
+        },
+        {
+          "id": "react-q-react-composition-1",
+          "question": "Which topic matches this Context and Dependency Sharing description: Reuse behavior through composition and component boundaries.",
+          "options": [
+            "Composition over Inheritance",
+            "useMemo",
+            "useCallback",
+            "useLayoutEffect"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Composition over Inheritance: React favors composition. Build reusable layouts and behavior by passing components/children rather than using class inheritance."
+        },
+        {
+          "id": "react-q-react-composition-2",
+          "question": "Choose the Context and Dependency Sharing topic described as: Reuse behavior through composition and component boundaries.",
+          "options": [
+            "useMemo",
+            "useCallback",
+            "useLayoutEffect",
+            "Composition over Inheritance"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Composition over Inheritance: React favors composition. Build reusable layouts and behavior by passing components/children rather than using class inheritance."
+        },
+        {
+          "id": "react-q-react-composition-3",
+          "question": "Identify the Context and Dependency Sharing topic for: Reuse behavior through composition and component boundaries.",
+          "options": [
+            "useCallback",
+            "useLayoutEffect",
+            "Composition over Inheritance",
+            "useMemo"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Composition over Inheritance: React favors composition. Build reusable layouts and behavior by passing components/children rather than using class inheritance."
+        },
+        {
+          "id": "react-q-react-composition-4",
+          "question": "Which learning topic best fits this Context and Dependency Sharing description: Reuse behavior through composition and component boundaries.",
+          "options": [
+            "useLayoutEffect",
+            "Composition over Inheritance",
+            "useMemo",
+            "useCallback"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Composition over Inheritance: React favors composition. Build reusable layouts and behavior by passing components/children rather than using class inheritance."
+        }
+      ]
+    },
+    {
+      "id": "react-refs",
+      "title": "Refs and DOM Access",
+      "description": "Test your knowledge of Refs and DOM Access",
+      "icon": "locate-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "react-q-react-useref-1",
+          "question": "Which topic matches this Refs and DOM Access description: Store mutable values and access DOM nodes.",
+          "options": [
+            "useRef",
+            "Synchronizing with Effects",
+            "useMemo",
+            "useCallback"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useRef: useRef returns a stable object with a current property. Updating ref.current does not render; refs are useful for DOM access and instance values."
+        },
+        {
+          "id": "react-q-react-useref-2",
+          "question": "Choose the Refs and DOM Access topic described as: Store mutable values and access DOM nodes.",
+          "options": [
+            "Synchronizing with Effects",
+            "useMemo",
+            "useCallback",
+            "useRef"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useRef: useRef returns a stable object with a current property. Updating ref.current does not render; refs are useful for DOM access and instance values."
+        },
+        {
+          "id": "react-q-react-useref-3",
+          "question": "Identify the Refs and DOM Access topic for: Store mutable values and access DOM nodes.",
+          "options": [
+            "useMemo",
+            "useCallback",
+            "useRef",
+            "Synchronizing with Effects"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useRef: useRef returns a stable object with a current property. Updating ref.current does not render; refs are useful for DOM access and instance values."
+        },
+        {
+          "id": "react-q-react-useref-4",
+          "question": "Which learning topic best fits this Refs and DOM Access description: Store mutable values and access DOM nodes.",
+          "options": [
+            "useCallback",
+            "useRef",
+            "Synchronizing with Effects",
+            "useMemo"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useRef: useRef returns a stable object with a current property. Updating ref.current does not render; refs are useful for DOM access and instance values."
+        },
+        {
+          "id": "react-q-react-forward-ref-1",
+          "question": "Which topic matches this Refs and DOM Access description: Pass a ref through a custom component to a DOM element.",
+          "options": [
+            "Forwarding Refs",
+            "useCallback",
+            "useLayoutEffect",
+            "useImperativeHandle"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Forwarding Refs: forwardRef lets a parent access a DOM element or imperative handle inside a child component."
+        },
+        {
+          "id": "react-q-react-forward-ref-2",
+          "question": "Choose the Refs and DOM Access topic described as: Pass a ref through a custom component to a DOM element.",
+          "options": [
+            "useCallback",
+            "useLayoutEffect",
+            "useImperativeHandle",
+            "Forwarding Refs"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Forwarding Refs: forwardRef lets a parent access a DOM element or imperative handle inside a child component."
+        },
+        {
+          "id": "react-q-react-forward-ref-3",
+          "question": "Identify the Refs and DOM Access topic for: Pass a ref through a custom component to a DOM element.",
+          "options": [
+            "useLayoutEffect",
+            "useImperativeHandle",
+            "Forwarding Refs",
+            "useCallback"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Forwarding Refs: forwardRef lets a parent access a DOM element or imperative handle inside a child component."
+        },
+        {
+          "id": "react-q-react-forward-ref-4",
+          "question": "Which learning topic best fits this Refs and DOM Access description: Pass a ref through a custom component to a DOM element.",
+          "options": [
+            "useImperativeHandle",
+            "Forwarding Refs",
+            "useCallback",
+            "useLayoutEffect"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Forwarding Refs: forwardRef lets a parent access a DOM element or imperative handle inside a child component."
+        },
+        {
+          "id": "react-q-react-dom-apis-1",
+          "question": "Which topic matches this Refs and DOM Access description: Use createPortal, flushSync, and DOM integration APIs.",
+          "options": [
+            "React DOM APIs",
+            "useImperativeHandle",
+            "Custom Hooks",
+            "createContext and Provider"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React DOM APIs: createPortal renders UI into another DOM node. flushSync forces a synchronous update for integration with non-React APIs."
+        },
+        {
+          "id": "react-q-react-dom-apis-2",
+          "question": "Choose the Refs and DOM Access topic described as: Use createPortal, flushSync, and DOM integration APIs.",
+          "options": [
+            "useImperativeHandle",
+            "Custom Hooks",
+            "createContext and Provider",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React DOM APIs: createPortal renders UI into another DOM node. flushSync forces a synchronous update for integration with non-React APIs."
+        },
+        {
+          "id": "react-q-react-dom-apis-3",
+          "question": "Identify the Refs and DOM Access topic for: Use createPortal, flushSync, and DOM integration APIs.",
+          "options": [
+            "Custom Hooks",
+            "createContext and Provider",
+            "React DOM APIs",
+            "useImperativeHandle"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React DOM APIs: createPortal renders UI into another DOM node. flushSync forces a synchronous update for integration with non-React APIs."
+        },
+        {
+          "id": "react-q-react-dom-apis-4",
+          "question": "Which learning topic best fits this Refs and DOM Access description: Use createPortal, flushSync, and DOM integration APIs.",
+          "options": [
+            "createContext and Provider",
+            "React DOM APIs",
+            "useImperativeHandle",
+            "Custom Hooks"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React DOM APIs: createPortal renders UI into another DOM node. flushSync forces a synchronous update for integration with non-React APIs."
+        }
+      ]
+    },
+    {
+      "id": "react-data",
+      "title": "Data Fetching and Async UI",
+      "description": "Test your knowledge of Data Fetching and Async UI",
+      "icon": "cloud-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "react-q-react-fetch-effect-1",
+          "question": "Which topic matches this Data Fetching and Async UI description: Load data with fetch and handle loading/error states.",
+          "options": [
+            "Fetching with Effects",
+            "useLayoutEffect",
+            "useImperativeHandle",
+            "Custom Hooks"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Fetching with Effects: An effect can fetch data, but it should ignore stale responses and abort requests during cleanup."
+        },
+        {
+          "id": "react-q-react-fetch-effect-2",
+          "question": "Choose the Data Fetching and Async UI topic described as: Load data with fetch and handle loading/error states.",
+          "options": [
+            "useLayoutEffect",
+            "useImperativeHandle",
+            "Custom Hooks",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Fetching with Effects: An effect can fetch data, but it should ignore stale responses and abort requests during cleanup."
+        },
+        {
+          "id": "react-q-react-fetch-effect-3",
+          "question": "Identify the Data Fetching and Async UI topic for: Load data with fetch and handle loading/error states.",
+          "options": [
+            "useImperativeHandle",
+            "Custom Hooks",
+            "Fetching with Effects",
+            "useLayoutEffect"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Fetching with Effects: An effect can fetch data, but it should ignore stale responses and abort requests during cleanup."
+        },
+        {
+          "id": "react-q-react-fetch-effect-4",
+          "question": "Which learning topic best fits this Data Fetching and Async UI description: Load data with fetch and handle loading/error states.",
+          "options": [
+            "Custom Hooks",
+            "Fetching with Effects",
+            "useLayoutEffect",
+            "useImperativeHandle"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Fetching with Effects: An effect can fetch data, but it should ignore stale responses and abort requests during cleanup."
+        },
+        {
+          "id": "react-q-react-suspense-1",
+          "question": "Which topic matches this Data Fetching and Async UI description: Show fallback UI while content is loading.",
+          "options": [
+            "Suspense",
+            "Custom Hooks",
+            "createContext and Provider",
+            "Context Performance"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Suspense: Suspense catches a component's suspended rendering and displays fallback UI. It is commonly used with lazy components and data libraries."
+        },
+        {
+          "id": "react-q-react-suspense-2",
+          "question": "Choose the Data Fetching and Async UI topic described as: Show fallback UI while content is loading.",
+          "options": [
+            "Custom Hooks",
+            "createContext and Provider",
+            "Context Performance",
+            "Suspense"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Suspense: Suspense catches a component's suspended rendering and displays fallback UI. It is commonly used with lazy components and data libraries."
+        },
+        {
+          "id": "react-q-react-suspense-3",
+          "question": "Identify the Data Fetching and Async UI topic for: Show fallback UI while content is loading.",
+          "options": [
+            "createContext and Provider",
+            "Context Performance",
+            "Suspense",
+            "Custom Hooks"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Suspense: Suspense catches a component's suspended rendering and displays fallback UI. It is commonly used with lazy components and data libraries."
+        },
+        {
+          "id": "react-q-react-suspense-4",
+          "question": "Which learning topic best fits this Data Fetching and Async UI description: Show fallback UI while content is loading.",
+          "options": [
+            "Context Performance",
+            "Suspense",
+            "Custom Hooks",
+            "createContext and Provider"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Suspense: Suspense catches a component's suspended rendering and displays fallback UI. It is commonly used with lazy components and data libraries."
+        },
+        {
+          "id": "react-q-react-lazy-1",
+          "question": "Which topic matches this Data Fetching and Async UI description: Load components only when they are needed.",
+          "options": [
+            "lazy and Code Splitting",
+            "Context Performance",
+            "Composition over Inheritance",
+            "useRef"
+          ],
+          "correctAnswer": 0,
+          "explanation": "lazy and Code Splitting: React.lazy dynamically imports a component. Suspense supplies fallback UI while the module loads."
+        },
+        {
+          "id": "react-q-react-lazy-2",
+          "question": "Choose the Data Fetching and Async UI topic described as: Load components only when they are needed.",
+          "options": [
+            "Context Performance",
+            "Composition over Inheritance",
+            "useRef",
+            "lazy and Code Splitting"
+          ],
+          "correctAnswer": 3,
+          "explanation": "lazy and Code Splitting: React.lazy dynamically imports a component. Suspense supplies fallback UI while the module loads."
+        },
+        {
+          "id": "react-q-react-lazy-3",
+          "question": "Identify the Data Fetching and Async UI topic for: Load components only when they are needed.",
+          "options": [
+            "Composition over Inheritance",
+            "useRef",
+            "lazy and Code Splitting",
+            "Context Performance"
+          ],
+          "correctAnswer": 2,
+          "explanation": "lazy and Code Splitting: React.lazy dynamically imports a component. Suspense supplies fallback UI while the module loads."
+        },
+        {
+          "id": "react-q-react-lazy-4",
+          "question": "Which learning topic best fits this Data Fetching and Async UI description: Load components only when they are needed.",
+          "options": [
+            "useRef",
+            "lazy and Code Splitting",
+            "Context Performance",
+            "Composition over Inheritance"
+          ],
+          "correctAnswer": 1,
+          "explanation": "lazy and Code Splitting: React.lazy dynamically imports a component. Suspense supplies fallback UI while the module loads."
+        },
+        {
+          "id": "react-q-react-error-boundary-1",
+          "question": "Which topic matches this Data Fetching and Async UI description: Catch render/lifecycle errors in a component subtree.",
+          "options": [
+            "Error Boundaries",
+            "useRef",
+            "Forwarding Refs",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Error Boundaries: A class error boundary catches rendering, lifecycle, and child constructor errors. It cannot catch event-handler or asynchronous errors."
+        },
+        {
+          "id": "react-q-react-error-boundary-2",
+          "question": "Choose the Data Fetching and Async UI topic described as: Catch render/lifecycle errors in a component subtree.",
+          "options": [
+            "useRef",
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Error Boundaries"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Error Boundaries: A class error boundary catches rendering, lifecycle, and child constructor errors. It cannot catch event-handler or asynchronous errors."
+        },
+        {
+          "id": "react-q-react-error-boundary-3",
+          "question": "Identify the Data Fetching and Async UI topic for: Catch render/lifecycle errors in a component subtree.",
+          "options": [
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Error Boundaries",
+            "useRef"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Error Boundaries: A class error boundary catches rendering, lifecycle, and child constructor errors. It cannot catch event-handler or asynchronous errors."
+        },
+        {
+          "id": "react-q-react-error-boundary-4",
+          "question": "Which learning topic best fits this Data Fetching and Async UI description: Catch render/lifecycle errors in a component subtree.",
+          "options": [
+            "React DOM APIs",
+            "Error Boundaries",
+            "useRef",
+            "Forwarding Refs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Error Boundaries: A class error boundary catches rendering, lifecycle, and child constructor errors. It cannot catch event-handler or asynchronous errors."
+        },
+        {
+          "id": "react-q-react-server-data-1",
+          "question": "Which topic matches this Data Fetching and Async UI description: Use React Query, SWR, or similar libraries for caching and synchronization.",
+          "options": [
+            "Data Libraries",
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Suspense"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Data Libraries: Data libraries manage caching, deduplication, retries, invalidation, optimistic updates, and background refetching."
+        },
+        {
+          "id": "react-q-react-server-data-2",
+          "question": "Choose the Data Fetching and Async UI topic described as: Use React Query, SWR, or similar libraries for caching and synchronization.",
+          "options": [
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Suspense",
+            "Data Libraries"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Data Libraries: Data libraries manage caching, deduplication, retries, invalidation, optimistic updates, and background refetching."
+        },
+        {
+          "id": "react-q-react-server-data-3",
+          "question": "Identify the Data Fetching and Async UI topic for: Use React Query, SWR, or similar libraries for caching and synchronization.",
+          "options": [
+            "Fetching with Effects",
+            "Suspense",
+            "Data Libraries",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Data Libraries: Data libraries manage caching, deduplication, retries, invalidation, optimistic updates, and background refetching."
+        },
+        {
+          "id": "react-q-react-server-data-4",
+          "question": "Which learning topic best fits this Data Fetching and Async UI description: Use React Query, SWR, or similar libraries for caching and synchronization.",
+          "options": [
+            "Suspense",
+            "Data Libraries",
+            "React DOM APIs",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Data Libraries: Data libraries manage caching, deduplication, retries, invalidation, optimistic updates, and background refetching."
+        }
+      ]
+    },
+    {
+      "id": "react-routing",
+      "title": "Routing",
+      "description": "Test your knowledge of Routing",
+      "icon": "navigate-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "react-q-react-router-basics-1",
+          "question": "Which topic matches this Routing description: Define routes, links, and nested layouts.",
+          "options": [
+            "React Router Basics",
+            "createContext and Provider",
+            "Context Performance",
+            "Composition over Inheritance"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React Router Basics: React Router maps URLs to components. BrowserRouter enables history navigation, Routes matches paths, and Link avoids full page reloads."
+        },
+        {
+          "id": "react-q-react-router-basics-2",
+          "question": "Choose the Routing topic described as: Define routes, links, and nested layouts.",
+          "options": [
+            "createContext and Provider",
+            "Context Performance",
+            "Composition over Inheritance",
+            "React Router Basics"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React Router Basics: React Router maps URLs to components. BrowserRouter enables history navigation, Routes matches paths, and Link avoids full page reloads."
+        },
+        {
+          "id": "react-q-react-router-basics-3",
+          "question": "Identify the Routing topic for: Define routes, links, and nested layouts.",
+          "options": [
+            "Context Performance",
+            "Composition over Inheritance",
+            "React Router Basics",
+            "createContext and Provider"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React Router Basics: React Router maps URLs to components. BrowserRouter enables history navigation, Routes matches paths, and Link avoids full page reloads."
+        },
+        {
+          "id": "react-q-react-router-basics-4",
+          "question": "Which learning topic best fits this Routing description: Define routes, links, and nested layouts.",
+          "options": [
+            "Composition over Inheritance",
+            "React Router Basics",
+            "createContext and Provider",
+            "Context Performance"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React Router Basics: React Router maps URLs to components. BrowserRouter enables history navigation, Routes matches paths, and Link avoids full page reloads."
+        },
+        {
+          "id": "react-q-react-router-params-1",
+          "question": "Which topic matches this Routing description: Read route params, query strings, and location state.",
+          "options": [
+            "Params and Search",
+            "Composition over Inheritance",
+            "useRef",
+            "Forwarding Refs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Params and Search: useParams reads path parameters, useSearchParams reads query values, and useLocation exposes the current location."
+        },
+        {
+          "id": "react-q-react-router-params-2",
+          "question": "Choose the Routing topic described as: Read route params, query strings, and location state.",
+          "options": [
+            "Composition over Inheritance",
+            "useRef",
+            "Forwarding Refs",
+            "Params and Search"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Params and Search: useParams reads path parameters, useSearchParams reads query values, and useLocation exposes the current location."
+        },
+        {
+          "id": "react-q-react-router-params-3",
+          "question": "Identify the Routing topic for: Read route params, query strings, and location state.",
+          "options": [
+            "useRef",
+            "Forwarding Refs",
+            "Params and Search",
+            "Composition over Inheritance"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Params and Search: useParams reads path parameters, useSearchParams reads query values, and useLocation exposes the current location."
+        },
+        {
+          "id": "react-q-react-router-params-4",
+          "question": "Which learning topic best fits this Routing description: Read route params, query strings, and location state.",
+          "options": [
+            "Forwarding Refs",
+            "Params and Search",
+            "Composition over Inheritance",
+            "useRef"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Params and Search: useParams reads path parameters, useSearchParams reads query values, and useLocation exposes the current location."
+        },
+        {
+          "id": "react-q-react-router-navigation-1",
+          "question": "Which topic matches this Routing description: Navigate programmatically and protect routes.",
+          "options": [
+            "Navigation and Guards",
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Navigation and Guards: useNavigate performs imperative navigation. Route guards can redirect unauthenticated users or block navigation."
+        },
+        {
+          "id": "react-q-react-router-navigation-2",
+          "question": "Choose the Routing topic described as: Navigate programmatically and protect routes.",
+          "options": [
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Navigation and Guards"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Navigation and Guards: useNavigate performs imperative navigation. Route guards can redirect unauthenticated users or block navigation."
+        },
+        {
+          "id": "react-q-react-router-navigation-3",
+          "question": "Identify the Routing topic for: Navigate programmatically and protect routes.",
+          "options": [
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Navigation and Guards",
+            "Forwarding Refs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Navigation and Guards: useNavigate performs imperative navigation. Route guards can redirect unauthenticated users or block navigation."
+        },
+        {
+          "id": "react-q-react-router-navigation-4",
+          "question": "Which learning topic best fits this Routing description: Navigate programmatically and protect routes.",
+          "options": [
+            "Fetching with Effects",
+            "Navigation and Guards",
+            "Forwarding Refs",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Navigation and Guards: useNavigate performs imperative navigation. Route guards can redirect unauthenticated users or block navigation."
+        },
+        {
+          "id": "react-q-react-router-loaders-1",
+          "question": "Which topic matches this Routing description: Load route data and process route mutations.",
+          "options": [
+            "Loaders and Actions",
+            "Fetching with Effects",
+            "Suspense",
+            "lazy and Code Splitting"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Loaders and Actions: Modern React Router loaders fetch route data before rendering, while actions handle form submissions and mutations."
+        },
+        {
+          "id": "react-q-react-router-loaders-2",
+          "question": "Choose the Routing topic described as: Load route data and process route mutations.",
+          "options": [
+            "Fetching with Effects",
+            "Suspense",
+            "lazy and Code Splitting",
+            "Loaders and Actions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Loaders and Actions: Modern React Router loaders fetch route data before rendering, while actions handle form submissions and mutations."
+        },
+        {
+          "id": "react-q-react-router-loaders-3",
+          "question": "Identify the Routing topic for: Load route data and process route mutations.",
+          "options": [
+            "Suspense",
+            "lazy and Code Splitting",
+            "Loaders and Actions",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Loaders and Actions: Modern React Router loaders fetch route data before rendering, while actions handle form submissions and mutations."
+        },
+        {
+          "id": "react-q-react-router-loaders-4",
+          "question": "Which learning topic best fits this Routing description: Load route data and process route mutations.",
+          "options": [
+            "lazy and Code Splitting",
+            "Loaders and Actions",
+            "Fetching with Effects",
+            "Suspense"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Loaders and Actions: Modern React Router loaders fetch route data before rendering, while actions handle form submissions and mutations."
+        }
+      ]
+    },
+    {
+      "id": "react-state-management",
+      "title": "State Management",
+      "description": "Test your knowledge of State Management",
+      "icon": "git-branch-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "react-q-react-redux-1",
+          "question": "Which topic matches this State Management description: Manage global state with slices, reducers, and selectors.",
+          "options": [
+            "Redux Toolkit",
+            "useRef",
+            "Forwarding Refs",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Redux Toolkit: Redux Toolkit simplifies store setup, immutable updates, async thunks, and selector logic."
+        },
+        {
+          "id": "react-q-react-redux-2",
+          "question": "Choose the State Management topic described as: Manage global state with slices, reducers, and selectors.",
+          "options": [
+            "useRef",
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Redux Toolkit"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Redux Toolkit: Redux Toolkit simplifies store setup, immutable updates, async thunks, and selector logic."
+        },
+        {
+          "id": "react-q-react-redux-3",
+          "question": "Identify the State Management topic for: Manage global state with slices, reducers, and selectors.",
+          "options": [
+            "Forwarding Refs",
+            "React DOM APIs",
+            "Redux Toolkit",
+            "useRef"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Redux Toolkit: Redux Toolkit simplifies store setup, immutable updates, async thunks, and selector logic."
+        },
+        {
+          "id": "react-q-react-redux-4",
+          "question": "Which learning topic best fits this State Management description: Manage global state with slices, reducers, and selectors.",
+          "options": [
+            "React DOM APIs",
+            "Redux Toolkit",
+            "useRef",
+            "Forwarding Refs"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Redux Toolkit: Redux Toolkit simplifies store setup, immutable updates, async thunks, and selector logic."
+        },
+        {
+          "id": "react-q-react-zustand-1",
+          "question": "Which topic matches this State Management description: Use a small external store with hooks.",
+          "options": [
+            "Zustand",
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Suspense"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Zustand: Zustand provides a compact store API and selector-based subscriptions without a provider."
+        },
+        {
+          "id": "react-q-react-zustand-2",
+          "question": "Choose the State Management topic described as: Use a small external store with hooks.",
+          "options": [
+            "React DOM APIs",
+            "Fetching with Effects",
+            "Suspense",
+            "Zustand"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Zustand: Zustand provides a compact store API and selector-based subscriptions without a provider."
+        },
+        {
+          "id": "react-q-react-zustand-3",
+          "question": "Identify the State Management topic for: Use a small external store with hooks.",
+          "options": [
+            "Fetching with Effects",
+            "Suspense",
+            "Zustand",
+            "React DOM APIs"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Zustand: Zustand provides a compact store API and selector-based subscriptions without a provider."
+        },
+        {
+          "id": "react-q-react-zustand-4",
+          "question": "Which learning topic best fits this State Management description: Use a small external store with hooks.",
+          "options": [
+            "Suspense",
+            "Zustand",
+            "React DOM APIs",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Zustand: Zustand provides a compact store API and selector-based subscriptions without a provider."
+        },
+        {
+          "id": "react-q-react-recoil-jotai-1",
+          "question": "Which topic matches this State Management description: Use atoms and derived state for fine-grained updates.",
+          "options": [
+            "Atomic State",
+            "Suspense",
+            "lazy and Code Splitting",
+            "Error Boundaries"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Atomic State: Atomic state libraries split state into small units and derive values. They can reduce broad subscriptions."
+        },
+        {
+          "id": "react-q-react-recoil-jotai-2",
+          "question": "Choose the State Management topic described as: Use atoms and derived state for fine-grained updates.",
+          "options": [
+            "Suspense",
+            "lazy and Code Splitting",
+            "Error Boundaries",
+            "Atomic State"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Atomic State: Atomic state libraries split state into small units and derive values. They can reduce broad subscriptions."
+        },
+        {
+          "id": "react-q-react-recoil-jotai-3",
+          "question": "Identify the State Management topic for: Use atoms and derived state for fine-grained updates.",
+          "options": [
+            "lazy and Code Splitting",
+            "Error Boundaries",
+            "Atomic State",
+            "Suspense"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Atomic State: Atomic state libraries split state into small units and derive values. They can reduce broad subscriptions."
+        },
+        {
+          "id": "react-q-react-recoil-jotai-4",
+          "question": "Which learning topic best fits this State Management description: Use atoms and derived state for fine-grained updates.",
+          "options": [
+            "Error Boundaries",
+            "Atomic State",
+            "Suspense",
+            "lazy and Code Splitting"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Atomic State: Atomic state libraries split state into small units and derive values. They can reduce broad subscriptions."
+        },
+        {
+          "id": "react-q-react-state-choice-1",
+          "question": "Which topic matches this State Management description: Choose local, context, server, URL, or external state appropriately.",
+          "options": [
+            "Choosing State Architecture",
+            "Error Boundaries",
+            "Data Libraries",
+            "React Router Basics"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Choosing State Architecture: Keep state at the lowest useful level. Server state belongs in a cache/data library, URL state belongs in routing, and global UI state should be deliberate."
+        },
+        {
+          "id": "react-q-react-state-choice-2",
+          "question": "Choose the State Management topic described as: Choose local, context, server, URL, or external state appropriately.",
+          "options": [
+            "Error Boundaries",
+            "Data Libraries",
+            "React Router Basics",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Choosing State Architecture: Keep state at the lowest useful level. Server state belongs in a cache/data library, URL state belongs in routing, and global UI state should be deliberate."
+        },
+        {
+          "id": "react-q-react-state-choice-3",
+          "question": "Identify the State Management topic for: Choose local, context, server, URL, or external state appropriately.",
+          "options": [
+            "Data Libraries",
+            "React Router Basics",
+            "Choosing State Architecture",
+            "Error Boundaries"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Choosing State Architecture: Keep state at the lowest useful level. Server state belongs in a cache/data library, URL state belongs in routing, and global UI state should be deliberate."
+        },
+        {
+          "id": "react-q-react-state-choice-4",
+          "question": "Which learning topic best fits this State Management description: Choose local, context, server, URL, or external state appropriately.",
+          "options": [
+            "React Router Basics",
+            "Choosing State Architecture",
+            "Error Boundaries",
+            "Data Libraries"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Choosing State Architecture: Keep state at the lowest useful level. Server state belongs in a cache/data library, URL state belongs in routing, and global UI state should be deliberate."
+        }
+      ]
+    },
+    {
+      "id": "react-forms-advanced",
+      "title": "Forms and Validation",
+      "description": "Test your knowledge of Forms and Validation",
+      "icon": "document-text-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "react-q-react-controlled-forms-1",
+          "question": "Which topic matches this Forms and Validation description: Drive form values with React state.",
+          "options": [
+            "Controlled Forms",
+            "Fetching with Effects",
+            "Suspense",
+            "lazy and Code Splitting"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Controlled Forms: Controlled forms keep values in state and validate on change or submit."
+        },
+        {
+          "id": "react-q-react-controlled-forms-2",
+          "question": "Choose the Forms and Validation topic described as: Drive form values with React state.",
+          "options": [
+            "Fetching with Effects",
+            "Suspense",
+            "lazy and Code Splitting",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Controlled Forms: Controlled forms keep values in state and validate on change or submit."
+        },
+        {
+          "id": "react-q-react-controlled-forms-3",
+          "question": "Identify the Forms and Validation topic for: Drive form values with React state.",
+          "options": [
+            "Suspense",
+            "lazy and Code Splitting",
+            "Controlled Forms",
+            "Fetching with Effects"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Controlled Forms: Controlled forms keep values in state and validate on change or submit."
+        },
+        {
+          "id": "react-q-react-controlled-forms-4",
+          "question": "Which learning topic best fits this Forms and Validation description: Drive form values with React state.",
+          "options": [
+            "lazy and Code Splitting",
+            "Controlled Forms",
+            "Fetching with Effects",
+            "Suspense"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Controlled Forms: Controlled forms keep values in state and validate on change or submit."
+        },
+        {
+          "id": "react-q-react-uncontrolled-1",
+          "question": "Which topic matches this Forms and Validation description: Use DOM form values and refs for simple forms.",
+          "options": [
+            "Uncontrolled Forms",
+            "lazy and Code Splitting",
+            "Error Boundaries",
+            "Data Libraries"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Uncontrolled Forms: Uncontrolled inputs keep their own DOM value. Use FormData or refs to read values at submit."
+        },
+        {
+          "id": "react-q-react-uncontrolled-2",
+          "question": "Choose the Forms and Validation topic described as: Use DOM form values and refs for simple forms.",
+          "options": [
+            "lazy and Code Splitting",
+            "Error Boundaries",
+            "Data Libraries",
+            "Uncontrolled Forms"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Uncontrolled Forms: Uncontrolled inputs keep their own DOM value. Use FormData or refs to read values at submit."
+        },
+        {
+          "id": "react-q-react-uncontrolled-3",
+          "question": "Identify the Forms and Validation topic for: Use DOM form values and refs for simple forms.",
+          "options": [
+            "Error Boundaries",
+            "Data Libraries",
+            "Uncontrolled Forms",
+            "lazy and Code Splitting"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Uncontrolled Forms: Uncontrolled inputs keep their own DOM value. Use FormData or refs to read values at submit."
+        },
+        {
+          "id": "react-q-react-uncontrolled-4",
+          "question": "Which learning topic best fits this Forms and Validation description: Use DOM form values and refs for simple forms.",
+          "options": [
+            "Data Libraries",
+            "Uncontrolled Forms",
+            "lazy and Code Splitting",
+            "Error Boundaries"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Uncontrolled Forms: Uncontrolled inputs keep their own DOM value. Use FormData or refs to read values at submit."
+        },
+        {
+          "id": "react-q-react-form-libraries-1",
+          "question": "Which topic matches this Forms and Validation description: Build complex forms with registered fields and validation.",
+          "options": [
+            "React Hook Form",
+            "Data Libraries",
+            "React Router Basics",
+            "Params and Search"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React Hook Form: React Hook Form minimizes re-renders and supports schemas, errors, arrays, and async validation."
+        },
+        {
+          "id": "react-q-react-form-libraries-2",
+          "question": "Choose the Forms and Validation topic described as: Build complex forms with registered fields and validation.",
+          "options": [
+            "Data Libraries",
+            "React Router Basics",
+            "Params and Search",
+            "React Hook Form"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React Hook Form: React Hook Form minimizes re-renders and supports schemas, errors, arrays, and async validation."
+        },
+        {
+          "id": "react-q-react-form-libraries-3",
+          "question": "Identify the Forms and Validation topic for: Build complex forms with registered fields and validation.",
+          "options": [
+            "React Router Basics",
+            "Params and Search",
+            "React Hook Form",
+            "Data Libraries"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React Hook Form: React Hook Form minimizes re-renders and supports schemas, errors, arrays, and async validation."
+        },
+        {
+          "id": "react-q-react-form-libraries-4",
+          "question": "Which learning topic best fits this Forms and Validation description: Build complex forms with registered fields and validation.",
+          "options": [
+            "Params and Search",
+            "React Hook Form",
+            "Data Libraries",
+            "React Router Basics"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React Hook Form: React Hook Form minimizes re-renders and supports schemas, errors, arrays, and async validation."
+        },
+        {
+          "id": "react-q-react-validation-1",
+          "question": "Which topic matches this Forms and Validation description: Validate form data with Zod, Yup, or a schema library.",
+          "options": [
+            "Schema Validation",
+            "Params and Search",
+            "Navigation and Guards",
+            "Loaders and Actions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Schema Validation: Schema validation gives consistent parsing and field errors. Resolve schema errors to form fields."
+        },
+        {
+          "id": "react-q-react-validation-2",
+          "question": "Choose the Forms and Validation topic described as: Validate form data with Zod, Yup, or a schema library.",
+          "options": [
+            "Params and Search",
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "Schema Validation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Schema Validation: Schema validation gives consistent parsing and field errors. Resolve schema errors to form fields."
+        },
+        {
+          "id": "react-q-react-validation-3",
+          "question": "Identify the Forms and Validation topic for: Validate form data with Zod, Yup, or a schema library.",
+          "options": [
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "Schema Validation",
+            "Params and Search"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Schema Validation: Schema validation gives consistent parsing and field errors. Resolve schema errors to form fields."
+        },
+        {
+          "id": "react-q-react-validation-4",
+          "question": "Which learning topic best fits this Forms and Validation description: Validate form data with Zod, Yup, or a schema library.",
+          "options": [
+            "Loaders and Actions",
+            "Schema Validation",
+            "Params and Search",
+            "Navigation and Guards"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Schema Validation: Schema validation gives consistent parsing and field errors. Resolve schema errors to form fields."
+        }
+      ]
+    },
+    {
+      "id": "react-performance",
+      "title": "Performance",
+      "description": "Test your knowledge of Performance",
+      "icon": "speedometer-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "react-q-react-memo-1",
+          "question": "Which topic matches this Performance description: Skip re-rendering a component when props are unchanged.",
+          "options": [
+            "React.memo",
+            "Error Boundaries",
+            "Data Libraries",
+            "React Router Basics"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React.memo: React.memo compares props. It is useful with stable props and expensive child rendering, but does not replace good state design."
+        },
+        {
+          "id": "react-q-react-memo-2",
+          "question": "Choose the Performance topic described as: Skip re-rendering a component when props are unchanged.",
+          "options": [
+            "Error Boundaries",
+            "Data Libraries",
+            "React Router Basics",
+            "React.memo"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React.memo: React.memo compares props. It is useful with stable props and expensive child rendering, but does not replace good state design."
+        },
+        {
+          "id": "react-q-react-memo-3",
+          "question": "Identify the Performance topic for: Skip re-rendering a component when props are unchanged.",
+          "options": [
+            "Data Libraries",
+            "React Router Basics",
+            "React.memo",
+            "Error Boundaries"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React.memo: React.memo compares props. It is useful with stable props and expensive child rendering, but does not replace good state design."
+        },
+        {
+          "id": "react-q-react-memo-4",
+          "question": "Which learning topic best fits this Performance description: Skip re-rendering a component when props are unchanged.",
+          "options": [
+            "React Router Basics",
+            "React.memo",
+            "Error Boundaries",
+            "Data Libraries"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React.memo: React.memo compares props. It is useful with stable props and expensive child rendering, but does not replace good state design."
+        },
+        {
+          "id": "react-q-react-list-performance-1",
+          "question": "Which topic matches this Performance description: Optimize large lists with keys, memoization, and virtualization.",
+          "options": [
+            "Large Lists",
+            "React Router Basics",
+            "Params and Search",
+            "Navigation and Guards"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Large Lists: Stable keys and memoized rows help. Virtualization renders only visible rows for very large collections."
+        },
+        {
+          "id": "react-q-react-list-performance-2",
+          "question": "Choose the Performance topic described as: Optimize large lists with keys, memoization, and virtualization.",
+          "options": [
+            "React Router Basics",
+            "Params and Search",
+            "Navigation and Guards",
+            "Large Lists"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Large Lists: Stable keys and memoized rows help. Virtualization renders only visible rows for very large collections."
+        },
+        {
+          "id": "react-q-react-list-performance-3",
+          "question": "Identify the Performance topic for: Optimize large lists with keys, memoization, and virtualization.",
+          "options": [
+            "Params and Search",
+            "Navigation and Guards",
+            "Large Lists",
+            "React Router Basics"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Large Lists: Stable keys and memoized rows help. Virtualization renders only visible rows for very large collections."
+        },
+        {
+          "id": "react-q-react-list-performance-4",
+          "question": "Which learning topic best fits this Performance description: Optimize large lists with keys, memoization, and virtualization.",
+          "options": [
+            "Navigation and Guards",
+            "Large Lists",
+            "React Router Basics",
+            "Params and Search"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Large Lists: Stable keys and memoized rows help. Virtualization renders only visible rows for very large collections."
+        },
+        {
+          "id": "react-q-react-transition-1",
+          "question": "Which topic matches this Performance description: Keep urgent UI responsive during expensive updates.",
+          "options": [
+            "useTransition",
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "Redux Toolkit"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useTransition: useTransition marks a state update as non-urgent. The UI remains responsive while React processes the transition."
+        },
+        {
+          "id": "react-q-react-transition-2",
+          "question": "Choose the Performance topic described as: Keep urgent UI responsive during expensive updates.",
+          "options": [
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "Redux Toolkit",
+            "useTransition"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useTransition: useTransition marks a state update as non-urgent. The UI remains responsive while React processes the transition."
+        },
+        {
+          "id": "react-q-react-transition-3",
+          "question": "Identify the Performance topic for: Keep urgent UI responsive during expensive updates.",
+          "options": [
+            "Loaders and Actions",
+            "Redux Toolkit",
+            "useTransition",
+            "Navigation and Guards"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useTransition: useTransition marks a state update as non-urgent. The UI remains responsive while React processes the transition."
+        },
+        {
+          "id": "react-q-react-transition-4",
+          "question": "Which learning topic best fits this Performance description: Keep urgent UI responsive during expensive updates.",
+          "options": [
+            "Redux Toolkit",
+            "useTransition",
+            "Navigation and Guards",
+            "Loaders and Actions"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useTransition: useTransition marks a state update as non-urgent. The UI remains responsive while React processes the transition."
+        },
+        {
+          "id": "react-q-react-deferred-value-1",
+          "question": "Which topic matches this Performance description: Defer a value during expensive rendering.",
+          "options": [
+            "useDeferredValue",
+            "Redux Toolkit",
+            "Zustand",
+            "Atomic State"
+          ],
+          "correctAnswer": 0,
+          "explanation": "useDeferredValue: useDeferredValue returns a delayed value that React updates during lower-priority work."
+        },
+        {
+          "id": "react-q-react-deferred-value-2",
+          "question": "Choose the Performance topic described as: Defer a value during expensive rendering.",
+          "options": [
+            "Redux Toolkit",
+            "Zustand",
+            "Atomic State",
+            "useDeferredValue"
+          ],
+          "correctAnswer": 3,
+          "explanation": "useDeferredValue: useDeferredValue returns a delayed value that React updates during lower-priority work."
+        },
+        {
+          "id": "react-q-react-deferred-value-3",
+          "question": "Identify the Performance topic for: Defer a value during expensive rendering.",
+          "options": [
+            "Zustand",
+            "Atomic State",
+            "useDeferredValue",
+            "Redux Toolkit"
+          ],
+          "correctAnswer": 2,
+          "explanation": "useDeferredValue: useDeferredValue returns a delayed value that React updates during lower-priority work."
+        },
+        {
+          "id": "react-q-react-deferred-value-4",
+          "question": "Which learning topic best fits this Performance description: Defer a value during expensive rendering.",
+          "options": [
+            "Atomic State",
+            "useDeferredValue",
+            "Redux Toolkit",
+            "Zustand"
+          ],
+          "correctAnswer": 1,
+          "explanation": "useDeferredValue: useDeferredValue returns a delayed value that React updates during lower-priority work."
+        },
+        {
+          "id": "react-q-react-profiler-1",
+          "question": "Which topic matches this Performance description: Measure render timing and inspect component updates.",
+          "options": [
+            "Profiler and DevTools",
+            "Atomic State",
+            "Choosing State Architecture",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Profiler and DevTools: React Profiler records render timings. React DevTools shows component trees, props, state, and why components rendered."
+        },
+        {
+          "id": "react-q-react-profiler-2",
+          "question": "Choose the Performance topic described as: Measure render timing and inspect component updates.",
+          "options": [
+            "Atomic State",
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Profiler and DevTools"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Profiler and DevTools: React Profiler records render timings. React DevTools shows component trees, props, state, and why components rendered."
+        },
+        {
+          "id": "react-q-react-profiler-3",
+          "question": "Identify the Performance topic for: Measure render timing and inspect component updates.",
+          "options": [
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Profiler and DevTools",
+            "Atomic State"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Profiler and DevTools: React Profiler records render timings. React DevTools shows component trees, props, state, and why components rendered."
+        },
+        {
+          "id": "react-q-react-profiler-4",
+          "question": "Which learning topic best fits this Performance description: Measure render timing and inspect component updates.",
+          "options": [
+            "Controlled Forms",
+            "Profiler and DevTools",
+            "Atomic State",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Profiler and DevTools: React Profiler records render timings. React DevTools shows component trees, props, state, and why components rendered."
+        }
+      ]
+    },
+    {
+      "id": "react-testing",
+      "title": "Testing",
+      "description": "Test your knowledge of Testing",
+      "icon": "flask-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "react-q-react-testing-library-1",
+          "question": "Which topic matches this Testing description: Test behavior through accessible DOM queries.",
+          "options": [
+            "React Testing Library",
+            "Params and Search",
+            "Navigation and Guards",
+            "Loaders and Actions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React Testing Library: Testing Library encourages tests that interact with UI like a user and query accessible roles/text."
+        },
+        {
+          "id": "react-q-react-testing-library-2",
+          "question": "Choose the Testing topic described as: Test behavior through accessible DOM queries.",
+          "options": [
+            "Params and Search",
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "React Testing Library"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React Testing Library: Testing Library encourages tests that interact with UI like a user and query accessible roles/text."
+        },
+        {
+          "id": "react-q-react-testing-library-3",
+          "question": "Identify the Testing topic for: Test behavior through accessible DOM queries.",
+          "options": [
+            "Navigation and Guards",
+            "Loaders and Actions",
+            "React Testing Library",
+            "Params and Search"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React Testing Library: Testing Library encourages tests that interact with UI like a user and query accessible roles/text."
+        },
+        {
+          "id": "react-q-react-testing-library-4",
+          "question": "Which learning topic best fits this Testing description: Test behavior through accessible DOM queries.",
+          "options": [
+            "Loaders and Actions",
+            "React Testing Library",
+            "Params and Search",
+            "Navigation and Guards"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React Testing Library: Testing Library encourages tests that interact with UI like a user and query accessible roles/text."
+        },
+        {
+          "id": "react-q-react-user-events-1",
+          "question": "Which topic matches this Testing description: Simulate realistic pointer, keyboard, and form interactions.",
+          "options": [
+            "User Events",
+            "Loaders and Actions",
+            "Redux Toolkit",
+            "Zustand"
+          ],
+          "correctAnswer": 0,
+          "explanation": "User Events: user-event performs realistic browser-like interactions and awaits event processing."
+        },
+        {
+          "id": "react-q-react-user-events-2",
+          "question": "Choose the Testing topic described as: Simulate realistic pointer, keyboard, and form interactions.",
+          "options": [
+            "Loaders and Actions",
+            "Redux Toolkit",
+            "Zustand",
+            "User Events"
+          ],
+          "correctAnswer": 3,
+          "explanation": "User Events: user-event performs realistic browser-like interactions and awaits event processing."
+        },
+        {
+          "id": "react-q-react-user-events-3",
+          "question": "Identify the Testing topic for: Simulate realistic pointer, keyboard, and form interactions.",
+          "options": [
+            "Redux Toolkit",
+            "Zustand",
+            "User Events",
+            "Loaders and Actions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "User Events: user-event performs realistic browser-like interactions and awaits event processing."
+        },
+        {
+          "id": "react-q-react-user-events-4",
+          "question": "Which learning topic best fits this Testing description: Simulate realistic pointer, keyboard, and form interactions.",
+          "options": [
+            "Zustand",
+            "User Events",
+            "Loaders and Actions",
+            "Redux Toolkit"
+          ],
+          "correctAnswer": 1,
+          "explanation": "User Events: user-event performs realistic browser-like interactions and awaits event processing."
+        },
+        {
+          "id": "react-q-react-mock-api-1",
+          "question": "Which topic matches this Testing description: Mock network boundaries and test loading/error/success states.",
+          "options": [
+            "Mocking APIs",
+            "Zustand",
+            "Atomic State",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Mocking APIs: Mock fetch or an API client at the network boundary. Test loading, success, error, retry, and stale response behavior."
+        },
+        {
+          "id": "react-q-react-mock-api-2",
+          "question": "Choose the Testing topic described as: Mock network boundaries and test loading/error/success states.",
+          "options": [
+            "Zustand",
+            "Atomic State",
+            "Choosing State Architecture",
+            "Mocking APIs"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Mocking APIs: Mock fetch or an API client at the network boundary. Test loading, success, error, retry, and stale response behavior."
+        },
+        {
+          "id": "react-q-react-mock-api-3",
+          "question": "Identify the Testing topic for: Mock network boundaries and test loading/error/success states.",
+          "options": [
+            "Atomic State",
+            "Choosing State Architecture",
+            "Mocking APIs",
+            "Zustand"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Mocking APIs: Mock fetch or an API client at the network boundary. Test loading, success, error, retry, and stale response behavior."
+        },
+        {
+          "id": "react-q-react-mock-api-4",
+          "question": "Which learning topic best fits this Testing description: Mock network boundaries and test loading/error/success states.",
+          "options": [
+            "Choosing State Architecture",
+            "Mocking APIs",
+            "Zustand",
+            "Atomic State"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mocking APIs: Mock fetch or an API client at the network boundary. Test loading, success, error, retry, and stale response behavior."
+        },
+        {
+          "id": "react-q-react-e2e-1",
+          "question": "Which topic matches this Testing description: Test complete flows in a real browser.",
+          "options": [
+            "End-to-End Testing",
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Uncontrolled Forms"
+          ],
+          "correctAnswer": 0,
+          "explanation": "End-to-End Testing: E2E tests use Playwright or Cypress to verify routing, authentication, forms, APIs, and persistence across the full application."
+        },
+        {
+          "id": "react-q-react-e2e-2",
+          "question": "Choose the Testing topic described as: Test complete flows in a real browser.",
+          "options": [
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "End-to-End Testing"
+          ],
+          "correctAnswer": 3,
+          "explanation": "End-to-End Testing: E2E tests use Playwright or Cypress to verify routing, authentication, forms, APIs, and persistence across the full application."
+        },
+        {
+          "id": "react-q-react-e2e-3",
+          "question": "Identify the Testing topic for: Test complete flows in a real browser.",
+          "options": [
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "End-to-End Testing",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 2,
+          "explanation": "End-to-End Testing: E2E tests use Playwright or Cypress to verify routing, authentication, forms, APIs, and persistence across the full application."
+        },
+        {
+          "id": "react-q-react-e2e-4",
+          "question": "Which learning topic best fits this Testing description: Test complete flows in a real browser.",
+          "options": [
+            "Uncontrolled Forms",
+            "End-to-End Testing",
+            "Choosing State Architecture",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 1,
+          "explanation": "End-to-End Testing: E2E tests use Playwright or Cypress to verify routing, authentication, forms, APIs, and persistence across the full application."
+        }
+      ]
+    },
+    {
+      "id": "react-server",
+      "title": "Server Components and Frameworks",
+      "description": "Test your knowledge of Server Components and Frameworks",
+      "icon": "server-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "react-q-react-server-components-1",
+          "question": "Which topic matches this Server Components and Frameworks description: Render components on the server and stream UI.",
+          "options": [
+            "React Server Components",
+            "Redux Toolkit",
+            "Zustand",
+            "Atomic State"
+          ],
+          "correctAnswer": 0,
+          "explanation": "React Server Components: Server Components can access server resources and send component output without a client bundle. Client Components use 'use client'."
+        },
+        {
+          "id": "react-q-react-server-components-2",
+          "question": "Choose the Server Components and Frameworks topic described as: Render components on the server and stream UI.",
+          "options": [
+            "Redux Toolkit",
+            "Zustand",
+            "Atomic State",
+            "React Server Components"
+          ],
+          "correctAnswer": 3,
+          "explanation": "React Server Components: Server Components can access server resources and send component output without a client bundle. Client Components use 'use client'."
+        },
+        {
+          "id": "react-q-react-server-components-3",
+          "question": "Identify the Server Components and Frameworks topic for: Render components on the server and stream UI.",
+          "options": [
+            "Zustand",
+            "Atomic State",
+            "React Server Components",
+            "Redux Toolkit"
+          ],
+          "correctAnswer": 2,
+          "explanation": "React Server Components: Server Components can access server resources and send component output without a client bundle. Client Components use 'use client'."
+        },
+        {
+          "id": "react-q-react-server-components-4",
+          "question": "Which learning topic best fits this Server Components and Frameworks description: Render components on the server and stream UI.",
+          "options": [
+            "Atomic State",
+            "React Server Components",
+            "Redux Toolkit",
+            "Zustand"
+          ],
+          "correctAnswer": 1,
+          "explanation": "React Server Components: Server Components can access server resources and send component output without a client bundle. Client Components use 'use client'."
+        },
+        {
+          "id": "react-q-react-use-client-1",
+          "question": "Which topic matches this Server Components and Frameworks description: Mark components that require browser state or effects.",
+          "options": [
+            "Client Components",
+            "Atomic State",
+            "Choosing State Architecture",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Client Components: use client makes a component and its imports part of the client bundle. Use it for hooks, event handlers, browser APIs, and state."
+        },
+        {
+          "id": "react-q-react-use-client-2",
+          "question": "Choose the Server Components and Frameworks topic described as: Mark components that require browser state or effects.",
+          "options": [
+            "Atomic State",
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Client Components"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Client Components: use client makes a component and its imports part of the client bundle. Use it for hooks, event handlers, browser APIs, and state."
+        },
+        {
+          "id": "react-q-react-use-client-3",
+          "question": "Identify the Server Components and Frameworks topic for: Mark components that require browser state or effects.",
+          "options": [
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Client Components",
+            "Atomic State"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Client Components: use client makes a component and its imports part of the client bundle. Use it for hooks, event handlers, browser APIs, and state."
+        },
+        {
+          "id": "react-q-react-use-client-4",
+          "question": "Which learning topic best fits this Server Components and Frameworks description: Mark components that require browser state or effects.",
+          "options": [
+            "Controlled Forms",
+            "Client Components",
+            "Atomic State",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Client Components: use client makes a component and its imports part of the client bundle. Use it for hooks, event handlers, browser APIs, and state."
+        },
+        {
+          "id": "react-q-react-server-actions-1",
+          "question": "Which topic matches this Server Components and Frameworks description: Invoke server functions from forms and components.",
+          "options": [
+            "Server Actions",
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "React Hook Form"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Server Actions: Server Actions allow a client to call server functions, often with form actions and progressive enhancement."
+        },
+        {
+          "id": "react-q-react-server-actions-2",
+          "question": "Choose the Server Components and Frameworks topic described as: Invoke server functions from forms and components.",
+          "options": [
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "React Hook Form",
+            "Server Actions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Server Actions: Server Actions allow a client to call server functions, often with form actions and progressive enhancement."
+        },
+        {
+          "id": "react-q-react-server-actions-3",
+          "question": "Identify the Server Components and Frameworks topic for: Invoke server functions from forms and components.",
+          "options": [
+            "Uncontrolled Forms",
+            "React Hook Form",
+            "Server Actions",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Server Actions: Server Actions allow a client to call server functions, often with form actions and progressive enhancement."
+        },
+        {
+          "id": "react-q-react-server-actions-4",
+          "question": "Which learning topic best fits this Server Components and Frameworks description: Invoke server functions from forms and components.",
+          "options": [
+            "React Hook Form",
+            "Server Actions",
+            "Controlled Forms",
+            "Uncontrolled Forms"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Server Actions: Server Actions allow a client to call server functions, often with form actions and progressive enhancement."
+        },
+        {
+          "id": "react-q-react-next-1",
+          "question": "Which topic matches this Server Components and Frameworks description: Use React with routing, server rendering, and server components.",
+          "options": [
+            "Next.js",
+            "React Hook Form",
+            "Schema Validation",
+            "React.memo"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Next.js: Next.js provides file-system routing, server/client components, server actions, rendering strategies, metadata, and deployment tooling."
+        },
+        {
+          "id": "react-q-react-next-2",
+          "question": "Choose the Server Components and Frameworks topic described as: Use React with routing, server rendering, and server components.",
+          "options": [
+            "React Hook Form",
+            "Schema Validation",
+            "React.memo",
+            "Next.js"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Next.js: Next.js provides file-system routing, server/client components, server actions, rendering strategies, metadata, and deployment tooling."
+        },
+        {
+          "id": "react-q-react-next-3",
+          "question": "Identify the Server Components and Frameworks topic for: Use React with routing, server rendering, and server components.",
+          "options": [
+            "Schema Validation",
+            "React.memo",
+            "Next.js",
+            "React Hook Form"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Next.js: Next.js provides file-system routing, server/client components, server actions, rendering strategies, metadata, and deployment tooling."
+        },
+        {
+          "id": "react-q-react-next-4",
+          "question": "Which learning topic best fits this Server Components and Frameworks description: Use React with routing, server rendering, and server components.",
+          "options": [
+            "React.memo",
+            "Next.js",
+            "React Hook Form",
+            "Schema Validation"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Next.js: Next.js provides file-system routing, server/client components, server actions, rendering strategies, metadata, and deployment tooling."
+        }
+      ]
+    },
+    {
+      "id": "react-production",
+      "title": "Production Patterns",
+      "description": "Test your knowledge of Production Patterns",
+      "icon": "rocket-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "react-q-react-accessibility-1",
+          "question": "Which topic matches this Production Patterns description: Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+          "options": [
+            "Accessibility",
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Uncontrolled Forms"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Accessibility: Use semantic HTML, accessible names, focus management, keyboard support, and ARIA only where native semantics are insufficient."
+        },
+        {
+          "id": "react-q-react-accessibility-2",
+          "question": "Choose the Production Patterns topic described as: Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+          "options": [
+            "Choosing State Architecture",
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "Accessibility"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Accessibility: Use semantic HTML, accessible names, focus management, keyboard support, and ARIA only where native semantics are insufficient."
+        },
+        {
+          "id": "react-q-react-accessibility-3",
+          "question": "Identify the Production Patterns topic for: Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+          "options": [
+            "Controlled Forms",
+            "Uncontrolled Forms",
+            "Accessibility",
+            "Choosing State Architecture"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Accessibility: Use semantic HTML, accessible names, focus management, keyboard support, and ARIA only where native semantics are insufficient."
+        },
+        {
+          "id": "react-q-react-accessibility-4",
+          "question": "Which learning topic best fits this Production Patterns description: Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+          "options": [
+            "Uncontrolled Forms",
+            "Accessibility",
+            "Choosing State Architecture",
+            "Controlled Forms"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Accessibility: Use semantic HTML, accessible names, focus management, keyboard support, and ARIA only where native semantics are insufficient."
+        },
+        {
+          "id": "react-q-react-security-1",
+          "question": "Which topic matches this Production Patterns description: Avoid XSS, unsafe HTML, and insecure token handling.",
+          "options": [
+            "Security",
+            "Uncontrolled Forms",
+            "React Hook Form",
+            "Schema Validation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Security: React escapes JSX text by default. dangerouslySetInnerHTML requires sanitization. Never expose secrets in client bundles."
+        },
+        {
+          "id": "react-q-react-security-2",
+          "question": "Choose the Production Patterns topic described as: Avoid XSS, unsafe HTML, and insecure token handling.",
+          "options": [
+            "Uncontrolled Forms",
+            "React Hook Form",
+            "Schema Validation",
+            "Security"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Security: React escapes JSX text by default. dangerouslySetInnerHTML requires sanitization. Never expose secrets in client bundles."
+        },
+        {
+          "id": "react-q-react-security-3",
+          "question": "Identify the Production Patterns topic for: Avoid XSS, unsafe HTML, and insecure token handling.",
+          "options": [
+            "React Hook Form",
+            "Schema Validation",
+            "Security",
+            "Uncontrolled Forms"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Security: React escapes JSX text by default. dangerouslySetInnerHTML requires sanitization. Never expose secrets in client bundles."
+        },
+        {
+          "id": "react-q-react-security-4",
+          "question": "Which learning topic best fits this Production Patterns description: Avoid XSS, unsafe HTML, and insecure token handling.",
+          "options": [
+            "Schema Validation",
+            "Security",
+            "Uncontrolled Forms",
+            "React Hook Form"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Security: React escapes JSX text by default. dangerouslySetInnerHTML requires sanitization. Never expose secrets in client bundles."
+        },
+        {
+          "id": "react-q-react-internationalization-1",
+          "question": "Which topic matches this Production Patterns description: Format dates, numbers, and translated strings.",
+          "options": [
+            "Internationalization",
+            "Schema Validation",
+            "React.memo",
+            "Large Lists"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Internationalization: Use an i18n library and Intl APIs. Handle pluralization, direction, locale-aware formatting, and extraction."
+        },
+        {
+          "id": "react-q-react-internationalization-2",
+          "question": "Choose the Production Patterns topic described as: Format dates, numbers, and translated strings.",
+          "options": [
+            "Schema Validation",
+            "React.memo",
+            "Large Lists",
+            "Internationalization"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Internationalization: Use an i18n library and Intl APIs. Handle pluralization, direction, locale-aware formatting, and extraction."
+        },
+        {
+          "id": "react-q-react-internationalization-3",
+          "question": "Identify the Production Patterns topic for: Format dates, numbers, and translated strings.",
+          "options": [
+            "React.memo",
+            "Large Lists",
+            "Internationalization",
+            "Schema Validation"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Internationalization: Use an i18n library and Intl APIs. Handle pluralization, direction, locale-aware formatting, and extraction."
+        },
+        {
+          "id": "react-q-react-internationalization-4",
+          "question": "Which learning topic best fits this Production Patterns description: Format dates, numbers, and translated strings.",
+          "options": [
+            "Large Lists",
+            "Internationalization",
+            "Schema Validation",
+            "React.memo"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Internationalization: Use an i18n library and Intl APIs. Handle pluralization, direction, locale-aware formatting, and extraction."
+        },
+        {
+          "id": "react-q-react-error-monitoring-1",
+          "question": "Which topic matches this Production Patterns description: Report errors and monitor application health.",
+          "options": [
+            "Error Monitoring",
+            "Large Lists",
+            "useTransition",
+            "useDeferredValue"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Error Monitoring: Send error boundary and event-handler failures to monitoring. Include release/build context and redact sensitive data."
+        },
+        {
+          "id": "react-q-react-error-monitoring-2",
+          "question": "Choose the Production Patterns topic described as: Report errors and monitor application health.",
+          "options": [
+            "Large Lists",
+            "useTransition",
+            "useDeferredValue",
+            "Error Monitoring"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Error Monitoring: Send error boundary and event-handler failures to monitoring. Include release/build context and redact sensitive data."
+        },
+        {
+          "id": "react-q-react-error-monitoring-3",
+          "question": "Identify the Production Patterns topic for: Report errors and monitor application health.",
+          "options": [
+            "useTransition",
+            "useDeferredValue",
+            "Error Monitoring",
+            "Large Lists"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Error Monitoring: Send error boundary and event-handler failures to monitoring. Include release/build context and redact sensitive data."
+        },
+        {
+          "id": "react-q-react-error-monitoring-4",
+          "question": "Which learning topic best fits this Production Patterns description: Report errors and monitor application health.",
+          "options": [
+            "useDeferredValue",
+            "Error Monitoring",
+            "Large Lists",
+            "useTransition"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Error Monitoring: Send error boundary and event-handler failures to monitoring. Include release/build context and redact sensitive data."
+        },
+        {
+          "id": "react-q-react-deployment-1",
+          "question": "Which topic matches this Production Patterns description: Build optimized bundles and deploy static or server-rendered apps.",
+          "options": [
+            "Build and Deployment",
+            "useDeferredValue",
+            "Profiler and DevTools",
+            "React Testing Library"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Build and Deployment: Use production builds, environment configuration, CDN/static hosting or server deployment, caching, and health checks."
+        },
+        {
+          "id": "react-q-react-deployment-2",
+          "question": "Choose the Production Patterns topic described as: Build optimized bundles and deploy static or server-rendered apps.",
+          "options": [
+            "useDeferredValue",
+            "Profiler and DevTools",
+            "React Testing Library",
+            "Build and Deployment"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Build and Deployment: Use production builds, environment configuration, CDN/static hosting or server deployment, caching, and health checks."
+        },
+        {
+          "id": "react-q-react-deployment-3",
+          "question": "Identify the Production Patterns topic for: Build optimized bundles and deploy static or server-rendered apps.",
+          "options": [
+            "Profiler and DevTools",
+            "React Testing Library",
+            "Build and Deployment",
+            "useDeferredValue"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Build and Deployment: Use production builds, environment configuration, CDN/static hosting or server deployment, caching, and health checks."
+        },
+        {
+          "id": "react-q-react-deployment-4",
+          "question": "Which learning topic best fits this Production Patterns description: Build optimized bundles and deploy static or server-rendered apps.",
+          "options": [
+            "React Testing Library",
+            "Build and Deployment",
+            "useDeferredValue",
+            "Profiler and DevTools"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Build and Deployment: Use production builds, environment configuration, CDN/static hosting or server deployment, caching, and health checks."
+        }
+      ]
+    }
+  ]
+}

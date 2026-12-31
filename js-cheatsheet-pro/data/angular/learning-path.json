@@ -1,0 +1,326 @@
+{
+  "categories": [
+    {
+      "id": "angular-components",
+      "title": "Modern Components",
+      "icon": "code-slash-outline",
+      "topics": [
+        {
+          "id": "angular-component-basics",
+          "title": "Component Basics",
+          "description": "Build a standalone Angular component and render a template.",
+          "details": "Components are the basic building blocks of Angular interfaces. A component combines a TypeScript class, metadata, and a template. Modern Angular components are standalone by default.",
+          "code": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-greeting',\n  standalone: true,\n  template: `<h1>Hello, Angular</h1>`\n})\nexport class GreetingComponent {}"
+        },
+        {
+          "id": "angular-inputs",
+          "title": "Inputs and Outputs",
+          "description": "Pass data into a component and communicate events back out.",
+          "details": "Inputs let a parent provide values to a child component. Outputs emit events so a parent can respond to user actions.",
+          "code": "import { Component, input, output } from '@angular/core';\n\n@Component({\n  selector: 'app-rating',\n  standalone: true,\n  template: `<button (click)=\"rated.emit(value())\">Rate</button>`\n})\nexport class RatingComponent {\n  value = input(5);\n  rated = output<number>();\n}"
+        },
+        {
+          "id": "angular-content-projection",
+          "title": "Content Projection",
+          "description": "Reuse component layouts with ng-content.",
+          "details": "Content projection lets a parent supply template content that a child component renders in one or more ng-content slots.",
+          "code": "@Component({\n  selector: 'app-panel',\n  standalone: true,\n  template: `<section><ng-content select=\"[title]\" /><ng-content /></section>`\n})\nexport class PanelComponent {}"
+        }
+      ]
+    },
+    {
+      "id": "angular-templates",
+      "title": "Templates and Control Flow",
+      "icon": "grid-outline",
+      "topics": [
+        {
+          "id": "angular-template-bindings",
+          "title": "Template Bindings",
+          "description": "Use interpolation, property binding, and event binding.",
+          "details": "Interpolation displays values, property binding passes values to element properties, and event binding responds to user input.",
+          "code": "<h2>{{ title }}</h2>\n<button [disabled]=\"saving\" (click)=\"save()\">\n  {{ saving ? 'Saving…' : 'Save' }}\n</button>"
+        },
+        {
+          "id": "angular-control-flow",
+          "title": "Built-in Control Flow",
+          "description": "Render conditional content and lists with @if and @for.",
+          "details": "Angular's built-in control-flow blocks keep common conditional and repeated template logic readable. Use a stable tracking key for repeated items.",
+          "code": "@if (user; as currentUser) {\n  <p>Welcome, {{ currentUser.name }}</p>\n} @else {\n  <p>Please sign in.</p>\n}\n\n@for (item of items; track item.id) {\n  <div>{{ item.name }}</div>\n}"
+        },
+        {
+          "id": "angular-defer",
+          "title": "Deferred Loading",
+          "description": "Defer component rendering and dependency loading.",
+          "details": "@defer can load and render a dependency block when idle, visible, on interaction, on viewport, or when a custom trigger occurs.",
+          "code": "@defer (on viewport) {\n  <app-heavy-chart />\n} @placeholder {\n  <p>Chart will load when visible.</p>\n} @loading (minimum 500ms) {\n  <p>Loading chart…</p>\n}"
+        },
+        {
+          "id": "angular-template-references",
+          "title": "Template References and View Queries",
+          "description": "Reference DOM elements and child components from templates.",
+          "details": "Template reference variables expose elements or directives. viewChild and viewChildren query component instances or DOM references.",
+          "code": "@ViewChild('nameInput') nameInput?: ElementRef<HTMLInputElement>;\n\nfocusName(): void {\n  this.nameInput?.nativeElement.focus();\n}"
+        }
+      ]
+    },
+    {
+      "id": "angular-basics",
+      "title": "Angular Fundamentals",
+      "icon": "code-outline",
+      "topics": [
+        {
+          "id": "components-intro",
+          "title": "Components Introduction",
+          "description": "Understanding Angular components and their structure",
+          "details": "Components are the fundamental building blocks of Angular applications. They consist of a TypeScript class, HTML template, and CSS styles.",
+          "code": "// Basic component structure\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-example',\n  template: `<h2>{{title}}</h2>`,\n  styles: [`h2 { color: blue; }`]\n})\nexport class ExampleComponent {\n  title = 'Hello Angular!';\n  \n  constructor() {\n    console.log('Component initialized');\n  }\n}\n\n// Using external template and styles\n@Component({\n  selector: 'app-user',\n  templateUrl: './user.component.html',\n  styleUrls: ['./user.component.css']\n})\nexport class UserComponent {\n  userName = 'John Doe';\n}"
+        },
+        {
+          "id": "data-binding",
+          "title": "Data Binding",
+          "description": "Understanding interpolation, property binding, and event binding",
+          "details": "Data binding allows communication between component class and template. Angular supports one-way and two-way binding.",
+          "code": "// Component class\nexport class DataBindingComponent {\n  title = 'Angular Data Binding';\n  imageUrl = 'https://example.com/image.jpg';\n  isDisabled = false;\n  user = { name: 'John', age: 30 };\n  \n  onClick(event: Event) {\n    console.log('Button clicked!', event);\n  }\n  \n  onInput(value: string) {\n    console.log('Input value:', value);\n  }\n}\n\n// Template\n<!-- Interpolation -->\n<h1>{{title}}</h1>\n<p>User: {{user.name}}, Age: {{user.age}}</p>\n\n<!-- Property binding -->\n<img [src]=\"imageUrl\" [alt]=\"title\">\n<button [disabled]=\"isDisabled\">Click me</button>\n\n<!-- Event binding -->\n<button (click)=\"onClick($event)\">Click Event</button>\n<input (input)=\"onInput($event.target.value)\">\n\n<!-- Two-way binding -->\n<input [(ngModel)]=\"title\">"
+        },
+        {
+          "id": "directives",
+          "title": "Directives",
+          "description": "Understanding structural and attribute directives",
+          "details": "Directives are instructions in the DOM. Structural directives modify DOM structure, while attribute directives modify element behavior.",
+          "code": "// Component using directives\nexport class DirectivesComponent {\n  items = ['Apple', 'Banana', 'Orange'];\n  isVisible = true;\n  currentClass = 'highlight';\n  styles = { color: 'red', fontSize: '20px' };\n  \n  toggleVisibility() {\n    this.isVisible = !this.isVisible;\n  }\n}\n\n// Template\n<!-- Structural directives -->\n<div *ngIf=\"isVisible\">Visible content</div>\n\n<ul>\n  <li *ngFor=\"let item of items; let i = index\">\n    {{i + 1}}. {{item}}\n  </li>\n</ul>\n\n<!-- Attribute directives -->\n<p [ngClass]=\"currentClass\">Styled text</p>\n<p [ngStyle]=\"styles\">Custom styled text</p>\n\n<!-- Custom directive example -->\n@Directive({\n  selector: '[appHighlight]'\n})\nexport class HighlightDirective {\n  @Input() appHighlight = '';\n  \n  constructor(private el: ElementRef) {}\n  \n  @HostListener('mouseenter') onMouseEnter() {\n    this.el.nativeElement.style.backgroundColor = this.appHighlight;\n  }\n}"
+        },
+        {
+          "id": "pipes",
+          "title": "Pipes",
+          "description": "Using built-in and custom pipes for data transformation",
+          "details": "Pipes transform data in templates. Angular provides built-in pipes like DatePipe, UpperCasePipe, and allows custom pipes.",
+          "code": "// Component class\nexport class PipesComponent {\n  today = new Date();\n  message = 'hello angular';\n  price = 19.99;\n  user = { name: 'John', role: 'admin' };\n  \n  // Custom pipe\n  transform(value: string, args?: any): string {\n    return value.toUpperCase();\n  }\n}\n\n// Template\n<!-- Built-in pipes -->\n<p>Date: {{today | date:'short'}}</p>\n<p>Uppercase: {{message | uppercase}}</p>\n<p>Price: {{price | currency:'USD'}}</p>\n<p>Json: {{user | json}}</p>\n\n<!-- Chaining pipes -->\n<p>{{message | uppercase | slice:0:5}}</p>\n\n<!-- Custom pipe definition -->\n@Pipe({\n  name: 'customPipe'\n})\nexport class CustomPipe implements PipeTransform {\n  transform(value: string, suffix?: string): string {\n    return value + (suffix || '');\n  }\n}"
+        },
+        {
+          "id": "lifecycle-hooks",
+          "title": "Lifecycle Hooks",
+          "description": "Understanding component lifecycle and hooks",
+          "details": "Components have lifecycle hooks that allow you to tap into key moments. Common hooks include ngOnInit, ngOnChanges, and ngOnDestroy.",
+          "code": "// Component with lifecycle hooks\nexport class LifecycleComponent implements OnInit, OnChanges, OnDestroy {\n  @Input() data: any;\n  \n  constructor() {\n    console.log('1. Constructor called');\n  }\n  \n  ngOnChanges(changes: SimpleChanges) {\n    console.log('2. ngOnChanges called', changes);\n  }\n  \n  ngOnInit() {\n    console.log('3. ngOnInit called');\n    // Initialize data, make API calls\n  }\n  \n  ngAfterContentInit() {\n    console.log('4. ngAfterContentInit called');\n  }\n  \n  ngAfterViewInit() {\n    console.log('5. ngAfterViewInit called');\n  }\n  \n  ngOnDestroy() {\n    console.log('6. ngOnDestroy called');\n    // Cleanup subscriptions, timers\n  }\n}"
+        },
+        {
+          "id": "angular-services-basics",
+          "title": "Create a Service",
+          "description": "Move reusable application logic into an injectable service.",
+          "details": "A service can share data and behavior across components. providedIn: 'root' registers a single application-wide instance.",
+          "code": "import { Injectable } from '@angular/core';\n\n@Injectable({ providedIn: 'root' })\nexport class CartService {\n  private items: string[] = [];\n\n  add(item: string): void { this.items.push(item); }\n  get count(): number { return this.items.length; }\n}"
+        },
+        {
+          "id": "angular-inject",
+          "title": "Inject Dependencies",
+          "description": "Use Angular's inject function to access a service.",
+          "details": "Angular's inject function resolves a dependency from the current injection context, such as a component field initializer.",
+          "code": "import { Component, inject } from '@angular/core';\nimport { CartService } from './cart.service';\n\n@Component({ selector: 'app-cart-count', standalone: true, template: `<p>Items: {{ cart.count }}</p>` })\nexport class CartCountComponent {\n  readonly cart = inject(CartService);\n}"
+        }
+      ]
+    },
+    {
+      "id": "angular-services",
+      "title": "Services & Dependency Injection",
+      "icon": "layers-outline",
+      "topics": [
+        {
+          "id": "services-intro",
+          "title": "Services Introduction",
+          "description": "Understanding services and their role in Angular",
+          "details": "Services are singleton classes that provide reusable functionality. They're used for business logic, data sharing, and external communication.",
+          "code": "// Basic service\nimport { Injectable } from '@angular/core';\n\n@Injectable({\n  providedIn: 'root'\n})\nexport class DataService {\n  private data: any[] = [];\n  \n  constructor() {\n    console.log('DataService initialized');\n  }\n  \n  getData() {\n    return this.data;\n  }\n  \n  addData(item: any) {\n    this.data.push(item);\n  }\n  \n  clearData() {\n    this.data = [];\n  }\n}\n\n// Using service in component\n@Component({\n  selector: 'app-example',\n  template: `<div>Service example</div>`\n})\nexport class ExampleComponent {\n  constructor(private dataService: DataService) {\n    this.dataService.addData({ id: 1, name: 'Test' });\n  }\n}"
+        },
+        {
+          "id": "dependency-injection",
+          "title": "Dependency Injection",
+          "description": "Understanding Angular's DI system",
+          "details": "Dependency Injection is a design pattern where dependencies are provided to components rather than created by them. Angular's DI system manages this automatically.",
+          "code": "// Service with dependencies\n@Injectable({\n  providedIn: 'root'\n})\nexport class UserService {\n  constructor(\n    private http: HttpClient,\n    private logger: LoggerService\n  ) {}\n  \n  getUsers() {\n    this.logger.log('Fetching users...');\n    return this.http.get('/api/users');\n  }\n}\n\n// Component with injected services\n@Component({\n  selector: 'app-user-list',\n  template: `<div>User list component</div>`\n})\nexport class UserListComponent {\n  users: any[] = [];\n  \n  constructor(\n    private userService: UserService,\n    private router: Router\n  ) {}\n  \n  loadUsers() {\n    this.userService.getUsers().subscribe(\n      users => this.users = users\n    );\n  }\n}\n\n// Provider configuration\n@NgModule({\n  providers: [\n    UserService,\n    { \n      provide: API_URL, \n      useValue: 'https://api.example.com' \n    },\n    {\n      provide: LoggerService,\n      useClass: AdvancedLoggerService\n    }\n  ]\n})\nexport class AppModule {}"
+        },
+        {
+          "id": "http-client",
+          "title": "HTTP Client",
+          "description": "Making HTTP requests with Angular HttpClient",
+          "details": "HttpClient is Angular's built-in service for making HTTP requests. It returns Observables and supports interceptors, error handling, and more.",
+          "code": "// Service with HTTP requests\n@Injectable({\n  providedIn: 'root'\n})\nexport class ApiService {\n  private apiUrl = 'https://api.example.com';\n  \n  constructor(private http: HttpClient) {}\n  \n  // GET request\n  getUsers(): Observable<User[]> {\n    return this.http.get<User[]>(`${this.apiUrl}/users`);\n  }\n  \n  // POST request\n  createUser(user: User): Observable<User> {\n    return this.http.post<User>(`${this.apiUrl}/users`, user);\n  }\n  \n  // PUT request\n  updateUser(id: number, user: User): Observable<User> {\n    return this.http.put<User>(`${this.apiUrl}/users/${id}`, user);\n  }\n  \n  // DELETE request\n  deleteUser(id: number): Observable<void> {\n    return this.http.delete<void>(`${this.apiUrl}/users/${id}`);\n  }\n  \n  // Error handling\n  getUsersWithErrorHandling(): Observable<User[]> {\n    return this.http.get<User[]>(`${this.apiUrl}/users`).pipe(\n      catchError(error => {\n        console.error('Error fetching users:', error);\n        return of([]); // Return empty array on error\n      })\n    );\n  }\n}"
+        },
+        {
+          "id": "interceptors",
+          "title": "HTTP Interceptors",
+          "description": "Creating HTTP interceptors for global request/response handling",
+          "details": "Interceptors allow you to modify requests and responses globally. Common uses include authentication, logging, and error handling.",
+          "code": "// Auth interceptor\n@Injectable()\nexport class AuthInterceptor implements HttpInterceptor {\n  constructor(private authService: AuthService) {}\n  \n  intercept(req: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {\n    const authToken = this.authService.getToken();\n    \n    if (authToken) {\n      req = req.clone({\n        setHeaders: {\n          Authorization: `Bearer ${authToken}`\n        }\n      });\n    }\n    \n    return next.handle(req);\n  }\n}\n\n// Logging interceptor\n@Injectable()\nexport class LoggingInterceptor implements HttpInterceptor {\n  intercept(req: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {\n    const startTime = Date.now();\n    \n    return next.handle(req).pipe(\n      tap(\n        event => {\n          if (event instanceof HttpResponse) {\n            const duration = Date.now() - startTime;\n            console.log(`Request took ${duration}ms`);\n          }\n        },\n        error => {\n          console.error('Request failed:', error);\n        }\n      )\n    );\n  }\n}\n\n// Register interceptors\n@NgModule({\n  providers: [\n    { provide: HTTP_INTERCEPTORS, useClass: AuthInterceptor, multi: true },\n    { provide: HTTP_INTERCEPTORS, useClass: LoggingInterceptor, multi: true }\n  ]\n})\nexport class AppModule {}"
+        }
+      ]
+    },
+    {
+      "id": "angular-routing",
+      "title": "Routing & Navigation",
+      "icon": "navigate-outline",
+      "topics": [
+        {
+          "id": "routing-basics",
+          "title": "Routing Basics",
+          "description": "Setting up Angular Router and basic navigation",
+          "details": "Angular Router provides powerful navigation capabilities including route configuration, navigation methods, and parameter handling.",
+          "code": "// Route configuration\nconst routes: Routes = [\n  { path: '', component: HomeComponent },\n  { path: 'about', component: AboutComponent },\n  { path: 'users', component: UsersComponent },\n  { path: 'users/:id', component: UserDetailComponent },\n  { path: '**', component: NotFoundComponent }\n];\n\n// App routing module\n@NgModule({\n  imports: [RouterModule.forRoot(routes)],\n  exports: [RouterModule]\n})\nexport class AppRoutingModule {}\n\n// Component with navigation\n@Component({\n  selector: 'app-nav',\n  template: `\n    <nav>\n      <a routerLink=\"\">Home</a>\n      <a routerLink=\"/about\">About</a>\n      <a routerLink=\"/users\">Users</a>\n    </nav>\n    <router-outlet></router-outlet>\n  `\n})\nexport class NavComponent {}\n\n// Programmatic navigation\n@Component({\n  selector: 'app-example',\n  template: `<button (click)=\"goToUser(1)\">Go to User</button>`\n})\nexport class ExampleComponent {\n  constructor(private router: Router) {}\n  \n  goToUser(id: number) {\n    this.router.navigate(['/users', id]);\n  }\n}"
+        },
+        {
+          "id": "route-parameters",
+          "title": "Route Parameters",
+          "description": "Working with route parameters and query parameters",
+          "details": "Routes can contain parameters and query strings. ActivatedRoute provides access to these values in components.",
+          "code": "// Component with route parameters\n@Component({\n  selector: 'app-user-detail',\n  template: `\n    <div>\n      <h2>User ID: {{userId}}</h2>\n      <p>Query: {{query}}</p>\n    </div>\n  `\n})\nexport class UserDetailComponent implements OnInit {\n  userId: string;\n  query: string;\n  \n  constructor(\n    private route: ActivatedRoute,\n    private router: Router\n  ) {}\n  \n  ngOnInit() {\n    // Route parameters\n    this.route.paramMap.subscribe(params => {\n      this.userId = params.get('id');\n    });\n    \n    // Query parameters\n    this.route.queryParamMap.subscribe(params => {\n      this.query = params.get('search');\n    });\n    \n    // Snapshot approach (doesn't update on changes)\n    this.userId = this.route.snapshot.paramMap.get('id');\n  }\n}\n\n// Navigation with parameters\n// Navigate to /users/123?search=john\nthis.router.navigate(['/users', 123], {\n  queryParams: { search: 'john', page: 1 }\n});"
+        },
+        {
+          "id": "route-guards",
+          "title": "Route Guards",
+          "description": "Protecting routes with canActivate, canDeactivate, and canLoad",
+          "details": "Route guards control navigation access based on conditions like authentication, authorization, or unsaved changes.",
+          "code": "// Auth guard\n@Injectable({\n  providedIn: 'root'\n})\nexport class AuthGuard implements CanActivate {\n  constructor(private authService: AuthService, private router: Router) {}\n  \n  canActivate(\n    route: ActivatedRouteSnapshot,\n    state: RouterStateSnapshot\n  ): boolean {\n    if (this.authService.isLoggedIn()) {\n      return true;\n    }\n    \n    this.router.navigate(['/login'], {\n      queryParams: { returnUrl: state.url }\n    });\n    return false;\n  }\n}\n\n// CanDeactivate guard for unsaved changes\n@Injectable({\n  providedIn: 'root'\n})\nexport class CanDeactivateGuard implements CanDeactivate<CanDeactivateComponent> {\n  canDeactivate(component: CanDeactivateComponent) {\n    if (component.hasUnsavedChanges()) {\n      return confirm('Are you sure you want to leave?');\n    }\n    return true;\n  }\n}\n\n// Route configuration with guards\nconst routes: Routes = [\n  {\n    path: 'admin',\n    component: AdminComponent,\n    canActivate: [AuthGuard]\n  },\n  {\n    path: 'profile',\n    component: ProfileComponent,\n    canDeactivate: [CanDeactivateGuard]\n  }\n];"
+        },
+        {
+          "id": "lazy-loading",
+          "title": "Lazy Loading",
+          "description": "Implementing lazy loading for better performance",
+          "details": "Lazy loading loads modules only when needed, reducing initial bundle size and improving application startup time.",
+          "code": "// Feature module\n@NgModule({\n  declarations: [UserListComponent, UserDetailComponent],\n  imports: [CommonModule, RouterModule.forChild(userRoutes)],\n  exports: [UserListComponent]\n})\nexport class UserModule {}\n\n// Feature routes\nconst userRoutes: Routes = [\n  { path: 'users', component: UserListComponent },\n  { path: 'users/:id', component: UserDetailComponent }\n];\n\n// Main app routes with lazy loading\nconst routes: Routes = [\n  { path: '', component: HomeComponent },\n  { \n    path: 'users', \n    loadChildren: () => import('./user/user.module').then(m => m.UserModule)\n  },\n  {\n    path: 'admin',\n    loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule)\n  }\n];\n\n// Preloading strategy\n@NgModule({\n  imports: [\n    RouterModule.forRoot(routes, {\n      preloadingStrategy: PreloadAllModules\n    })\n  ]\n})\nexport class AppRoutingModule {}"
+        }
+      ]
+    },
+    {
+      "id": "angular-forms",
+      "title": "Angular Forms",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "template-driven-forms",
+          "title": "Template-Driven Forms",
+          "description": "Building forms with ngModel and template directives",
+          "details": "Template-driven forms use directives in the template to create form controls. They're simpler for basic forms but less flexible than reactive forms.",
+          "code": "// Component class\nexport class TemplateFormComponent {\n  user = {\n    name: '',\n    email: '',\n    age: 25,\n    subscribe: true\n  };\n  \n  onSubmit(form: NgForm) {\n    if (form.valid) {\n      console.log('Form submitted:', this.user);\n    }\n  }\n  \n  resetForm(form: NgForm) {\n    form.resetForm();\n  }\n}\n\n// Template\n<form #userForm=\"ngForm\" (ngSubmit)=\"onSubmit(userForm)\">\n  <div>\n    <label for=\"name\">Name:</label>\n    <input \n      id=\"name\"\n      name=\"name\" \n      [(ngModel)]=\"user.name\" \n      required\n      #name=\"ngModel\">\n    <div *ngIf=\"name.invalid && name.touched\">\n      Name is required\n    </div>\n  </div>\n  \n  <div>\n    <label for=\"email\">Email:</label>\n    <input \n      id=\"email\"\n      name=\"email\" \n      [(ngModel)]=\"user.email\" \n      email\n      required\n      #email=\"ngModel\">\n    <div *ngIf=\"email.invalid && email.touched\">\n      <div *ngIf=\"email.errors?.required\">Email is required</div>\n      <div *ngIf=\"email.errors?.email\">Invalid email format</div>\n    </div>\n  </div>\n  \n  <button type=\"submit\" [disabled]=\"userForm.invalid\">Submit</button>\n  <button type=\"button\" (click)=\"resetForm(userForm)\">Reset</button>\n</form>"
+        },
+        {
+          "id": "reactive-forms",
+          "title": "Reactive Forms",
+          "description": "Building forms with FormGroup and FormControl",
+          "details": "Reactive forms use FormControl, FormGroup, and FormBuilder in the component class. They provide more control and are better for complex forms.",
+          "code": "// Component class\nexport class ReactiveFormComponent implements OnInit {\n  userForm: FormGroup;\n  \n  constructor(private fb: FormBuilder) {}\n  \n  ngOnInit() {\n    this.userForm = this.fb.group({\n      name: ['', [Validators.required, Validators.minLength(3)]],\n      email: ['', [Validators.required, Validators.email]],\n      age: [25, [Validators.min(18), Validators.max(100)]],\n      address: this.fb.group({\n        street: [''],\n        city: ['', Validators.required]\n      })\n    });\n  }\n  \n  onSubmit() {\n    if (this.userForm.valid) {\n      console.log('Form value:', this.userForm.value);\n    }\n  }\n  \n  get name() { return this.userForm.get('name'); }\n  get email() { return this.userForm.get('email'); }\n  \n  // Dynamic form control\n  addSkill() {\n    const skills = this.userForm.get('skills') as FormArray;\n    skills.push(this.fb.control(''));\n  }\n}\n\n// Template\n<form [formGroup]=\"userForm\" (ngSubmit)=\"onSubmit()\">\n  <div>\n    <label for=\"name\">Name:</label>\n    <input id=\"name\" formControlName=\"name\">\n    <div *ngIf=\"name.invalid && name.touched\">\n      <div *ngIf=\"name.errors?.required\">Name is required</div>\n      <div *ngIf=\"name.errors?.minlength\">Minimum 3 characters</div>\n    </div>\n  </div>\n  \n  <div formGroupName=\"address\">\n    <input formControlName=\"street\" placeholder=\"Street\">\n    <input formControlName=\"city\" placeholder=\"City\">\n  </div>\n  \n  <button type=\"submit\" [disabled]=\"userForm.invalid\">Submit</button>\n</form>"
+        },
+        {
+          "id": "form-validation",
+          "title": "Form Validation",
+          "description": "Implementing custom validators and async validation",
+          "details": "Angular provides built-in validators and supports custom validators for both synchronous and asynchronous validation.",
+          "code": "// Custom synchronous validator\nexport function forbiddenNameValidator(nameRe: RegExp): ValidatorFn {\n  return (control: AbstractControl): ValidationErrors | null => {\n    const forbidden = nameRe.test(control.value);\n    return forbidden ? {forbiddenName: {value: control.value}} : null;\n  };\n}\n\n// Custom async validator\nexport function uniqueEmailValidator(\n  userService: UserService\n): AsyncValidatorFn {\n  return (control: AbstractControl): Observable<ValidationErrors | null> => {\n    return userService.checkEmailExists(control.value).pipe(\n      map(isTaken => (isTaken ? {emailTaken: true} : null)),\n      catchError(() => of(null))\n    );\n  };\n}\n\n// Component with custom validators\nexport class CustomValidationComponent implements OnInit {\n  registerForm: FormGroup;\n  \n  constructor(\n    private fb: FormBuilder,\n    private userService: UserService\n  ) {}\n  \n  ngOnInit() {\n    this.registerForm = this.fb.group({\n      username: ['', [\n        Validators.required,\n        Validators.minLength(4),\n        forbiddenNameValidator(/admin/)\n      ]],\n      email: ['', [\n        Validators.required,\n        Validators.email\n      ], [uniqueEmailValidator(this.userService)]]\n    });\n  }\n  \n  // Cross-field validation\n  passwordMatchValidator(control: AbstractControl): ValidationErrors | null {\n    const password = control.get('password');\n    const confirmPassword = control.get('confirmPassword');\n    \n    if (password && confirmPassword && password.value !== confirmPassword.value) {\n      return { passwordMismatch: true };\n    }\n    return null;\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "angular-advanced",
+      "title": "Advanced Angular",
+      "icon": "build-outline",
+      "topics": [
+        {
+          "id": "observables-rxjs",
+          "title": "Observables & RxJS",
+          "description": "Working with reactive programming and RxJS operators",
+          "details": "RxJS is used extensively in Angular for handling asynchronous operations. Learn about Observables, operators, and common patterns.",
+          "code": "// Service with RxJS\n@Injectable({\n  providedIn: 'root'\n})\nexport class DataService {\n  private dataSubject = new BehaviorSubject<any[]>([]);\n  public data$ = this.dataSubject.asObservable();\n  \n  constructor(private http: HttpClient) {}\n  \n  // Using operators\n  getUsersWithFilter(searchTerm: string): Observable<User[]> {\n    return this.http.get<User[]>('/api/users').pipe(\n      map(users => users.filter(user => \n        user.name.toLowerCase().includes(searchTerm.toLowerCase())\n      )),\n      catchError(error => {\n        console.error('Error:', error);\n        return of([]);\n      }),\n      debounceTime(300),\n      distinctUntilChanged()\n    );\n  }\n  \n  // Combining streams\n  getCombinedData(): Observable<CombinedData> {\n    const users$ = this.http.get<User[]>('/api/users');\n    const posts$ = this.http.get<Post[]>('/api/posts');\n    \n    return combineLatest([users$, posts$]).pipe(\n      map(([users, posts]) => ({ users, posts }))\n    );\n  }\n  \n  // Subject for manual events\n  private eventSubject = new Subject<string>();\n  public event$ = this.eventSubject.asObservable();\n  \n  triggerEvent(message: string) {\n    this.eventSubject.next(message);\n  }\n}"
+        },
+        {
+          "id": "testing",
+          "title": "Testing Angular Applications",
+          "description": "Unit testing, integration testing, and E2E testing",
+          "details": "Angular provides comprehensive testing support with Jasmine/Karma for unit tests and Protractor/Cypress for E2E tests.",
+          "code": "// Component unit test\ndescribe('UserComponent', () => {\n  let component: UserComponent;\n  let fixture: ComponentFixture<UserComponent>;\n  let userService: jasmine.SpyObj<UserService>;\n  \n  beforeEach(async(() => {\n    const spy = jasmine.createSpyObj('UserService', ['getUsers']);\n    \n    TestBed.configureTestingModule({\n      declarations: [UserComponent],\n      providers: [\n        { provide: UserService, useValue: spy }\n      ]\n    }).compileComponents();\n    \n    fixture = TestBed.createComponent(UserComponent);\n    component = fixture.componentInstance;\n    userService = TestBed.inject(UserService) as jasmine.SpyObj<UserService>;\n  }));\n  \n  it('should create', () => {\n    expect(component).toBeTruthy();\n  });\n  \n  it('should load users on init', () => {\n    const mockUsers = [{ id: 1, name: 'John' }];\n    userService.getUsers.and.returnValue(of(mockUsers));\n    \n    component.ngOnInit();\n    \n    expect(userService.getUsers).toHaveBeenCalled();\n    expect(component.users).toEqual(mockUsers);\n  });\n  \n  it('should handle user click', () => {\n    const user = { id: 1, name: 'John' };\n    spyOn(component.userSelected, 'emit');\n    \n    component.onUserClick(user);\n    \n    expect(component.userSelected.emit).toHaveBeenCalledWith(user);\n  });\n});\n\n// Service test\ndescribe('DataService', () => {\n  let service: DataService;\n  let httpMock: HttpTestingController;\n  \n  beforeEach(() => {\n    TestBed.configureTestingModule({\n      providers: [DataService, HttpTestingController]\n    });\n    \n    service = TestBed.inject(DataService);\n    httpMock = TestBed.inject(HttpTestingController);\n  });\n  \n  it('should fetch users', () => {\n    const mockUsers = [{ id: 1, name: 'John' }];\n    \n    service.getUsers().subscribe(users => {\n      expect(users).toEqual(mockUsers);\n    });\n    \n    const req = httpMock.expectOne('/api/users');\n    expect(req.request.method).toBe('GET');\n    req.flush(mockUsers);\n    \n    httpMock.verify();\n  });\n});"
+        },
+        {
+          "id": "performance-optimization",
+          "title": "Performance Optimization",
+          "description": "Optimizing Angular applications for better performance",
+          "details": "Learn about OnPush change detection, trackBy functions, lazy loading, and other performance optimization techniques.",
+          "code": "// OnPush change detection strategy\n@Component({\n  selector: 'app-user-list',\n  template: `\n    <div *ngFor=\"let user of users; trackBy: trackByUserId\">\n      {{user.name}}\n    </div>\n  `,\n  changeDetection: ChangeDetectionStrategy.OnPush\n})\nexport class UserListComponent {\n  @Input() users: User[] = [];\n  \n  trackByUserId(index: number, user: User): number {\n    return user.id;\n  }\n}\n\n// Memoized calculations with pure pipes\n@Pipe({\n  name: 'filter',\n  pure: true\n})\nexport class FilterPipe implements PipeTransform {\n  transform(items: any[], searchText: string): any[] {\n    if (!items || !searchText) return items;\n    \n    return items.filter(item => \n      item.name.toLowerCase().includes(searchText.toLowerCase())\n    );\n  }\n}\n\n// Lazy loaded images directive\n@Directive({\n  selector: '[appLazyLoad]'\n})\nexport class LazyLoadDirective implements OnInit {\n  @Input() appLazyLoad: string;\n  \n  constructor(\n    private el: ElementRef,\n    private renderer: Renderer2\n  ) {}\n  \n  ngOnInit() {\n    const observer = new IntersectionObserver((entries) => {\n      entries.forEach(entry => {\n        if (entry.isIntersecting) {\n          this.renderer.setAttribute(\n            this.el.nativeElement, \n            'src', \n            this.appLazyLoad\n          );\n          observer.disconnect();\n        }\n      });\n    });\n    \n    observer.observe(this.el.nativeElement);\n  }\n}"
+        },
+        {
+          "id": "standalone-components",
+          "title": "Standalone Components",
+          "description": "Working with standalone components and bootstrapping",
+          "details": "Standalone components don't require NgModules. They can directly import dependencies and simplify the application structure.",
+          "code": "// Standalone component\n@Component({\n  selector: 'app-user-card',\n  template: `\n    <div class=\"user-card\">\n      <h3>{{user.name}}</h3>\n      <p>{{user.email}}</p>\n      <button (click)=\"editUser()\">Edit</button>\n    </div>\n  `,\n  styles: [`\n    .user-card {\n      border: 1px solid #ccc;\n      padding: 16px;\n      border-radius: 8px;\n    }\n  `],\n  standalone: true,\n  imports: [CommonModule]\n})\nexport class UserCardComponent {\n  @Input() user: User;\n  \n  @Output() edit = new EventEmitter<User>();\n  \n  editUser() {\n    this.edit.emit(this.user);\n  }\n}\n\n// Bootstrap standalone application\n@Component({\n  selector: 'app-root',\n  template: `\n    <header>\n      <h1>{{title}}</h1>\n    </header>\n    <main>\n      <app-user-card \n        *ngFor=\"let user of users\" \n        [user]=\"user\"\n        (edit)=\"editUser($event)\n      />\n    </main>\n  `,\n  standalone: true,\n  imports: [CommonModule, UserCardComponent, RouterOutlet]\n})\nexport class AppComponent {\n  title = 'My Angular App';\n  users: User[] = [];\n  \n  constructor(private userService: UserService) {\n    this.userService.getUsers().subscribe(users => {\n      this.users = users;\n    });\n  }\n  \n  editUser(user: User) {\n    console.log('Editing user:', user);\n  }\n}\n\n// Bootstrap configuration\nbootstrapApplication(AppComponent, {\n  providers: [\n    importProvidersFrom(\n      BrowserModule,\n      RouterModule.forRoot(routes)\n    ),\n    UserService\n  ]\n});"
+        }
+      ]
+    },
+    {
+      "id": "angular-signals",
+      "title": "Angular Signals",
+      "icon": "pulse-outline",
+      "topics": [
+        {
+          "id": "angular-signals-basics",
+          "title": "Writable and Readonly Signals",
+          "description": "Create reactive state with signal and asReadonly.",
+          "details": "A writable signal stores a value and notifies consumers when it changes. asReadonly prevents consumers from updating the state.",
+          "code": "const count = signal(0);\ncount.set(2);\ncount.update(value => value + 1);\nconst readonlyCount = count.asReadonly();"
+        },
+        {
+          "id": "angular-computed",
+          "title": "Computed Signals",
+          "description": "Derive memoized values from other signals.",
+          "details": "computed creates a lazy, memoized read-only signal. Its value recalculates when a dependency changes.",
+          "code": "const quantity = signal(2);\nconst price = signal(10);\nconst total = computed(() => quantity() * price());"
+        },
+        {
+          "id": "angular-effect",
+          "title": "Effects",
+          "description": "Run side effects when signal dependencies change.",
+          "details": "effect schedules a side effect when a signal dependency changes. Use effects for logging, storage sync, or external APIs—not for deriving template state.",
+          "code": "effect(() => {\n  localStorage.setItem('theme', theme());\n});"
+        },
+        {
+          "id": "angular-linked-signal",
+          "title": "Linked Signals",
+          "description": "Create writable state that resets when a source changes.",
+          "details": "linkedSignal creates writable state linked to a source. It recalculates from the source but can also be updated directly.",
+          "code": "const shipping = signal('standard');\nconst delivery = linkedSignal(() => shipping() === 'express' ? '1 day' : '3 days');"
+        },
+        {
+          "id": "angular-signal-inputs",
+          "title": "Signal Inputs and Outputs",
+          "description": "Use input(), output(), model(), and signal queries.",
+          "details": "Signal inputs expose reactive input values. output emits events, model supports two-way binding, and signal queries expose child references.",
+          "code": "readonly name = input('');\nreadonly selected = model(false);\nreadonly saved = output<string>();"
+        }
+      ]
+    },
+    {
+      "id": "angular-zoneless",
+      "title": "Zoneless Angular",
+      "icon": "flash-outline",
+      "topics": [
+        {
+          "id": "angular-zoneless-change-detection",
+          "title": "Zoneless Change Detection",
+          "description": "Run Angular without zone.js and rely on explicit reactivity.",
+          "details": "Zoneless Angular removes zone.js scheduling. Angular updates views through signals, template events, and explicit change detection notifications.",
+          "code": "import { provideZonelessChangeDetection } from '@angular/core';\n\nbootstrapApplication(AppComponent, {\n  providers: [provideZonelessChangeDetection()]\n});"
+        },
+        {
+          "id": "angular-zoneless-signals",
+          "title": "Signals in Zoneless Applications",
+          "description": "Use signals as the primary state notification mechanism.",
+          "details": "Signal reads in templates notify Angular when a value changes. Keep asynchronous state in signals or use ChangeDetectorRef when external APIs mutate state.",
+          "code": "readonly users = signal<User[]>([]);\nasync loadUsers(): Promise<void> {\n  this.users.set(await api.getUsers());\n}"
+        },
+        {
+          "id": "angular-zoneless-external",
+          "title": "External Async Updates",
+          "description": "Notify Angular about updates from external asynchronous APIs.",
+          "details": "A promise, timer, or third-party callback outside Angular's notification paths may need ChangeDetectorRef.markForCheck or a signal to trigger view updates.",
+          "code": "const cdr = inject(ChangeDetectorRef);\nthirdParty.onUpdate(() => {\n  this.value = thirdParty.value;\n  cdr.markForCheck();\n});"
+        }
+      ]
+    }
+  ]
+}

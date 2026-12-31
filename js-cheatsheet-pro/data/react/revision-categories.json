@@ -1,0 +1,906 @@
+[
+  {
+    "title": "Components and JSX",
+    "icon": "code-slash-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "react-function-components",
+        "title": "Function Components",
+        "description": "Create reusable UI with JavaScript function components.",
+        "icon": "code-slash-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Function Components"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-jsx",
+        "title": "JSX and Expressions",
+        "description": "Combine markup and JavaScript expressions in JSX.",
+        "icon": "code-slash-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "JSX and Expressions"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-props",
+        "title": "Props and Component Composition",
+        "description": "Pass values and nested content between components.",
+        "icon": "code-slash-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Props and Component Composition"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-children",
+        "title": "Children and Slots",
+        "description": "Compose layouts with children, named slots, and render props.",
+        "icon": "code-slash-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Children and Slots"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-fragments",
+        "title": "Fragments",
+        "description": "Return multiple elements without adding a DOM wrapper.",
+        "icon": "code-slash-outline",
+        "color": "primary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Fragments"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "State and Events",
+    "icon": "code-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "react-usestate",
+        "title": "State with useState",
+        "description": "Keep component data and update the UI in response to actions.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "State with useState"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-forms",
+        "title": "Handling Form Input",
+        "description": "Connect an input element to component state.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Handling Form Input"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-events",
+        "title": "Events and SyntheticEvent",
+        "description": "Handle clicks, forms, keyboard events, and event propagation.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Events and SyntheticEvent"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-state-updater",
+        "title": "State Updater Functions",
+        "description": "Use functional updates for sequential state changes.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "State Updater Functions"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-state-immutability",
+        "title": "Immutable State Updates",
+        "description": "Update objects and arrays without mutating existing state.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Immutable State Updates"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-reducer",
+        "title": "State with useReducer",
+        "description": "Model complex state transitions with actions and a reducer.",
+        "icon": "code-outline",
+        "color": "primary",
+        "difficulty": "advanced",
+        "estimatedTime": "20 min",
+        "topics": [
+          "State with useReducer"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Rendering Patterns",
+    "icon": "grid-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "react-conditional-lists",
+        "title": "Conditional and List Rendering",
+        "description": "Render UI based on state and give list items stable keys.",
+        "icon": "grid-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Conditional and List Rendering"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-key",
+        "title": "Keys and Reconciliation",
+        "description": "Use stable keys so React preserves the correct component state.",
+        "icon": "grid-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Keys and Reconciliation"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-rendering-process",
+        "title": "Render and Commit",
+        "description": "Understand rendering, reconciliation, and DOM commit.",
+        "icon": "grid-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Render and Commit"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-purity",
+        "title": "Pure Components and Strict Mode",
+        "description": "Keep render functions pure and use StrictMode for development checks.",
+        "icon": "grid-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Pure Components and Strict Mode"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Core Hooks",
+    "icon": "git-branch-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "react-useeffect",
+        "title": "Synchronizing with Effects",
+        "description": "Use useEffect to synchronize with external systems.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Synchronizing with Effects"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-usememo",
+        "title": "useMemo",
+        "description": "Memoize expensive calculations.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "useMemo"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-usecallback",
+        "title": "useCallback",
+        "description": "Preserve callback identity between renders.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "useCallback"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-uselayouteffect",
+        "title": "useLayoutEffect",
+        "description": "Measure layout before the browser paints.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "useLayoutEffect"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-useimperativehandle",
+        "title": "useImperativeHandle",
+        "description": "Expose a controlled imperative API through a ref.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "useImperativeHandle"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-custom-hooks",
+        "title": "Custom Hooks",
+        "description": "Reuse stateful logic in functions beginning with use.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "advanced",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Custom Hooks"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Context and Dependency Sharing",
+    "icon": "layers-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "react-context-basics",
+        "title": "createContext and Provider",
+        "description": "Share values through a component tree without prop drilling.",
+        "icon": "layers-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "createContext and Provider"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-context-performance",
+        "title": "Context Performance",
+        "description": "Avoid unnecessary context renders with value design.",
+        "icon": "layers-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Context Performance"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-composition",
+        "title": "Composition over Inheritance",
+        "description": "Reuse behavior through composition and component boundaries.",
+        "icon": "layers-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Composition over Inheritance"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Refs and DOM Access",
+    "icon": "locate-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "react-useref",
+        "title": "useRef",
+        "description": "Store mutable values and access DOM nodes.",
+        "icon": "locate-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "useRef"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-forward-ref",
+        "title": "Forwarding Refs",
+        "description": "Pass a ref through a custom component to a DOM element.",
+        "icon": "locate-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Forwarding Refs"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-dom-apis",
+        "title": "React DOM APIs",
+        "description": "Use createPortal, flushSync, and DOM integration APIs.",
+        "icon": "locate-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "React DOM APIs"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Data Fetching and Async UI",
+    "icon": "cloud-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "react-fetch-effect",
+        "title": "Fetching with Effects",
+        "description": "Load data with fetch and handle loading/error states.",
+        "icon": "cloud-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Fetching with Effects"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-suspense",
+        "title": "Suspense",
+        "description": "Show fallback UI while content is loading.",
+        "icon": "cloud-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Suspense"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-lazy",
+        "title": "lazy and Code Splitting",
+        "description": "Load components only when they are needed.",
+        "icon": "cloud-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "lazy and Code Splitting"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-error-boundary",
+        "title": "Error Boundaries",
+        "description": "Catch render/lifecycle errors in a component subtree.",
+        "icon": "cloud-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Error Boundaries"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-server-data",
+        "title": "Data Libraries",
+        "description": "Use React Query, SWR, or similar libraries for caching and synchronization.",
+        "icon": "cloud-outline",
+        "color": "secondary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Data Libraries"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Routing",
+    "icon": "navigate-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "react-router-basics",
+        "title": "React Router Basics",
+        "description": "Define routes, links, and nested layouts.",
+        "icon": "navigate-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "React Router Basics"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-router-params",
+        "title": "Params and Search",
+        "description": "Read route params, query strings, and location state.",
+        "icon": "navigate-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Params and Search"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-router-navigation",
+        "title": "Navigation and Guards",
+        "description": "Navigate programmatically and protect routes.",
+        "icon": "navigate-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Navigation and Guards"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-router-loaders",
+        "title": "Loaders and Actions",
+        "description": "Load route data and process route mutations.",
+        "icon": "navigate-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Loaders and Actions"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "State Management",
+    "icon": "git-branch-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "react-redux",
+        "title": "Redux Toolkit",
+        "description": "Manage global state with slices, reducers, and selectors.",
+        "icon": "git-branch-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Redux Toolkit"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-zustand",
+        "title": "Zustand",
+        "description": "Use a small external store with hooks.",
+        "icon": "git-branch-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Zustand"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-recoil-jotai",
+        "title": "Atomic State",
+        "description": "Use atoms and derived state for fine-grained updates.",
+        "icon": "git-branch-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Atomic State"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-state-choice",
+        "title": "Choosing State Architecture",
+        "description": "Choose local, context, server, URL, or external state appropriately.",
+        "icon": "git-branch-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Choosing State Architecture"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Forms and Validation",
+    "icon": "document-text-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "react-controlled-forms",
+        "title": "Controlled Forms",
+        "description": "Drive form values with React state.",
+        "icon": "document-text-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Controlled Forms"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-uncontrolled",
+        "title": "Uncontrolled Forms",
+        "description": "Use DOM form values and refs for simple forms.",
+        "icon": "document-text-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Uncontrolled Forms"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-form-libraries",
+        "title": "React Hook Form",
+        "description": "Build complex forms with registered fields and validation.",
+        "icon": "document-text-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "React Hook Form"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-validation",
+        "title": "Schema Validation",
+        "description": "Validate form data with Zod, Yup, or a schema library.",
+        "icon": "document-text-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Schema Validation"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Performance",
+    "icon": "speedometer-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "react-memo",
+        "title": "React.memo",
+        "description": "Skip re-rendering a component when props are unchanged.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "React.memo"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-list-performance",
+        "title": "Large Lists",
+        "description": "Optimize large lists with keys, memoization, and virtualization.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Large Lists"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-transition",
+        "title": "useTransition",
+        "description": "Keep urgent UI responsive during expensive updates.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "useTransition"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-deferred-value",
+        "title": "useDeferredValue",
+        "description": "Defer a value during expensive rendering.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "useDeferredValue"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-profiler",
+        "title": "Profiler and DevTools",
+        "description": "Measure render timing and inspect component updates.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Profiler and DevTools"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Testing",
+    "icon": "flask-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "react-testing-library",
+        "title": "React Testing Library",
+        "description": "Test behavior through accessible DOM queries.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "React Testing Library"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-user-events",
+        "title": "User Events",
+        "description": "Simulate realistic pointer, keyboard, and form interactions.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "User Events"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-mock-api",
+        "title": "Mocking APIs",
+        "description": "Mock network boundaries and test loading/error/success states.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Mocking APIs"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-e2e",
+        "title": "End-to-End Testing",
+        "description": "Test complete flows in a real browser.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "End-to-End Testing"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Server Components and Frameworks",
+    "icon": "server-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "react-server-components",
+        "title": "React Server Components",
+        "description": "Render components on the server and stream UI.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "React Server Components"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-use-client",
+        "title": "Client Components",
+        "description": "Mark components that require browser state or effects.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Client Components"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-server-actions",
+        "title": "Server Actions",
+        "description": "Invoke server functions from forms and components.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Server Actions"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-next",
+        "title": "Next.js",
+        "description": "Use React with routing, server rendering, and server components.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Next.js"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Production Patterns",
+    "icon": "rocket-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "react-accessibility",
+        "title": "Accessibility",
+        "description": "Build keyboard-accessible, semantic, and screen-reader-friendly UI.",
+        "icon": "rocket-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Accessibility"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-security",
+        "title": "Security",
+        "description": "Avoid XSS, unsafe HTML, and insecure token handling.",
+        "icon": "rocket-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Security"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-internationalization",
+        "title": "Internationalization",
+        "description": "Format dates, numbers, and translated strings.",
+        "icon": "rocket-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Internationalization"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-error-monitoring",
+        "title": "Error Monitoring",
+        "description": "Report errors and monitor application health.",
+        "icon": "rocket-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Error Monitoring"
+        ],
+        "completed": false
+      },
+      {
+        "id": "react-deployment",
+        "title": "Build and Deployment",
+        "description": "Build optimized bundles and deploy static or server-rendered apps.",
+        "icon": "rocket-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Build and Deployment"
+        ],
+        "completed": false
+      }
+    ]
+  }
+]

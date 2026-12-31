@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Core Angular",
+    "icon": "code-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "angular-basics",
+        "title": "Angular Fundamentals",
+        "description": "Components, templates, and data binding",
+        "icon": "document-text-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": ["Components & Templates", "Data Binding", "Directives", "Pipes"],
+        "completed": false
+      },
+      {
+        "id": "angular-services",
+        "title": "Services & DI",
+        "description": "Dependency injection and service patterns",
+        "icon": "layers-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": ["Services", "Dependency Injection", "Providers", "Injectable Decorator"],
+        "completed": false
+      },
+      {
+        "id": "angular-routing",
+        "title": "Routing & Navigation",
+        "description": "Angular router and navigation patterns",
+        "icon": "navigate-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "25 min",
+        "topics": ["Router Configuration", "Route Guards", "Lazy Loading", "Navigation Events"],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Interview Essentials",
+    "icon": "school-outline",
+    "color": "success",
+    "topics": [
+      {
+        "id": "interview-basics",
+        "title": "Common Angular Interview Questions",
+        "description": "Frequently asked Angular interview questions",
+        "icon": "checkmark-circle-outline",
+        "color": "success",
+        "difficulty": "intermediate",
+        "estimatedTime": "30 min",
+        "topics": ["Component Lifecycle", "Change Detection", "NgZone", "Angular Architecture"],
+        "completed": false
+      },
+      {
+        "id": "problem-solving",
+        "title": "Angular Problem Solving",
+        "description": "Common Angular coding patterns and solutions",
+        "icon": "build-outline",
+        "color": "warning",
+        "difficulty": "advanced",
+        "estimatedTime": "35 min",
+        "topics": ["Component Communication", "State Management", "Performance Optimization", "Testing Patterns"],
+        "completed": false
+      },
+      {
+        "id": "angular-features",
+        "title": "Advanced Angular Features",
+        "description": "Modern Angular features and best practices",
+        "icon": "sparkles-outline",
+        "color": "danger",
+        "difficulty": "intermediate",
+        "estimatedTime": "25 min",
+        "topics": ["Standalone Components", "Signals", "Angular Forms", "HTTP Client"],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Quick Reference",
+    "icon": "document-text-outline",
+    "color": "medium",
+    "topics": [
+      {
+        "id": "syntax-cheatsheet",
+        "title": "Angular Syntax Cheatsheet",
+        "description": "Quick reference for Angular syntax and decorators",
+        "icon": "document-text-outline",
+        "color": "medium",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": ["Component Decorators", "Template Syntax", "Binding Syntax", "Directives Reference"],
+        "completed": false
+      },
+      {
+        "id": "angular-methods",
+        "title": "Angular Methods Reference",
+        "description": "Complete list of Angular methods and APIs",
+        "icon": "list-outline",
+        "color": "dark",
+        "difficulty": "intermediate",
+        "estimatedTime": "15 min",
+        "topics": ["Lifecycle Hooks", "HTTP Methods", "Form Methods", "Router Methods"],
+        "completed": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Core JavaScript",
+    "icon": "code-slash-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "js-basics",
+        "title": "JavaScript Fundamentals",
+        "description": "Variables, data types, operators, and control structures",
+        "icon": "document-text-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": ["Variables & Constants", "Data Types", "Operators", "Control Flow", "Functions"],
+        "completed": false
+      },
+      {
+        "id": "js-arrays",
+        "title": "Arrays & Objects",
+        "description": "Working with arrays, objects, and their methods",
+        "icon": "extension-puzzle-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": ["Array Methods", "Object Manipulation", "Destructuring", "Spread Operator", "Object Methods"],
+        "completed": false
+      },
+      {
+        "id": "js-async",
+        "title": "Async JavaScript",
+        "description": "Promises, async/await, and callback patterns",
+        "icon": "time-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "25 min",
+        "topics": ["Callbacks", "Promises", "Async/Await", "Error Handling", "Event Loop"],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Interview Essentials",
+    "icon": "school-outline",
+    "color": "success",
+    "topics": [
+      {
+        "id": "interview-basics",
+        "title": "Common Interview Questions",
+        "description": "Frequently asked JavaScript interview questions",
+        "icon": "checkmark-circle-outline",
+        "color": "success",
+        "difficulty": "intermediate",
+        "estimatedTime": "30 min",
+        "topics": ["Hoisting", "Closures", "Scope & Context", "this Keyword", "Type Coercion"],
+        "completed": false
+      },
+      {
+        "id": "problem-solving",
+        "title": "Problem Solving Patterns",
+        "description": "Common coding patterns and algorithms",
+        "icon": "build-outline",
+        "color": "warning",
+        "difficulty": "advanced",
+        "estimatedTime": "35 min",
+        "topics": ["Two Pointers", "Sliding Window", "Recursion", "Dynamic Programming", "Tree Traversal"],
+        "completed": false
+      },
+      {
+        "id": "es6-features",
+        "title": "ES6+ Features",
+        "description": "Modern JavaScript features and syntax",
+        "icon": "rocket-outline",
+        "color": "danger",
+        "difficulty": "intermediate",
+        "estimatedTime": "25 min",
+        "topics": ["Arrow Functions", "Template Literals", "Destructuring", "Modules", "Classes"],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Quick Reference",
+    "icon": "document-text-outline",
+    "color": "medium",
+    "topics": [
+      {
+        "id": "syntax-cheatsheet",
+        "title": "Syntax Cheatsheet",
+        "description": "Quick reference for JavaScript syntax",
+        "icon": "document-text-outline",
+        "color": "medium",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": ["Variable Declaration", "Function Syntax", "Loop Patterns", "Conditional Syntax", "Import/Export"],
+        "completed": false
+      },
+      {
+        "id": "array-methods",
+        "title": "Array Methods Reference",
+        "description": "Complete list of array methods with examples",
+        "icon": "extension-puzzle-outline",
+        "color": "dark",
+        "difficulty": "intermediate",
+        "estimatedTime": "15 min",
+        "topics": ["Map & Filter", "Reduce", "Find Methods", "Sorting", "Iteration Methods"],
+        "completed": false
+      }
+    ]
+  }
+]

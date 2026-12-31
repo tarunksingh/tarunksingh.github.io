@@ -1,0 +1,887 @@
+[
+  {
+    "title": "Node.js Runtime and CLI",
+    "icon": "server-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "nodejs-runtime-basics",
+        "title": "The Node.js Runtime",
+        "description": "Run JavaScript outside the browser with Node.js.",
+        "icon": "server-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "The Node.js Runtime"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-process",
+        "title": "Process and Environment",
+        "description": "Read arguments, environment variables, exit codes, and process state.",
+        "icon": "server-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Process and Environment"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-cli",
+        "title": "Build a CLI Tool",
+        "description": "Create command-line tools with arguments and standard I/O.",
+        "icon": "server-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Build a CLI Tool"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Modules and Packages",
+    "icon": "library-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "nodejs-es-modules",
+        "title": "ES Modules",
+        "description": "Use import and export for modern Node.js modules.",
+        "icon": "library-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "ES Modules"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-commonjs",
+        "title": "CommonJS",
+        "description": "Understand require, module.exports, and legacy packages.",
+        "icon": "library-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "CommonJS"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-npm",
+        "title": "npm and package.json",
+        "description": "Manage dependencies, scripts, engines, and package metadata.",
+        "icon": "library-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "npm and package.json"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-package-exports",
+        "title": "Package Exports and Resolution",
+        "description": "Control package entry points and module resolution.",
+        "icon": "library-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Package Exports and Resolution"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Asynchronous JavaScript",
+    "icon": "time-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "nodejs-promises",
+        "title": "Promises and async/await",
+        "description": "Write readable code around asynchronous operations.",
+        "icon": "time-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Promises and async/await"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-promise-concurrency",
+        "title": "Promise Concurrency",
+        "description": "Run independent operations with Promise.all, allSettled, race, and any.",
+        "icon": "time-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Promise Concurrency"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-callbacks",
+        "title": "Callbacks and Error-First APIs",
+        "description": "Understand callback APIs and Node.js error-first conventions.",
+        "icon": "time-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Callbacks and Error-First APIs"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-timers",
+        "title": "Timers and Scheduling",
+        "description": "Use setTimeout, setInterval, immediate, and scheduling APIs.",
+        "icon": "time-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Timers and Scheduling"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Event Loop and Events",
+    "icon": "git-branch-outline",
+    "color": "primary",
+    "topics": [
+      {
+        "id": "nodejs-event-loop-basics",
+        "title": "The Event Loop",
+        "description": "Understand phases, callbacks, microtasks, and non-blocking I/O.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "The Event Loop"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-event-emitter",
+        "title": "EventEmitter",
+        "description": "Build publish/subscribe behavior with EventEmitter.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "EventEmitter"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-blocking",
+        "title": "Blocking vs Non-Blocking Work",
+        "description": "Avoid blocking the event loop with CPU-heavy work.",
+        "icon": "git-branch-outline",
+        "color": "primary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Blocking vs Non-Blocking Work"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Buffers and Streams",
+    "icon": "water-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "nodejs-buffers",
+        "title": "Buffers",
+        "description": "Work with binary data and encodings.",
+        "icon": "water-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Buffers"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-readable-stream",
+        "title": "Readable Streams",
+        "description": "Consume data incrementally with readable streams.",
+        "icon": "water-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Readable Streams"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-writable-pipeline",
+        "title": "Writable Streams and pipeline",
+        "description": "Write streams safely and propagate errors.",
+        "icon": "water-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Writable Streams and pipeline"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-transform",
+        "title": "Transform Streams",
+        "description": "Transform chunks while data flows through a pipeline.",
+        "icon": "water-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Transform Streams"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Filesystem and Paths",
+    "icon": "folder-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "nodejs-files",
+        "title": "Read and Write Files",
+        "description": "Use promise-based filesystem APIs.",
+        "icon": "folder-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Read and Write Files"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-path",
+        "title": "Path and URL Handling",
+        "description": "Build portable paths with node:path and file URLs.",
+        "icon": "folder-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Path and URL Handling"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-directories",
+        "title": "Directories and File Watching",
+        "description": "Create directories, traverse files, and watch changes.",
+        "icon": "folder-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Directories and File Watching"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "HTTP and Networking",
+    "icon": "globe-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "nodejs-http-server",
+        "title": "Create an HTTP Server",
+        "description": "Respond to requests using Node's built-in HTTP server.",
+        "icon": "globe-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Create an HTTP Server"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-http-client",
+        "title": "HTTP Clients and fetch",
+        "description": "Make outbound requests with fetch or node:http.",
+        "icon": "globe-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "HTTP Clients and fetch"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-routing",
+        "title": "Routing and Request Parsing",
+        "description": "Parse URLs, methods, headers, query parameters, and JSON bodies.",
+        "icon": "globe-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Routing and Request Parsing"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-sockets",
+        "title": "TCP, UDP, and WebSockets",
+        "description": "Use low-level networking and real-time connections.",
+        "icon": "globe-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "TCP, UDP, and WebSockets"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Express.js",
+    "icon": "rocket-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "nodejs-express-basics",
+        "title": "Express Application",
+        "description": "Create an Express app, routes, and responses.",
+        "icon": "rocket-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Express Application"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-middleware",
+        "title": "Middleware",
+        "description": "Compose request processing with middleware functions.",
+        "icon": "rocket-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Middleware"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-router",
+        "title": "Routers and Controllers",
+        "description": "Organize routes into modules and controllers.",
+        "icon": "rocket-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Routers and Controllers"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-error-middleware",
+        "title": "Error Handling Middleware",
+        "description": "Centralize errors and return consistent responses.",
+        "icon": "rocket-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Error Handling Middleware"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "REST APIs and Validation",
+    "icon": "code-outline",
+    "color": "secondary",
+    "topics": [
+      {
+        "id": "nodejs-rest",
+        "title": "REST API Design",
+        "description": "Use resources, HTTP methods, status codes, and headers.",
+        "icon": "code-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "REST API Design"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-validation",
+        "title": "Request Validation",
+        "description": "Validate input before it reaches business logic.",
+        "icon": "code-outline",
+        "color": "secondary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Request Validation"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-pagination",
+        "title": "Pagination and Filtering",
+        "description": "Return predictable slices of large collections.",
+        "icon": "code-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Pagination and Filtering"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-cors",
+        "title": "CORS and Content Negotiation",
+        "description": "Control browser cross-origin access and response formats.",
+        "icon": "code-outline",
+        "color": "secondary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "CORS and Content Negotiation"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Authentication and Security",
+    "icon": "lock-closed-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-authentication",
+        "title": "Authentication",
+        "description": "Authenticate users with passwords, sessions, or tokens.",
+        "icon": "lock-closed-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Authentication"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-authorization",
+        "title": "Authorization and RBAC",
+        "description": "Enforce roles, permissions, and ownership.",
+        "icon": "lock-closed-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Authorization and RBAC"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-jwt",
+        "title": "JWTs and Refresh Tokens",
+        "description": "Use signed tokens carefully and rotate refresh credentials.",
+        "icon": "lock-closed-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "JWTs and Refresh Tokens"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-security-hardening",
+        "title": "Security Hardening",
+        "description": "Protect against injection, XSS, CSRF, rate abuse, and leaks.",
+        "icon": "lock-closed-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Security Hardening"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Databases and Data Access",
+    "icon": "server-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-database-drivers",
+        "title": "Database Drivers",
+        "description": "Connect to SQL and NoSQL databases with official drivers.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Database Drivers"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-orm",
+        "title": "ORMs and Query Builders",
+        "description": "Use Prisma, Sequelize, TypeORM, Knex, or similar tools.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "ORMs and Query Builders"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-transactions",
+        "title": "Transactions",
+        "description": "Keep multi-step database changes atomic.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Transactions"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-migrations",
+        "title": "Migrations and Seed Data",
+        "description": "Version database schema changes and reproducible test data.",
+        "icon": "server-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Migrations and Seed Data"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Caching and Background Jobs",
+    "icon": "layers-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-cache",
+        "title": "Caching",
+        "description": "Cache expensive reads with memory or Redis.",
+        "icon": "layers-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Caching"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-queues",
+        "title": "Job Queues",
+        "description": "Move slow work to background workers.",
+        "icon": "layers-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Job Queues"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-scheduled-jobs",
+        "title": "Scheduled Jobs",
+        "description": "Run recurring tasks with cron or scheduler services.",
+        "icon": "layers-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Scheduled Jobs"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Testing and Debugging",
+    "icon": "flask-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-test-runner",
+        "title": "Node Test Runner",
+        "description": "Write unit and integration tests with node:test.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Node Test Runner"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-mocking",
+        "title": "Mocks and Test Doubles",
+        "description": "Replace dependencies and verify interactions.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Mocks and Test Doubles"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-debugging",
+        "title": "Debugging and Diagnostics",
+        "description": "Use inspector, breakpoints, tracing, and diagnostic reports.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Debugging and Diagnostics"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-api-testing",
+        "title": "API Integration Testing",
+        "description": "Test HTTP routes with a real server and HTTP client.",
+        "icon": "flask-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "API Integration Testing"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Performance and Scaling",
+    "icon": "speedometer-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-profiling",
+        "title": "Profiling",
+        "description": "Measure CPU, memory, latency, and event-loop delay.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Profiling"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-worker-threads",
+        "title": "Worker Threads",
+        "description": "Run CPU-heavy JavaScript in parallel threads.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Worker Threads"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-child-process",
+        "title": "Child Processes",
+        "description": "Run external programs with spawn, exec, and fork.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Child Processes"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-clustering",
+        "title": "Cluster and Multi-Core Scaling",
+        "description": "Use multiple worker processes across CPU cores.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Cluster and Multi-Core Scaling"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-load-balancing",
+        "title": "Load Balancing",
+        "description": "Distribute traffic across instances and regions.",
+        "icon": "speedometer-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Load Balancing"
+        ],
+        "completed": false
+      }
+    ]
+  },
+  {
+    "title": "Logging, Deployment, and Operations",
+    "icon": "cloud-upload-outline",
+    "color": "tertiary",
+    "topics": [
+      {
+        "id": "nodejs-logging",
+        "title": "Structured Logging",
+        "description": "Emit JSON logs with levels, request IDs, and context.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Structured Logging"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-config",
+        "title": "Configuration and Secrets",
+        "description": "Read environment configuration and avoid hard-coded secrets.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "beginner",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Configuration and Secrets"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-env-secrets",
+        "title": "Environment Configuration and Secrets",
+        "description": "Read environment configuration and avoid hard-coding secrets.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Environment Configuration and Secrets"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-graceful-shutdown",
+        "title": "Graceful Shutdown",
+        "description": "Close servers, connections, and workers before exiting.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "intermediate",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Graceful Shutdown"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-health-checks",
+        "title": "Health Checks and Readiness",
+        "description": "Expose liveness and readiness probes.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "15 min",
+        "topics": [
+          "Health Checks and Readiness"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-docker",
+        "title": "Docker Deployment",
+        "description": "Package Node.js applications with reproducible containers.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "20 min",
+        "topics": [
+          "Docker Deployment"
+        ],
+        "completed": false
+      },
+      {
+        "id": "nodejs-production",
+        "title": "Production Hosting",
+        "description": "Run Node.js behind a reverse proxy with process supervision.",
+        "icon": "cloud-upload-outline",
+        "color": "tertiary",
+        "difficulty": "advanced",
+        "estimatedTime": "10 min",
+        "topics": [
+          "Production Hosting"
+        ],
+        "completed": false
+      }
+    ]
+  }
+]

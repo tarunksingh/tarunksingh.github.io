@@ -1,0 +1,30 @@
+[
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "shortName": "JS",
+    "description": "Core language concepts, quizzes, revision, and references.",
+    "color": "#f0c419"
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "shortName": "NG",
+    "description": "Components, templates, dependency injection, and routing.",
+    "color": "#dd0031"
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "shortName": "R",
+    "description": "Components, props, state, hooks, and rendering patterns.",
+    "color": "#149eca"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "shortName": "Node",
+    "description": "Modules, asynchronous code, files, and HTTP services.",
+    "color": "#43853d"
+  }
+]

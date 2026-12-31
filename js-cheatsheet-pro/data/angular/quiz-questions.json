@@ -1,0 +1,519 @@
+{
+  "categories": [
+    {
+      "id": "angular-basics",
+      "title": "Angular Fundamentals",
+      "description": "Test your knowledge of Angular fundamentals",
+      "icon": "code-outline",
+      "color": "primary",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is Angular?",
+          "options": [
+            "A JavaScript framework for building web applications",
+            "A TypeScript-based framework for building single-page applications",
+            "A platform for building mobile and desktop applications",
+            "A component-based framework developed by Google"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Angular is a TypeScript-based framework for building web applications, developed by Google. It provides a complete solution including components, services, routing, and more."
+        },
+        {
+          "id": "q2",
+          "question": "What is a component in Angular?",
+          "options": [
+            "A class with @Component decorator",
+            "A TypeScript class with template and styles",
+            "A reusable UI building block",
+            "A service class for business logic"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A component in Angular is a TypeScript class decorated with @Component. It includes metadata, template, styles, and logic for a reusable UI building block."
+        },
+        {
+          "id": "q3",
+          "question": "What is the purpose of @NgModule?",
+          "options": [
+            "To declare components",
+            "To import and export modules",
+            "To configure dependency injection",
+            "To provide application-wide configuration"
+          ],
+          "correctAnswer": 3,
+          "explanation": "@NgModule is used to declare components, import/export modules, configure dependency injection, and provide application-wide configuration in Angular applications."
+        },
+        {
+          "id": "q4",
+          "question": "What is data binding in Angular?",
+          "options": [
+            "One-way binding from component to template",
+            "Two-way binding between component and template",
+            "Event binding from template to component",
+            "Property binding from component to template"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Data binding in Angular allows communication between component class and template. It includes one-way binding (interpolation, property binding), two-way binding (ngModel), and event binding."
+        },
+        {
+          "id": "q5",
+          "question": "What is the difference between constructor and ngOnInit?",
+          "options": [
+            "Constructor is called when component is created",
+            "ngOnInit is called after component initialization",
+            "Both are called at different times in component lifecycle",
+            "Constructor is for dependency injection"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Constructor is called when component instance is created, used for dependency injection. ngOnInit is called after Angular initializes the component's input properties."
+        },
+        {
+          "id": "q6",
+          "question": "What are Angular directives?",
+          "options": [
+            "Structural directives (*ngIf, *ngFor)",
+            "Attribute directives (ngClass, ngStyle)",
+            "Custom directives created by developers",
+            "Components are also a type of directive"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Directives are instructions in the DOM. Structural directives (*ngIf, *ngFor) modify DOM structure, while attribute directives (ngClass, ngStyle) modify element behavior and appearance."
+        },
+        {
+          "id": "q7",
+          "question": "What is Angular dependency injection?",
+          "options": [
+            "A design pattern for providing dependencies",
+            "A way to share services across components",
+            "Angular's built-in DI system",
+            "Alternative to manual dependency management"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Dependency Injection is a design pattern where dependencies are provided to components rather than created by them. Angular's DI system manages creation and lifecycle of dependencies."
+        },
+        {
+          "id": "q8",
+          "question": "What is the purpose of Angular services?",
+          "options": [
+            "To encapsulate business logic",
+            "To share data between components",
+            "To handle HTTP requests",
+            "To provide reusable functionality"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Services in Angular are singleton classes that encapsulate business logic, share data between components, and handle external API communication."
+        },
+        {
+          "id": "q9",
+          "question": "What is Angular routing?",
+          "options": [
+            "Navigation between application views",
+            "Lazy loading of modules",
+            "Route guards for protection",
+            "URL parameter handling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Angular Router provides powerful navigation capabilities including lazy loading, route guards, and parameterized routes for single-page applications."
+        },
+        {
+          "id": "q10",
+          "question": "What is Angular Forms?",
+          "options": [
+            "Template-driven forms",
+            "Reactive forms",
+            "Form validation",
+            "Custom form controls"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Angular Forms provides two approaches: Template-driven (ngModel) and Reactive (FormGroup, FormControl) for building and validating forms with comprehensive validation."
+        }
+      ]
+    },
+    {
+      "id": "angular-services",
+      "title": "Services & Dependency Injection",
+      "description": "Test your knowledge of Angular services and DI",
+      "icon": "layers-outline",
+      "color": "secondary",
+      "questions": [
+        {
+          "id": "q11",
+          "question": "What does @Injectable decorator do?",
+          "options": [
+            "Marks a class as injectable",
+            "Configures a service for dependency injection",
+            "Makes service a singleton by default",
+            "Enables service to be provided to components"
+          ],
+          "correctAnswer": 3,
+          "explanation": "@Injectable marks a class as a service that can be injected into components. It configures the service for Angular's dependency injection system."
+        },
+        {
+          "id": "q12",
+          "question": "What is the providedIn property in @Injectable?",
+          "options": [
+            "'root' - provides service at application level",
+            "'any' - provides service at module level",
+            "Null - requires manual provider configuration"
+          ],
+          "correctAnswer": 0,
+          "explanation": "providedIn: 'root' makes the service a singleton available application-wide. Other options include module-level providers or manual configuration."
+        },
+        {
+          "id": "q13",
+          "question": "How do you inject a service into a component?",
+          "options": [
+            "Constructor injection",
+            "Using @Inject decorator",
+            "Using inject() function",
+            "Using @Optional decorator"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Services are typically injected through the constructor. You can also use @Inject decorator for specific tokens, @Optional for optional dependencies, or inject() function in newer Angular versions."
+        },
+        {
+          "id": "q14",
+          "question": "What is the difference between providedIn and providers array in @NgModule?",
+          "options": [
+            "providedIn registers service globally",
+            "providers array registers service at module level",
+            "providedIn is simpler for most cases",
+            "providers array offers more control"
+          ],
+          "correctAnswer": 0,
+          "explanation": "providedIn registers the service globally in the root injector. providers array registers the service at module level and offers more granular control over service instances."
+        },
+        {
+          "id": "q15",
+          "question": "What is Angular HttpClient?",
+          "options": [
+            "For making HTTP requests",
+            "For handling API responses",
+            "For intercepting requests",
+            "For error handling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "HttpClient is Angular's built-in service for making HTTP requests, handling responses, intercepting requests, and error handling in a reactive, observable-based manner."
+        }
+      ]
+    },
+    {
+      "id": "angular-routing",
+      "title": "Routing & Navigation",
+      "description": "Test your knowledge of Angular routing",
+      "icon": "navigate-outline",
+      "color": "tertiary",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "What is the purpose of RouterModule?",
+          "options": [
+            "To configure application routes",
+            "To provide router outlet",
+            "To enable navigation",
+            "To handle route parameters"
+          ],
+          "correctAnswer": 3,
+          "explanation": "RouterModule configures the application's routes, provides the router-outlet directive for navigation, and enables route-based navigation with parameters."
+        },
+        {
+          "id": "q17",
+          "question": "What is lazy loading in Angular?",
+          "options": [
+            "Loading modules on demand",
+            "Improving initial load time",
+            "Using loadChildren in route configuration",
+            "Creating separate bundles for each feature"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Lazy loading loads modules only when needed, improving initial application load time. It uses loadChildren in route configuration to create separate bundles for each feature."
+        },
+        {
+          "id": "q18",
+          "question": "What are route guards in Angular?",
+          "options": [
+            "CanActivate - controls navigation access",
+            "CanDeactivate - prevents leaving route",
+            "CanLoad - controls module loading",
+            "Resolve - preloads data before navigation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Route guards control navigation access based on authentication, authorization, or other conditions. CanActivate prevents access, CanDeactivate prevents leaving, and CanLoad controls module loading."
+        },
+        {
+          "id": "q19",
+          "question": "What is the difference between navigate() and navigateByUrl()?",
+          "options": [
+            "navigate() accepts URL array",
+            "navigateByUrl() accepts string URL",
+            "Both achieve the same result",
+            "navigateByUrl is more direct for simple URLs"
+          ],
+          "correctAnswer": 0,
+          "explanation": "navigate() accepts an array of URL segments and navigation commands, while navigateByUrl() accepts a single string URL. Both ultimately achieve the same navigation result."
+        },
+        {
+          "id": "q20",
+          "question": "What are route parameters in Angular?",
+          "options": [
+            "Defined in route configuration",
+            "Accessed using ActivatedRoute",
+            "Optional parameters using ? syntax",
+            "Required parameters without ?"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Route parameters are defined in route configuration and accessed using the ActivatedRoute service. Optional parameters use ? syntax, while required parameters are mandatory."
+        }
+      ]
+    },
+    {
+      "id": "angular-forms",
+      "title": "Angular Forms",
+      "description": "Test your knowledge of Angular forms",
+      "icon": "document-text-outline",
+      "color": "success",
+      "questions": [
+        {
+          "id": "q21",
+          "question": "What is the difference between Template-driven and Reactive forms?",
+          "options": [
+            "Template-driven uses ngModel and directives",
+            "Reactive uses FormGroup and FormControl",
+            "Template-driven is simpler for basic forms",
+            "Reactive is better for complex forms"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Template-driven forms use ngModel with directives in the template. Reactive forms use FormGroup, FormControl, and FormBuilder in the component class for better control and validation."
+        },
+        {
+          "id": "q22",
+          "question": "What is FormBuilder in Angular?",
+          "options": [
+            "A service for building form groups",
+            "Simplifies form creation and validation",
+            "Provides helpful methods for form management",
+            "Works with both template and reactive forms"
+          ],
+          "correctAnswer": 3,
+          "explanation": "FormBuilder is a service that simplifies the creation and management of FormGroup instances, providing helpful methods for form control and validation."
+        },
+        {
+          "id": "q23",
+          "question": "What are Angular validators?",
+          "options": [
+            "Built-in validators like Validators.required",
+            "Custom validator functions",
+            "Async validators for server-side validation",
+            "Cross-field validation"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Angular provides built-in validators (required, minLength, email, etc.) and supports custom validator functions for both synchronous and asynchronous validation."
+        },
+        {
+          "id": "q24",
+          "question": "What is the purpose of ngModel?",
+          "options": [
+            "Two-way data binding",
+            "Form control creation",
+            "Template-driven forms",
+            "Simplifies form syntax"
+          ],
+          "correctAnswer": 3,
+          "explanation": "ngModel provides two-way data binding between form controls and the template, simplifying form syntax in template-driven approaches."
+        }
+      ]
+    },
+    {
+      "id": "angular-http",
+      "title": "HTTP Client & Observables",
+      "description": "Test your knowledge of Angular HTTP and RxJS",
+      "icon": "radio-outline",
+      "color": "warning",
+      "questions": [
+        {
+          "id": "q25",
+          "question": "What is the difference between HttpClient and Http in Angular?",
+          "options": [
+            "HttpClient is modern, returns Observable",
+            "Http is legacy, returns Promise",
+            "HttpClient includes interceptors",
+            "HttpClient provides better error handling"
+          ],
+          "correctAnswer": 3,
+          "explanation": "HttpClient is the modern HTTP client that returns Observables by default, includes interceptors, and provides better error handling compared to the legacy Http service."
+        },
+        {
+          "id": "q26",
+          "question": "What are HTTP interceptors in Angular?",
+          "options": [
+            "Modify requests before sending",
+            "Handle responses globally",
+            "Add authentication headers",
+            "Log all HTTP activity"
+          ],
+          "correctAnswer": 3,
+          "explanation": "HTTP interceptors allow you to modify requests and responses globally, useful for adding authentication headers, logging, and error handling across the application."
+        },
+        {
+          "id": "q27",
+          "question": "What is the purpose of RxJS in Angular?",
+          "options": [
+            "Handling asynchronous operations",
+            "Composing operators for data transformation",
+            "Managing streams of data",
+            "Error handling in reactive streams"
+          ],
+          "correctAnswer": 3,
+          "explanation": "RxJS is used with Angular HttpClient to handle asynchronous operations, compose data transformations, and manage reactive streams of data with powerful operators."
+        }
+      ]
+    },
+    {
+      "id": "angular-testing",
+      "title": "Angular Testing",
+      "description": "Test your knowledge of Angular testing practices",
+      "icon": "checkmark-circle-outline",
+      "color": "danger",
+      "questions": [
+        {
+          "id": "q28",
+          "question": "What is Jasmine in Angular testing?",
+          "options": [
+            "A testing framework for JavaScript",
+            "Provides describe(), it(), and expect() functions",
+            "Used for unit testing Angular applications",
+            "Includes spies for mocking dependencies"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Jasmine is a behavior-driven development framework used for unit testing Angular applications, providing describe(), it(), and expect() functions along with spies for mocking."
+        },
+        {
+          "id": "q29",
+          "question": "What is TestBed in Angular?",
+          "options": [
+            "Testing framework for Angular applications",
+            "Configures and creates components for testing",
+            "Provides dependency injection for tests",
+            "Includes ComponentFixture for component testing"
+          ],
+          "correctAnswer": 3,
+          "explanation": "TestBed is Angular's testing utility for configuring and creating components for testing, providing dependency injection and ComponentFixture for isolated component testing."
+        },
+        {
+          "id": "q30",
+          "question": "What is the purpose of async/await in Angular tests?",
+          "options": [
+            "Testing asynchronous operations",
+            "Making tests more readable",
+            "Handling Promises and Observables",
+            "Waiting for async completion before assertions"
+          ],
+          "correctAnswer": 3,
+          "explanation": "async/await makes asynchronous tests more readable by allowing you to wait for async operations to complete before making assertions."
+        }
+      ]
+    },
+    {
+      "id": "angular-interview",
+      "title": "Interview Questions",
+      "description": "Common Angular interview questions and scenarios",
+      "icon": "school-outline",
+      "color": "dark",
+      "questions": [
+        {
+          "id": "q31",
+          "question": "What is the Angular component lifecycle?",
+          "options": [
+            "ngOnChanges - called when input properties change",
+            "ngOnInit - called after component initialization",
+            "ngAfterContentInit - called after content is projected",
+            "ngAfterViewInit - called after view is initialized"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Angular components have a lifecycle with hooks like ngOnChanges, ngOnInit, ngAfterContentInit, and ngAfterViewInit that are called at specific times during component creation and updates."
+        },
+        {
+          "id": "q32",
+          "question": "What is change detection in Angular?",
+          "options": [
+            "Zone.js triggers change detection",
+            "OnPush strategy for performance",
+            "Manual triggering with ChangeDetectorRef",
+            "Automatic vs manual change detection"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Change detection is how Angular updates the DOM when data changes. Zone.js automatically triggers it, but you can use OnPush strategy or manual triggering with ChangeDetectorRef for performance optimization."
+        },
+        {
+          "id": "q33",
+          "question": "What are Angular signals?",
+          "options": [
+            "Modern reactive primitive",
+            "Alternative to RxJS subjects",
+            "Fine-grained reactivity system",
+            "Performance optimization feature"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Signals are Angular's modern reactive primitive for fine-grained reactivity, offering better performance and developer experience compared to traditional RxJS subjects."
+        },
+        {
+          "id": "q34",
+          "question": "What is standalone components in Angular?",
+          "options": [
+            "Components without NgModule",
+            "Direct imports in component metadata",
+            "Simplified dependency management",
+            "Better tree-shaking and performance"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Standalone components don't require NgModule, can directly import dependencies, and offer better tree-shaking and performance compared to traditional module-based components."
+        }
+      ]
+    },
+    {
+      "id": "angular-best-practices",
+      "title": "Best Practices & Performance",
+      "description": "Test your knowledge of Angular best practices",
+      "icon": "sparkles-outline",
+      "color": "success",
+      "questions": [
+        {
+          "id": "q35",
+          "question": "What is lazy loading in Angular?",
+          "options": [
+            "Loading modules on demand",
+            "Improving initial bundle size",
+            "Using loadChildren in routes",
+            "Creating separate feature modules"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Lazy loading loads modules only when needed, reducing initial bundle size and improving application startup time by splitting the application into feature modules."
+        },
+        {
+          "id": "q36",
+          "question": "What is trackBy in *ngFor?",
+          "options": [
+            "Performance optimization for large lists",
+            "Tracking items by unique identifier",
+            "Preventing unnecessary DOM manipulation",
+            "Improving rendering performance"
+          ],
+          "correctAnswer": 3,
+          "explanation": "trackBy helps Angular efficiently update lists by tracking items with unique identifiers, preventing unnecessary DOM manipulation and improving rendering performance."
+        },
+        {
+          "id": "q37",
+          "question": "What is the purpose of OnPush change detection strategy?",
+          "options": [
+            "Performance optimization",
+            "Reducing unnecessary change detection cycles",
+            "Manual control over change detection",
+            "Immutable data patterns"
+          ],
+          "correctAnswer": 3,
+          "explanation": "OnPush strategy optimizes performance by only triggering change detection when input data changes, reducing unnecessary checks and improving application performance."
+        }
+      ]
+    }
+  ]
+}

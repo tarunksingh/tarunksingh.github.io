@@ -1,0 +1,151 @@
+{
+  "categories": [
+    {
+      "id": "angular-basics",
+      "title": "Angular Fundamentals",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "components-templates",
+          "title": "Components & Templates",
+          "description": "Learn about Angular components and template syntax",
+          "details": "Angular components are the building blocks of Angular applications. They consist of a TypeScript class, HTML template, and CSS styles. Templates use Angular's template syntax for data binding and structural directives.",
+          "code": "// Component decorator\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-example',\n  templateUrl: './example.component.html',\n  styleUrls: ['./example.component.css']\n})\nexport class ExampleComponent {\n  title = 'Hello Angular';\n  onClick() {\n    console.log('Button clicked');\n  }\n}\n\n// Template example\n<h1>{{ title }}</h1>\n<button (click)=\"onClick()\">Click me</button>\n<p *ngIf=\"showMessage\">This is conditional content</p>\n\n// Data binding\n<input [(ngModel)]=\"title\" placeholder=\"Enter title\">\n<p>You typed: {{ title }}</p>"
+        },
+        {
+          "id": "data-binding",
+          "title": "Data Binding",
+          "description": "Understanding interpolation, property binding, and event binding",
+          "details": "Data binding in Angular allows you to synchronize data between your component class and template. Angular provides four types of data binding: interpolation, property binding, event binding, and two-way binding.",
+          "code": "// Interpolation\n<p>{{ message }}</p>\n<span>{{ user.name }}</span>\n\n// Property binding\n<img [src]=\"imageUrl\">\n<div [class]=\"isActive ? 'active' : 'inactive'\">\n\n// Event binding\n<button (click)=\"saveData()\">Save</button>\n<input (input)=\"onInputChange($event)\">\n\n// Two-way binding\n<input [(ngModel)]=\"username\">\n<textarea [(ngModel)]=\"description\"></textarea>"
+        },
+        {
+          "id": "directives",
+          "title": "Directives",
+          "description": "Structural and attribute directives",
+          "details": "Directives are instructions in the DOM that modify the structure or behavior of elements. Angular provides built-in directives like *ngIf, *ngFor, and ngClass.",
+          "code": "*ngIf - Structural directive\n<div *ngIf=\"isVisible\">\n  <p>This content is conditionally rendered</p>\n</div>\n\n*ngFor - Structural directive\n<ul>\n  <li *ngFor=\"let item of items\">\n    {{ item.name }}\n  </li>\n</ul>\n\n[ngClass] - Attribute directive\n<div [ngClass]=\"{ 'active': isActive, 'disabled': isDisabled }\">\n  Dynamic classes\n</div>\n\n[ngStyle] - Attribute directive\n<div [ngStyle]=\"{ 'color': textColor, 'font-size': fontSize + 'px' }\">\n  Dynamic styles\n</div>\n\nCustom directive\n@Directive({\n  selector: '[appHighlight]'\n})\nexport class HighlightDirective {\n  @HostListener('mouseenter') onMouseEnter() {\n    this.highlight('yellow');\n  }\n}"
+        },
+        {
+          "id": "pipes",
+          "title": "Pipes",
+          "description": "Transforming data in templates",
+          "details": "Pipes transform data before displaying it in templates. Angular provides built-in pipes and allows you to create custom pipes for data transformation.",
+          "code": "// Built-in pipes\n<p>{{ birthday | date:'longDate' }}</p>\n<p>{{ price | currency:'USD':'symbol' }}</p>\n<p>{{ text | uppercase }}</p>\n<p>{{ number | percent:'1.0-0' }}</p>\n\n// Custom pipe\n@Pipe({\n  name: 'excerpt'\n})\nexport class ExcerptPipe implements PipeTransform {\n  transform(value: string, limit: number = 50): string {\n    if (!value) return '';\n    return value.length > limit ? value.substring(0, limit) + '...' : value;\n  }\n}\n\n// Usage\n<p>{{ longText | excerpt:100 }}</p>"
+        }
+      ]
+    },
+    {
+      "id": "angular-services",
+      "title": "Services & DI",
+      "icon": "layers-outline",
+      "topics": [
+        {
+          "id": "services",
+          "title": "Services",
+          "description": "Creating and using Angular services",
+          "details": "Services in Angular are singleton classes that provide shared functionality across components. They are used for business logic, data access, and external API communication.",
+          "code": "@Injectable({\n  providedIn: 'root'\n})\nexport class DataService {\n  private data = [];\n  \n  constructor(private http: HttpClient) {}\n  \n  getData() {\n    return this.http.get('/api/data');\n  }\n  \n  addData(item: any) {\n    this.data.push(item);\n  }\n}\n\n// Using service in component\n@Component({\n  selector: 'app-example'\n})\nexport class ExampleComponent {\n  constructor(private dataService: DataService) {}\n  \n  loadData() {\n    this.dataService.getData().subscribe(data => {\n      console.log(data);\n    });\n  }\n}"
+        },
+        {
+          "id": "dependency-injection",
+          "title": "Dependency Injection",
+          "description": "Understanding DI system in Angular",
+          "details": "Dependency Injection is a design pattern where dependencies are provided to components rather than created by them. Angular's DI system manages the creation and lifecycle of dependencies.",
+          "code": "@Injectable({\n  providedIn: 'root'\n})\nexport class LoggerService {\n  log(message: string) {\n    console.log(message);\n  }\n}\n\n@Component({\n  selector: 'app-example'\n})\nexport class ExampleComponent {\n  constructor(private logger: LoggerService) {\n    this.logger.log('Component initialized');\n  }\n}"
+        },
+        {
+          "id": "providers",
+          "title": "Providers",
+          "description": "Configuring dependency providers",
+          "details": "Providers configure how dependencies are created and provided. Angular supports various provider scopes including root, module, and component-level providers.",
+          "code": "@NgModule({\n  providers: [\n    DataService,\n    { provide: API_URL, useValue: 'https://api.example.com' },\n    { provide: LOGGER, useClass: AdvancedLoggerService }\n  ]\n})\nexport class AppModule {}\n\n// Component-level providers\n@Component({\n  selector: 'app-example',\n  providers: [LocalDataService]\n})\nexport class ExampleComponent {}\n\n// Factory provider\n{\n  provide: LOGGER,\n  useFactory: (config: ConfigService) => new LoggerService(config.level),\n  deps: [ConfigService]\n}"
+        }
+      ]
+    },
+    {
+      "id": "angular-routing",
+      "title": "Routing & Navigation",
+      "icon": "navigate-outline",
+      "topics": [
+        {
+          "id": "router-config",
+          "title": "Router Configuration",
+          "description": "Setting up Angular Router",
+          "details": "Angular Router provides powerful navigation capabilities with features like lazy loading, route guards, and parameterized routes.",
+          "code": "const routes: Routes = [\n  { path: '', component: HomeComponent },\n  { path: 'about', component: AboutComponent },\n  { path: 'users/:id', component: UserComponent },\n  { path: 'admin', \n    loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule) \n  },\n  { path: '**', redirectTo: '' }\n];\n\n@NgModule({\n  imports: [RouterModule.forRoot(routes)],\n  exports: [RouterModule]\n})\nexport class AppRoutingModule {}\n\n// Router outlet\n<router-outlet></router-outlet>"
+        },
+        {
+          "id": "route-guards",
+          "title": "Route Guards",
+          "description": "Protecting routes with guards",
+          "details": "Route guards control navigation access based on authentication, authorization, or other conditions. Angular provides CanActivate, CanDeactivate, and other guard interfaces.",
+          "code": "@Injectable({ providedIn: 'root' })\nexport class AuthGuard implements CanActivate {\n  constructor(private auth: AuthService) {}\n  \n  canActivate(\n    route: ActivatedRouteSnapshot,\n    state: RouterStateSnapshot\n  ): boolean {\n    return this.auth.isAuthenticated();\n  }\n}\n\n// Applying guard\nconst routes: Routes = [\n  { \n    path: 'admin', \n    component: AdminComponent,\n    canActivate: [AuthGuard] \n  }\n];"
+        },
+        {
+          "id": "lazy-loading",
+          "title": "Lazy Loading",
+          "description": "Lazy loading modules for performance",
+          "details": "Lazy loading loads modules on-demand, improving initial load time. Angular supports lazy loading with dynamic imports.",
+          "code": "const routes: Routes = [\n  {\n    path: 'feature',\n    loadChildren: () => import('./feature/feature.module').then(m => m.FeatureModule)\n  }\n];\n\n// Preloading strategies\n@NgModule({\n  imports: [RouterModule.forRoot(routes, {\n    preloadingStrategy: PreloadAllModules\n  })]\n})\nexport class AppRoutingModule {}"
+        },
+        {
+          "id": "navigation-events",
+          "title": "Navigation Events",
+          "description": "Handling router events",
+          "details": "Angular Router emits events that you can listen to for navigation lifecycle management, analytics, and custom behaviors.",
+          "code": "constructor(private router: Router) {}\n\nngOnInit() {\n  this.router.events.subscribe(event => {\n    if (event instanceof NavigationStart) {\n      console.log('Navigation started');\n    }\n    if (event instanceof NavigationEnd) {\n      console.log('Navigation ended');\n    }\n  });\n}\n\n// Programmatic navigation\nnavigateToUser(id: number) {\n  this.router.navigate(['/users', id]);\n}\n\n// Navigation with parameters\nthis.router.navigate(\n  ['/product', productId], \n  { queryParams: { source: 'catalog' } }\n);"
+        }
+      ]
+    },
+    {
+      "id": "interview-essentials",
+      "title": "Interview Essentials",
+      "icon": "school-outline",
+      "topics": [
+        {
+          "id": "interview-basics",
+          "title": "Common Angular Interview Questions",
+          "description": "Frequently asked Angular interview questions",
+          "details": "Essential Angular concepts that interviewers commonly test for, including component lifecycle, change detection, and Angular architecture patterns.",
+          "code": "// Component Lifecycle Hook Questions\n// What is ngOnInit() and when is it called?\nngOnInit() {\n  console.log('Component initialized');\n}\n\n// What is the difference between constructor and ngOnInit?\nconstructor() {\n  // Called when component is created\n  console.log('Constructor called');\n}\nngOnInit() {\n  // Called after component is initialized\n  console.log('ngOnInit called');\n}\n\n// Change Detection Questions\n// How does Angular change detection work?\n// Angular uses Zone.js to detect changes and update the view\n// Change detection is triggered by async operations, events, and manual triggers\n\n// Angular Architecture Questions\n// What are the main building blocks of Angular?\n// Components, Services, Directives, Pipes, Modules, and Dependency Injection"
+        },
+        {
+          "id": "problem-solving",
+          "title": "Angular Problem Solving",
+          "description": "Common Angular coding patterns and solutions",
+          "details": "Practical Angular coding challenges and solutions for common development scenarios and interview problems.",
+          "code": "// Component Communication Pattern\n// Parent to child communication using @Input()\n@Input() data: any;\n\n// Child to parent communication using @Output()\n@Output() dataEvent = new EventEmitter<any>();\n\nemitData() {\n  this.dataEvent.emit(data);\n}\n\n// Service-based communication\n@Injectable({ providedIn: 'root' })\nexport class CommunicationService {\n  private subject = new BehaviorSubject<any>(null);\n  \n  sendData(data: any) {\n    this.subject.next(data);\n  }\n}"
+        },
+        {
+          "id": "angular-features",
+          "title": "Advanced Angular Features",
+          "description": "Modern Angular features and best practices",
+          "details": "Advanced Angular concepts including standalone components, signals, forms, and HTTP client for modern development.",
+          "code": "// Standalone Components (Angular 14+)\n@Component({\n  selector: 'app-standalone',\n  standalone: true,\n  imports: [CommonModule, FormsModule]\n})\nexport class StandaloneComponent {}\n\n// Signals (Angular 16+)\nimport { signal } from '@angular/core';\n\nconst count = signal(0);\nconst doubled = computed(() => count() * 2);\n\n// Reactive Forms\nimport { FormBuilder, FormGroup, Validators } from '@angular/forms';\n\nexport class ExampleComponent {\n  form: FormGroup;\n  \n  constructor(private fb: FormBuilder) {\n    this.form = this.fb.group({\n      name: ['', Validators.required],\n      email: ['', [Validators.required, Validators.email]]\n    });\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "quick-reference",
+      "title": "Quick Reference",
+      "icon": "document-text-outline",
+      "topics": [
+        {
+          "id": "syntax-cheatsheet",
+          "title": "Angular Syntax Cheatsheet",
+          "description": "Quick reference for Angular syntax and decorators",
+          "details": "Comprehensive reference for Angular template syntax, component decorators, and common patterns used in everyday Angular development.",
+          "code": "// Component Decorators\n@Component({\n  selector: 'app-example',\n  templateUrl: './example.component.html',\n  styleUrls: ['./example.component.css'],\n  standalone: true\n})\n\n// Template Syntax\n{{ expression }}                    // Interpolation\n[property]=\"value\"                  // Property binding\n(event)=\"handler($event)\"             // Event binding\n[(ngModel)]=\"property\"              // Two-way binding\n*ngIf=\"condition\"                 // Structural directive\n*ngFor=\"let item of items\"           // Loop directive\n[ngClass]=\"{ 'class': condition }\"   // Class binding\n[ngStyle]=\"{ 'style': value }\"      // Style binding"
+        },
+        {
+          "id": "api-reference",
+          "title": "Angular API Reference",
+          "description": "Complete list of Angular methods and APIs",
+          "details": "Reference for commonly used Angular APIs, lifecycle hooks, and built-in methods for component development.",
+          "code": "// Router API\nthis.router.navigate(['/path']);\nthis.router.navigateByUrl('/path');\n\n// HTTP Client API\nthis.http.get('/api/data').subscribe();\nthis.http.post('/api/data', payload).subscribe();\n\n// Forms API\nthis.form.get('controlName').value;\nthis.form.patch({'name': 'New Value'});\nthis.form.setValue({'name': 'Value'});"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1235 @@
+{
+  "categories": [
+    {
+      "id": "js-basics",
+      "title": "JavaScript Basics",
+      "description": "Test your knowledge of JavaScript fundamentals",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is the difference between let and const?",
+          "options": [
+            "let can be reassigned, const cannot",
+            "const can be reassigned, let cannot",
+            "Both can be reassigned",
+            "Neither can be reassigned"
+          ],
+          "correctAnswer": 0,
+          "explanation": "let variables can be reassigned, while const variables cannot be reassigned after declaration."
+        },
+        {
+          "id": "q2",
+          "question": "What is the output of typeof null in JavaScript?",
+          "options": [
+            "null",
+            "undefined",
+            "object",
+            "number"
+          ],
+          "correctAnswer": 2,
+          "explanation": "typeof null returns 'object' in JavaScript, which is a known bug in the language that has been preserved for backwards compatibility."
+        },
+        {
+          "id": "q3",
+          "question": "Which method removes the last element from an array?",
+          "options": [
+            "shift()",
+            "pop()",
+            "push()",
+            "unshift()"
+          ],
+          "correctAnswer": 1,
+          "explanation": "pop() removes and returns the last element from an array. shift() removes the first element."
+        },
+        {
+          "id": "q4",
+          "question": "What is the purpose of the 'use strict' directive?",
+          "options": [
+            "To enable strict mode for better error checking",
+            "To improve performance",
+            "To enable ES6 features",
+            "To disable console warnings"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'use strict' enables strict mode, which helps catch common coding mistakes and prevents unsafe actions."
+        },
+        {
+          "id": "q5",
+          "question": "What is a closure in JavaScript?",
+          "options": [
+            "A function with access to outer scope variables",
+            "A way to close browser windows",
+            "A type of loop",
+            "A method to stop execution"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A closure is a function that has access to variables in its outer (enclosing) lexical scope even when the outer function has returned."
+        },
+        {
+          "id": "q6",
+          "question": "What is the difference between == and === in JavaScript?",
+          "options": [
+            "== checks value, === checks value and type",
+            "=== checks value, == checks value and type",
+            "Both are exactly the same",
+            "== is faster than ==="
+          ],
+          "correctAnswer": 0,
+          "explanation": "== performs type coercion before comparison, while === checks both value and type without coercion."
+        },
+        {
+          "id": "q7",
+          "question": "What is hoisting in JavaScript?",
+          "options": [
+            "Moving declarations to top of scope",
+            "Lifting variables up",
+            "Memory management",
+            "Function optimization"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Hoisting is JavaScript's behavior of moving variable and function declarations to the top of their containing scope."
+        },
+        {
+          "id": "q8",
+          "question": "What is the output of console.log(2 + '2')?",
+          "options": [
+            "'22'",
+            "4",
+            "undefined",
+            "TypeError"
+          ],
+          "correctAnswer": 0,
+          "explanation": "When adding a number to a string, JavaScript performs type coercion and concatenates as strings."
+        },
+        {
+          "id": "q9",
+          "question": "What is the purpose of the 'new' keyword?",
+          "options": [
+            "Create instance of object",
+            "Create new variable",
+            "Initialize array",
+            "Start new function"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'new' keyword creates an instance of a user-defined object type or built-in object type."
+        },
+        {
+          "id": "q10",
+          "question": "What is the difference between null and undefined?",
+          "options": [
+            "null is intentional absence, undefined is unintentional",
+            "null is undefined, undefined is null",
+            "Both are exactly the same",
+            "null is a number, undefined is a string"
+          ],
+          "correctAnswer": 0,
+          "explanation": "null is an intentional absence of value, while undefined means a variable has been declared but not assigned a value."
+        },
+        {
+          "id": "q11",
+          "question": "What is the result of: 3 + '3' + 3?",
+          "options": [
+            "'333'",
+            "33",
+            "36",
+            "Error"
+          ],
+          "correctAnswer": 0,
+          "explanation": "JavaScript performs left-to-right evaluation: 3 + '3' = '33', then '33' + 3 = '333'."
+        },
+        {
+          "id": "q12",
+          "question": "What is the purpose of the 'arguments' object?",
+          "options": [
+            "Contains all passed arguments to a function",
+            "Defines function parameters",
+            "Returns function name",
+            "Stores function return values"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The arguments object is an array-like object containing all arguments passed to a function, useful for functions with variable number of parameters."
+        },
+        {
+          "id": "q13",
+          "question": "What is the result of: Boolean('false')?",
+          "options": [
+            "true",
+            "false",
+            "undefined",
+            "Error"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Boolean() returns false only for empty strings, null, undefined, 0, and NaN. 'false' is a non-empty string, so it returns true."
+        },
+        {
+          "id": "q14",
+          "question": "What is the difference between function declaration and function expression?",
+          "options": [
+            "Declaration is hoisted, expression is not",
+            "Expression is hoisted, declaration is not",
+            "Both are hoisted",
+            "Neither is hoisted"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Function declarations are hoisted and can be called before definition, while function expressions are not hoisted."
+        },
+        {
+          "id": "q15",
+          "question": "What is the result of: [] == []?",
+          "options": [
+            "true",
+            "false",
+            "undefined",
+            "Error"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Two empty arrays are not equal when compared with == because they are two separate objects."
+        }
+      ]
+    },
+    {
+      "id": "js-arrays",
+      "title": "Arrays & Objects",
+      "description": "Test your knowledge of JavaScript arrays and objects",
+      "questions": [
+        {
+          "id": "q6",
+          "question": "What does array.map() do?",
+          "options": [
+            "Modifies the original array",
+            "Creates a new array with transformed elements",
+            "Filters elements from the array",
+            "Reduces the array to a single value"
+          ],
+          "correctAnswer": 1,
+          "explanation": "array.map() creates a new array by applying a function to each element of the original array without modifying it."
+        },
+        {
+          "id": "q7",
+          "question": "How do you check if an object has a specific property?",
+          "options": [
+            "obj.hasProperty('prop')",
+            "obj.hasOwnProperty('prop')",
+            "obj.contains('prop')",
+            "prop in obj"
+          ],
+          "correctAnswer": 1,
+          "explanation": "obj.hasOwnProperty('prop') returns true if the object has the specified property as its own property."
+        },
+        {
+          "id": "q8",
+          "question": "What is the result of: [1,2,3].includes(2)?",
+          "options": [
+            "true",
+            "false",
+            "2",
+            "undefined"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The includes() method returns true if the array contains the specified element."
+        },
+        {
+          "id": "q9",
+          "question": "Which method adds an element to the beginning of an array?",
+          "options": [
+            "push()",
+            "pop()",
+            "shift()",
+            "unshift()"
+          ],
+          "correctAnswer": 3,
+          "explanation": "unshift() adds one or more elements to the beginning of an array and returns the new length."
+        },
+        {
+          "id": "q10",
+          "question": "What does Object.keys() return?",
+          "options": [
+            "An array of values",
+            "An array of property names",
+            "A string of property names",
+            "An object with properties"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Object.keys() returns an array containing the names of an object's own enumerable properties."
+        }
+      ]
+    },
+    {
+      "id": "js-async",
+      "title": "Asynchronous JavaScript",
+      "description": "Test your knowledge of async JavaScript concepts",
+      "questions": [
+        {
+          "id": "q11",
+          "question": "What is a Promise?",
+          "options": [
+            "A synchronous operation",
+            "An object representing eventual completion or failure",
+            "A callback function",
+            "A loop construct"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A Promise is an object representing the eventual completion (or failure) of an asynchronous operation."
+        },
+        {
+          "id": "q12",
+          "question": "Which keyword is used to wait for a Promise to resolve?",
+          "options": [
+            "wait",
+            "await",
+            "async",
+            "then"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The await keyword is used to wait for a Promise to resolve or reject."
+        },
+        {
+          "id": "q13",
+          "question": "What is callback hell?",
+          "options": [
+            "When callbacks are too slow",
+            "Nested callbacks making code hard to read",
+            "When callbacks don't work",
+            "When callbacks throw errors"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Callback hell refers to heavily nested callbacks that make code difficult to read and maintain."
+        },
+        {
+          "id": "q14",
+          "question": "Which method runs multiple promises concurrently?",
+          "options": [
+            "Promise.all()",
+            "Promise.race()",
+            "Promise.resolve()",
+            "Promise.reject()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promise.all() runs multiple promises concurrently and resolves when all promises have resolved."
+        },
+        {
+          "id": "q15",
+          "question": "What does setTimeout() return?",
+          "options": [
+            "The result of the callback",
+            "A timeout ID",
+            "undefined",
+            "A Promise"
+          ],
+          "correctAnswer": 1,
+          "explanation": "setTimeout() returns a timeout ID that can be used to cancel the timeout with clearTimeout()."
+        }
+      ]
+    },
+    {
+      "id": "es6-features",
+      "title": "ES6+ Features",
+      "description": "Modern JavaScript features and syntax",
+      "questions": [
+        {
+          "id": "es6-1",
+          "question": "What is arrow function syntax in ES6?",
+          "options": [
+            "() => {}",
+            "function() {}",
+            "=> () {}",
+            "func => {}"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Arrow functions use syntax () => {} as a shorthand for function expressions."
+        },
+        {
+          "id": "es6-2",
+          "question": "Which method is used to create a Promise?",
+          "options": [
+            "new Promise()",
+            "Promise.create()",
+            "createPromise()",
+            "Promise()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promises are created using the 'new Promise()' constructor with an executor function."
+        },
+        {
+          "id": "es6-3",
+          "question": "What is template literal syntax?",
+          "options": [
+            "backticks with ${}",
+            "single quotes with {}",
+            "double quotes with $()",
+            "backticks with $()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Template literals use backticks (`) and allow embedded expressions with ${} syntax."
+        },
+        {
+          "id": "es6-4",
+          "question": "What is destructuring in ES6?",
+          "options": [
+            "Extracting values from arrays or objects",
+            "Destroying variables",
+            "Creating new objects",
+            "Removing properties"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Destructuring allows you to extract values from arrays or properties from objects into distinct variables."
+        },
+        {
+          "id": "es6-5",
+          "question": "What is the spread operator?",
+          "options": [
+            "... (three dots)",
+            "*** (three asterisks)",
+            "### (three hashes)",
+            "+++ (three pluses)"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The spread operator (...) allows an iterable to be expanded in places where multiple elements are expected."
+        },
+        {
+          "id": "es6-6",
+          "question": "What is default parameter syntax?",
+          "options": [
+            "function(param = defaultValue) {}",
+            "function(param: defaultValue) {}",
+            "function(param =? defaultValue) {}",
+            "function(param ?? defaultValue) {}"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Default parameters use = syntax: function(param = defaultValue) to provide default values when arguments are undefined."
+        },
+        {
+          "id": "es6-7",
+          "question": "What is rest parameter syntax?",
+          "options": [
+            "...param",
+            "param...",
+            "...param...",
+            "param...rest"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Rest parameters use ... syntax to represent an indefinite number of arguments as an array."
+        },
+        {
+          "id": "es6-8",
+          "question": "What is class syntax in ES6?",
+          "options": [
+            "class ClassName {}",
+            "function ClassName() {}",
+            "object ClassName {}",
+            "constructor ClassName() {}"
+          ],
+          "correctAnswer": 0,
+          "explanation": "ES6 introduced class syntax using the 'class' keyword as syntactic sugar over prototype-based inheritance."
+        },
+        {
+          "id": "es6-9",
+          "question": "What is the nullish coalescing operator (??)?",
+          "options": [
+            "Provides default value when left side is null or undefined",
+            "Checks if value is null",
+            "Combines two null values",
+            "Creates null if value is undefined"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The nullish coalescing operator (??) returns the right-hand operand if the left-hand operand is null or undefined."
+        },
+        {
+          "id": "es6-10",
+          "question": "What is optional chaining (?.)?",
+          "options": [
+            "Access nested properties safely without errors",
+            "Chain method calls together",
+            "Create optional properties",
+            "Check if property exists"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Optional chaining (?.) allows accessing nested object properties without risking undefined errors if intermediate properties don't exist."
+        }
+      ]
+    },
+    {
+      "id": "dom-manipulation",
+      "title": "DOM Manipulation",
+      "description": "Working with Document Object Model",
+      "questions": [
+        {
+          "id": "dom-1",
+          "question": "Which method selects an element by its ID?",
+          "options": [
+            "getElementById()",
+            "querySelector()",
+            "getElementsByClassName()",
+            "getElementsByTagName()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "getElementById() is the most efficient method to select a single element by its unique ID."
+        },
+        {
+          "id": "dom-2",
+          "question": "What does event.preventDefault() do?",
+          "options": [
+            "Stops the default behavior of an event",
+            "Stops event propagation",
+            "Removes event listener",
+            "Cancels the event"
+          ],
+          "correctAnswer": 0,
+          "explanation": "preventDefault() stops the default action of an event, like form submission or link navigation."
+        },
+        {
+          "id": "dom-3",
+          "question": "Which property changes an element's text content?",
+          "options": [
+            "textContent",
+            "innerHTML",
+            "innerText",
+            "value"
+          ],
+          "correctAnswer": 0,
+          "explanation": "textContent sets or returns the text content of an element, while innerHTML includes HTML markup."
+        },
+        {
+          "id": "dom-4",
+          "question": "What is the DOM?",
+          "options": [
+            "Document Object Model - programming interface for HTML",
+            "Data Object Management system",
+            "Dynamic Object Method",
+            "Document Object Method"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The DOM (Document Object Model) is a programming interface that represents HTML documents as a tree structure."
+        },
+        {
+          "id": "dom-5",
+          "question": "Which method adds a CSS class to an element?",
+          "options": [
+            "classList.add()",
+            "addClass()",
+            "setAttribute('class')",
+            "className +="
+          ],
+          "correctAnswer": 0,
+          "explanation": "classList.add() is the modern method to add one or more CSS classes to an element."
+        },
+        {
+          "id": "dom-6",
+          "question": "What does event.stopPropagation() do?",
+          "options": [
+            "Stops event from bubbling up the DOM tree",
+            "Stops default event behavior",
+            "Removes event listener",
+            "Prevents future events"
+          ],
+          "correctAnswer": 0,
+          "explanation": "stopPropagation() prevents the event from bubbling up to parent elements in the DOM tree."
+        },
+        {
+          "id": "dom-7",
+          "question": "Which method creates a new element?",
+          "options": [
+            "document.createElement()",
+            "document.newElement()",
+            "document.makeElement()",
+            "Element.create()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "document.createElement() creates a new HTML element with the specified tag name."
+        },
+        {
+          "id": "dom-8",
+          "question": "What is the difference between appendChild() and prepend()?",
+          "options": [
+            "appendChild adds to end, prepend adds to beginning",
+            "prepend adds to end, appendChild adds to beginning",
+            "Both add to end",
+            "Both add to beginning"
+          ],
+          "correctAnswer": 0,
+          "explanation": "appendChild() adds a node as the last child of a parent, while prepend() adds a node as the first child."
+        }
+      ]
+    },
+    {
+      "id": "async-programming",
+      "title": "Async Programming",
+      "description": "Asynchronous JavaScript concepts",
+      "questions": [
+        {
+          "id": "async-1",
+          "question": "What is async/await?",
+          "options": [
+            "Syntactic sugar for Promises",
+            "Type of callback function",
+            "Loop construct",
+            "Error handling method"
+          ],
+          "correctAnswer": 0,
+          "explanation": "async/await is syntactic sugar that makes working with Promises more comfortable and readable."
+        },
+        {
+          "id": "async-2",
+          "question": "What does the 'async' keyword do?",
+          "options": [
+            "Makes a function return a Promise",
+            "Makes function synchronous",
+            "Speeds up execution",
+            "Enables parallel processing"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The async keyword automatically makes a function return a Promise and allows await usage inside."
+        },
+        {
+          "id": "async-3",
+          "question": "What is callback hell?",
+          "options": [
+            "Nested callbacks making code hard to read",
+            "Slow callback execution",
+            "Error in callback functions",
+            "Missing callback function"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Callback hell (or pyramid of doom) refers to heavily nested callbacks that make code difficult to read and maintain."
+        },
+        {
+          "id": "async-4",
+          "question": "Which method handles Promise rejections?",
+          "options": [
+            ".catch()",
+            ".error()",
+            ".fail()",
+            ".reject()"
+          ],
+          "correctAnswer": 0,
+          "explanation": ".catch() is used to handle rejected Promises and errors in Promise chains."
+        },
+        {
+          "id": "async-5",
+          "question": "What is setTimeout?",
+          "options": [
+            "Executes code after specified delay",
+            "Sets timeout for requests",
+            "Stops execution after time",
+            "Measures execution time"
+          ],
+          "correctAnswer": 0,
+          "explanation": "setTimeout() executes a function or code snippet after a specified number of milliseconds."
+        },
+        {
+          "id": "async-6",
+          "question": "What is Promise.all() used for?",
+          "options": [
+            "Wait for multiple promises to resolve",
+            "Create multiple promises",
+            "Race promises against each other",
+            "Chain promises sequentially"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promise.all() waits for all promises to resolve and returns an array of their results."
+        },
+        {
+          "id": "async-7",
+          "question": "What does the 'await' keyword do?",
+          "options": [
+            "Pauses execution until Promise resolves",
+            "Creates new Promise",
+            "Handles errors",
+            "Speeds up async code"
+          ],
+          "correctAnswer": 0,
+          "explanation": "await pauses the execution of an async function until the Promise is resolved or rejected."
+        },
+        {
+          "id": "async-8",
+          "question": "What is Promise.race() used for?",
+          "options": [
+            "Returns result of first resolved promise",
+            "Creates race condition",
+            "Speeds up promise resolution",
+            "Combines multiple promises"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Promise.race() returns the result of the first promise that resolves or rejects among multiple promises."
+        }
+      ]
+    },
+    {
+      "id": "arrays-methods",
+      "title": "Array Methods",
+      "description": "JavaScript array manipulation methods",
+      "questions": [
+        {
+          "id": "arr-1",
+          "question": "What does map() method do?",
+          "options": [
+            "Creates new array by transforming each element",
+            "Filters array elements",
+            "Reduces array to single value",
+            "Sorts array elements"
+          ],
+          "correctAnswer": 0,
+          "explanation": "map() creates a new array by applying a function to each element of the original array."
+        },
+        {
+          "id": "arr-2",
+          "question": "Which method filters array elements?",
+          "options": [
+            "filter()",
+            "map()",
+            "reduce()",
+            "forEach()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "filter() creates a new array with elements that pass a test implemented by the provided function."
+        },
+        {
+          "id": "arr-3",
+          "question": "What does reduce() method return?",
+          "options": [
+            "Single value",
+            "New array",
+            "Boolean",
+            "Undefined"
+          ],
+          "correctAnswer": 0,
+          "explanation": "reduce() executes a reducer function on each element and returns a single accumulated value."
+        },
+        {
+          "id": "arr-4",
+          "question": "Which method checks if all elements pass a test?",
+          "options": [
+            "every()",
+            "some()",
+            "find()",
+            "includes()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "every() tests whether all elements in an array pass the test implemented by the provided function."
+        },
+        {
+          "id": "arr-5",
+          "question": "What is the difference between find() and filter()?",
+          "options": [
+            "find() returns first match, filter() returns all matches",
+            "find() returns array, filter() returns element",
+            "find() is faster, filter() is slower",
+            "No difference"
+          ],
+          "correctAnswer": 0,
+          "explanation": "find() returns the first element that matches, while filter() returns all matching elements in a new array."
+        },
+        {
+          "id": "arr-6",
+          "question": "What does forEach() method return?",
+          "options": [
+            "undefined",
+            "New array",
+            "Modified array",
+            "Boolean"
+          ],
+          "correctAnswer": 0,
+          "explanation": "forEach() returns undefined, unlike map() which returns a new array."
+        },
+        {
+          "id": "arr-7",
+          "question": "Which method adds elements to the beginning of an array?",
+          "options": [
+            "unshift()",
+            "push()",
+            "shift()",
+            "pop()"
+          ],
+          "correctAnswer": 0,
+          "explanation": "unshift() adds one or more elements to the beginning of an array and returns the new length."
+        },
+        {
+          "id": "arr-8",
+          "question": "What does slice() method do?",
+          "options": [
+            "Extracts section of array without modifying original",
+            "Removes elements from array",
+            "Copies entire array",
+            "Sorts array elements"
+          ],
+          "correctAnswer": 0,
+          "explanation": "slice() returns a shallow copy of a portion of an array into a new array object without modifying the original."
+        },
+        {
+          "id": "arr-9",
+          "question": "What does splice() method do?",
+          "options": [
+            "Removes/replace elements and modifies original",
+            "Creates new array without removed elements",
+            "Adds elements to array",
+            "Sorts array elements"
+          ],
+          "correctAnswer": 0,
+          "explanation": "splice() changes the contents of an array by removing, replacing, or adding elements, and returns the removed elements."
+        },
+        {
+          "id": "arr-10",
+          "question": "What is the difference between slice() and splice()?",
+          "options": [
+            "slice doesn't modify original, splice does",
+            "splice doesn't modify original, slice does",
+            "Both modify original",
+            "Neither modifies original"
+          ],
+          "correctAnswer": 0,
+          "explanation": "slice() returns a copy without modifying the original array, while splice() modifies the original array."
+        }
+      ]
+    },
+    {
+      "id": "objects-prototypes",
+      "title": "Objects & Prototypes",
+      "description": "JavaScript objects and prototype chain",
+      "questions": [
+        {
+          "id": "obj-1",
+          "question": "How do you add a property to an object?",
+          "options": [
+            "obj.property = value",
+            "obj.add(property, value)",
+            "obj.setProperty(property, value)",
+            "obj.create(property, value)"
+          ],
+          "correctAnswer": 0,
+          "explanation": "You can add a property to an object using dot notation: obj.property = value or bracket notation: obj['property'] = value."
+        },
+        {
+          "id": "obj-2",
+          "question": "What is Object.create() used for?",
+          "options": [
+            "Create object with specified prototype",
+            "Create empty object",
+            "Clone object",
+            "Merge objects"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Object.create() creates a new object with the specified prototype object and properties."
+        },
+        {
+          "id": "obj-3",
+          "question": "What is the prototype chain?",
+          "options": [
+            "Objects linked through prototypes for inheritance",
+            "Chain of method calls",
+            "Link between objects and arrays",
+            "Connection to DOM elements"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The prototype chain is how JavaScript objects inherit features from one another through prototype links."
+        },
+        {
+          "id": "obj-4",
+          "question": "What does Object.keys() return?",
+          "options": [
+            "Array of object's own property names",
+            "Array of all property values",
+            "Object as string",
+            "Number of properties"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Object.keys() returns an array containing the names of an object's own enumerable properties."
+        },
+        {
+          "id": "obj-5",
+          "question": "What is the 'this' keyword in an object method?",
+          "options": [
+            "Reference to the object itself",
+            "Reference to window",
+            "Reference to function",
+            "Undefined"
+          ],
+          "correctAnswer": 0,
+          "explanation": "In object methods, 'this' refers to the object the method belongs to."
+        },
+        {
+          "id": "obj-6",
+          "question": "What is Object.assign() used for?",
+          "options": [
+            "Copy properties from source to target object",
+            "Create new object",
+            "Compare objects",
+            "Delete object properties"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Object.assign() copies all enumerable own properties from one or more source objects to a target object."
+        },
+        {
+          "id": "obj-7",
+          "question": "What is the difference between Object.freeze() and Object.seal()?",
+          "options": [
+            "freeze prevents all changes, seal allows modifying existing properties",
+            "seal prevents all changes, freeze allows modifying existing properties",
+            "Both are exactly the same",
+            "freeze only works with primitives, seal with objects"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Object.freeze() prevents any changes to an object, while Object.seal() allows modifying existing properties but prevents adding/removing properties."
+        },
+        {
+          "id": "obj-8",
+          "question": "What is the hasOwnProperty() method used for?",
+          "options": [
+            "Check if object has specific property",
+            "Add property to object",
+            "Get property value",
+            "Delete object property"
+          ],
+          "correctAnswer": 0,
+          "explanation": "hasOwnProperty() returns a boolean indicating whether the object has the specified property as its own property."
+        }
+      ]
+    },
+    {
+      "id": "error-handling",
+      "title": "Error Handling",
+      "description": "JavaScript error handling and debugging",
+      "questions": [
+        {
+          "id": "error-1",
+          "question": "What is try...catch used for?",
+          "options": [
+            "Handle runtime errors gracefully",
+            "Prevent errors from occurring",
+            "Log errors to console",
+            "Stop program execution"
+          ],
+          "correctAnswer": 0,
+          "explanation": "try...catch blocks allow you to handle runtime errors gracefully without crashing the program."
+        },
+        {
+          "id": "error-2",
+          "question": "What does the 'throw' keyword do?",
+          "options": [
+            "Create and raise a custom error",
+            "Catch an error",
+            "Log an error",
+            "Ignore an error"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The throw keyword creates a custom error that can be caught by a catch block."
+        },
+        {
+          "id": "error-3",
+          "question": "What is the finally block used for?",
+          "options": [
+            "Execute code regardless of error occurrence",
+            "Execute code only on error",
+            "Execute code only on success",
+            "Stop error propagation"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The finally block always executes after try and catch, regardless of whether an error occurred."
+        },
+        {
+          "id": "error-4",
+          "question": "What is the difference between undefined and not defined?",
+          "options": [
+            "undefined is declared but not assigned, not defined is not declared",
+            "Both are exactly the same",
+            "undefined is a type, not defined is an error",
+            "undefined can be used, not defined cannot"
+          ],
+          "correctAnswer": 0,
+          "explanation": "undefined means a variable exists but has no value, while 'not defined' means the variable was never declared."
+        },
+        {
+          "id": "error-5",
+          "question": "What does console.error() do?",
+          "options": [
+            "Logs error message to console",
+            "Stops program execution",
+            "Throws an error",
+            "Clears console"
+          ],
+          "correctAnswer": 0,
+          "explanation": "console.error() outputs an error message to the web console, typically styled differently from regular logs."
+        },
+        {
+          "id": "error-6",
+          "question": "What is the purpose of the debugger statement?",
+          "options": [
+            "Pause execution and open debugger",
+            "Stop all errors",
+            "Log debugging information",
+            "Skip code execution"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The debugger statement pauses execution and opens the debugger tool (if available) for step-by-step code inspection."
+        }
+      ]
+    },
+    {
+      "id": "web-apis",
+      "title": "Web APIs",
+      "description": "Browser and web development APIs",
+      "questions": [
+        {
+          "id": "api-1",
+          "question": "What is localStorage used for?",
+          "options": [
+            "Store data persistently in browser",
+            "Store session data",
+            "Make HTTP requests",
+            "Store temporary data"
+          ],
+          "correctAnswer": 0,
+          "explanation": "localStorage allows storing data that persists even after the browser is closed, with no expiration time."
+        },
+        {
+          "id": "api-2",
+          "question": "What is the difference between localStorage and sessionStorage?",
+          "options": [
+            "localStorage persists, sessionStorage clears on tab close",
+            "sessionStorage persists, localStorage clears on tab close",
+            "Both are exactly the same",
+            "localStorage has smaller capacity"
+          ],
+          "correctAnswer": 0,
+          "explanation": "localStorage data persists across sessions, while sessionStorage data is cleared when the browser tab is closed."
+        },
+        {
+          "id": "api-3",
+          "question": "What is the Fetch API used for?",
+          "options": [
+            "Make HTTP requests",
+            "Store data locally",
+            "Manipulate DOM",
+            "Handle events"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Fetch API provides a modern interface for making HTTP requests to servers."
+        },
+        {
+          "id": "api-4",
+          "question": "What is JSON.stringify() used for?",
+          "options": [
+            "Convert JavaScript object to JSON string",
+            "Parse JSON string to object",
+            "Validate JSON format",
+            "Format JSON string"
+          ],
+          "correctAnswer": 0,
+          "explanation": "JSON.stringify() converts a JavaScript object or value to a JSON string for transmission or storage."
+        },
+        {
+          "id": "api-5",
+          "question": "What is the difference between cookies and localStorage?",
+          "options": [
+            "Cookies sent with HTTP requests, localStorage not",
+            "localStorage sent with HTTP requests, cookies not",
+            "Both are exactly the same",
+            "Cookies are client-side only, localStorage is server-side"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Cookies are automatically sent with HTTP requests to the server, while localStorage is purely client-side storage."
+        }
+      ]
+    },
+    {
+      "id": "performance-optimization",
+      "title": "Performance & Optimization",
+      "description": "JavaScript performance techniques and optimization",
+      "questions": [
+        {
+          "id": "perf-1",
+          "question": "What is the purpose of requestAnimationFrame?",
+          "options": [
+            "Optimize animations for smooth rendering",
+            "Make HTTP requests faster",
+            "Cache function results",
+            "Delay function execution"
+          ],
+          "correctAnswer": 0,
+          "explanation": "requestAnimationFrame synchronizes animations with the browser's repaint cycle for optimal performance and smooth visual updates."
+        },
+        {
+          "id": "perf-2",
+          "question": "What is debouncing used for?",
+          "options": [
+            "Limit function calls to prevent excessive execution",
+            "Speed up function calls",
+            "Cache function results",
+            "Remove event listeners"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Debouncing limits the rate at which a function fires, preventing excessive calls especially during rapid events like scrolling or typing."
+        },
+        {
+          "id": "perf-3",
+          "question": "What is the difference between forEach and for loop?",
+          "options": [
+            "for loop is faster and can break early",
+            "forEach is faster and more readable",
+            "Both are exactly the same performance",
+            "forEach can break early, for loop cannot"
+          ],
+          "correctAnswer": 0,
+          "explanation": "for loops are generally faster than forEach() and allow early termination with break statements, making them better for performance-critical code."
+        },
+        {
+          "id": "perf-4",
+          "question": "What is the purpose of the Web Workers API?",
+          "options": [
+            "Run JavaScript in background threads",
+            "Optimize DOM manipulation",
+            "Cache API responses",
+            "Handle network requests"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Web Workers allow running JavaScript in background threads, preventing main thread blocking and enabling parallel processing."
+        },
+        {
+          "id": "perf-5",
+          "question": "What is the Virtual DOM (VDOM)?",
+          "options": [
+            "Lightweight representation of real DOM",
+            "Faster version of DOM manipulation",
+            "Memory optimization technique",
+            "Server-side rendering technology"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Virtual DOM is a lightweight JavaScript representation of the real DOM that enables efficient updates and better performance."
+        }
+      ]
+    },
+    {
+      "id": "testing-debugging",
+      "title": "Testing & Debugging",
+      "description": "JavaScript testing and debugging techniques",
+      "questions": [
+        {
+          "id": "test-1",
+          "question": "What is the purpose of console.assert()?",
+          "options": [
+            "Test conditions and log errors if false",
+            "Assert values are truthy",
+            "Log debugging information",
+            "Stop execution on false"
+          ],
+          "correctAnswer": 0,
+          "explanation": "console.assert() writes an error message to the console if the assertion is false, useful for debugging conditions."
+        },
+        {
+          "id": "test-2",
+          "question": "What is the difference between console.log() and console.dir()?",
+          "options": [
+            "log shows string representation, dir shows object properties",
+            "log is for errors, dir is for data",
+            "log formats output, dir doesn't",
+            "Both are exactly the same"
+          ],
+          "correctAnswer": 0,
+          "explanation": "console.log() displays a string representation, while console.dir() shows an interactive list of object properties."
+        },
+        {
+          "id": "test-3",
+          "question": "What is the purpose of the debugger keyword?",
+          "options": [
+            "Set breakpoints for debugging",
+            "Optimize code execution",
+            "Handle errors automatically",
+            "Improve performance"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The debugger statement pauses execution and opens debugging tools, allowing step-by-step code inspection and variable examination."
+        },
+        {
+          "id": "test-4",
+          "question": "What is the purpose of the performance.now() method?",
+          "options": [
+            "Measure high-resolution time",
+            "Create timestamps",
+            "Delay execution",
+            "Optimize animations"
+          ],
+          "correctAnswer": 0,
+          "explanation": "performance.now() returns a high-resolution timestamp for measuring execution time and performance analysis with sub-millisecond precision."
+        },
+        {
+          "id": "test-5",
+          "question": "What is the difference between == and === in testing?",
+          "options": [
+            "== for loose equality, === for strict equality",
+            "== for strict equality, === for loose equality",
+            "Both are interchangeable in testing",
+            "== is more reliable than ==="
+          ],
+          "correctAnswer": 0,
+          "explanation": "In testing, use === for strict equality (same value and type) and == for loose equality with type coercion."
+        }
+      ]
+    },
+    {
+      "id": "security-best-practices",
+      "title": "Security & Best Practices",
+      "description": "JavaScript security and coding best practices",
+      "questions": [
+        {
+          "id": "sec-1",
+          "question": "What is XSS (Cross-Site Scripting)?",
+          "options": [
+            "Injecting malicious scripts into web pages",
+            "Cross-origin request blocking",
+            "Extensible stylesheet security",
+            "XML security policy"
+          ],
+          "correctAnswer": 0,
+          "explanation": "XSS is a security vulnerability where attackers inject malicious scripts into web pages viewed by other users."
+        },
+        {
+          "id": "sec-2",
+          "question": "What is the purpose of Content Security Policy (CSP)?",
+          "options": [
+            "Prevent XSS and data injection attacks",
+            "Optimize content delivery",
+            "Secure API communications",
+            "Manage user permissions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "CSP is a security layer that helps detect and mitigate certain types of attacks, including XSS and data injection."
+        },
+        {
+          "id": "sec-3",
+          "question": "What is the difference between localStorage and cookies in terms of security?",
+          "options": [
+            "localStorage is not sent to server, cookies are",
+            "localStorage is more secure than cookies",
+            "Both have same security level",
+            "Cookies are more secure than localStorage"
+          ],
+          "correctAnswer": 0,
+          "explanation": "localStorage data doesn't automatically send with HTTP requests like cookies do, making it slightly more secure for client-side data storage."
+        },
+        {
+          "id": "sec-4",
+          "question": "What is input sanitization?",
+          "options": [
+            "Cleaning user input to prevent security issues",
+            "Validating input format",
+            "Encrypting user data",
+            "Hashing sensitive information"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Input sanitization involves cleaning and validating user input to prevent XSS attacks and other security vulnerabilities."
+        },
+        {
+          "id": "sec-5",
+          "question": "What is the principle of least privilege?",
+          "options": [
+            "Grant minimum necessary permissions",
+            "Grant all permissions by default",
+            "Restrict user access completely",
+            "Use secure connections only"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The principle of least privilege states that code should only have the minimum permissions necessary to function properly."
+        }
+      ]
+    }
+  ]
+}

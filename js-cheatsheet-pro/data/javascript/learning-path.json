@@ -1,0 +1,746 @@
+{
+  "categories": [
+    {
+      "id": "variables",
+      "title": "Variables & Data Types",
+      "icon": "code-slash-outline",
+      "topics": [
+        {
+          "id": "variables-constants",
+          "title": "Variables and Constants",
+          "description": "Learn about let, const, and var declarations",
+          "details": "JavaScript provides three ways to declare variables: var, let, and const. Each has different scoping rules and use cases.",
+          "code": "// Variable declarations\nvar name = 'John'; // function scoped\nlet age = 25;      // block scoped\nconst PI = 3.14159; // block scoped, cannot be reassigned\n\n// Example usage\nfunction example() {\n  if (true) {\n    var localVar = 'var scoped';\n    let letVar = 'let scoped';\n    const constVar = 'const scoped';\n  }\n  console.log(localVar); // accessible\n  // console.log(letVar); // ReferenceError\n  // console.log(constVar); // ReferenceError\n}"
+        },
+        {
+          "id": "data-types",
+          "title": "Data Types",
+          "description": "Understanding JavaScript data types and type conversion",
+          "details": "JavaScript has several primitive data types and complex objects. Learn about type coercion and conversion methods.",
+          "code": "// Type checking\ntypeof 42; // 'number'\ntypeof null; // 'object'\ntypeof undefined; // 'boolean'\n\n// Type conversion\nString(42); // '42'\nNumber('3.14'); // Boolean(true)\n\n// NaN checking\nisNaN(value); // true if not a number\n\n// Array checking\nArray.isArray(value); // true if array"
+        },
+        {
+          "id": "functions",
+          "title": "Functions",
+          "description": "Understanding function declarations, expressions, and scope",
+          "details": "Functions are fundamental building blocks in JavaScript. Learn about function declarations, expressions, arrow functions, scope, and closures.",
+          "code": "// Function declaration\nfunction myFunction() { ... } // function declaration\n\n// Function expression\nconst myFunction = function() { ... }; // function expression\n\n// Arrow function\nconst myFunction = () => { ... }; // ES6 arrow function\n\n// IIFE\n(function() { ... })(); // Immediately Invoked Function Expression\n\n// Function scope\nfunction outer() {\n  function inner() { ... }\n  return inner;\n} outer(); // inner has access to outer variables"
+        },
+        {
+          "id": "arrays",
+          "title": "Arrays",
+          "description": "Working with JavaScript arrays and array methods",
+          "details": "Arrays are ordered collections of values. Learn about array creation, manipulation, and iteration methods.",
+          "code": "// Array methods\nconst arr = [1, 2, 3];\narr.push(4); // Add element\narr.pop(); // Remove last element\narr.forEach(item => console.log(item)); // Iterate over array\narr.map(item => item * 2); // Transform array\narr.filter(item => item > 2); // Filter array\narr.reduce((acc, item) => acc + item); // Reduce array"
+        },
+        {
+          "id": "objects",
+          "title": "Objects",
+          "description": "Understanding JavaScript objects, properties, and prototypes",
+          "details": "Objects are collections of key-value pairs. Learn about object creation, property access, and prototype inheritance.",
+          "code": "// Object creation\nconst obj = { name: 'John', age: 30 }; // Object literal\nconst obj2 = new Object(); // Empty object\nconst obj3 = Object.create(null); // Object with null prototype\n\n// Property access\nobj.name; // Dot notation\nobj['name']; // Bracket notation\n\n// Property methods\nObject.keys(obj); // Get keys\nObject.values(obj); // Get values\nObject.assign(obj1, obj2); // Merge objects"
+        },
+        {
+          "id": "dom-manipulation",
+          "title": "DOM Manipulation",
+          "description": "Working with the Document Object Model (DOM)",
+          "details": "The DOM represents HTML documents as tree structures. Learn about element selection, manipulation, and event handling.",
+          "code": "// DOM selection\ndocument.getElementById('myId'); // Select by ID\ndocument.querySelector('.myClass'); // Select by CSS selector\ndocument.querySelectorAll('div'); // Select multiple elements\n\n// DOM manipulation\nelement.textContent = 'Hello'; // Change text\nelement.innerHTML = '<strong>Hello</strong>'; // Change HTML\nelement.setAttribute('class', 'active'); // Set attribute\nelement.style.color = 'red'; // Change style\n\n// Event handling\nelement.addEventListener('click', function() { ... }); // Add event listener\nevent.preventDefault(); // Prevent default behavior"
+        },
+        {
+          "id": "equality-operators",
+          "title": "Equality Operators",
+          "description": "Understanding ==, ===, !=, !== operators",
+          "details": "Equality operators compare values for sameness. Learn about loose vs strict equality and type coercion.",
+          "code": "// Equality operators\nconsole.log(5 == '5');   // true (loose equality - converts types)\nconsole.log(5 === '5');  // false (strict equality - no type conversion)\nconsole.log(5 != '5');   // false (loose inequality)\nconsole.log(5 !== '5');  // true (strict inequality)\n\n// Relational operators\nconsole.log(10 > 5);     // true\nconsole.log(10 < 5);     // false\nconsole.log(10 >= 10);   // true\nconsole.log(10 <= 5);    // false\n\n// Object comparison\nlet obj1 = { a: 1 };\nlet obj2 = { a: 1 };\nconsole.log(obj1 == obj2);  // false (different references)\nconsole.log(obj1 === obj2); // false"
+        },
+        {
+          "id": "logical-operators",
+          "title": "Logical Operators",
+          "description": "Boolean logic: &&, ||, !, ??",
+          "details": "Logical operators perform boolean operations and are commonly used in conditional statements and expressions.",
+          "code": "// AND (&&) operator\nconsole.log(true && true);   // true\nconsole.log(true && false);  // false\nconsole.log(false && true);  // false\nconsole.log(false && false); // false\n\n// OR (||) operator\nconsole.log(true || true);   // true\nconsole.log(true || false);  // true\nconsole.log(false || true);  // true\nconsole.log(false || false); // false\n\n// NOT (!) operator\nconsole.log(!true);   // false\nconsole.log(!false);  // true\n\n// Nullish coalescing (??) operator\nlet x = null;\nlet y = undefined;\nlet z = 0;\n\nconsole.log(x ?? 'default'); // 'default'\nconsole.log(y ?? 'default'); // 'default'\nconsole.log(z ?? 'default'); // 0 (only null/undefined trigger default)"
+        },
+        {
+          "id": "bitwise-operators",
+          "title": "Bitwise Operators",
+          "description": "Understanding &, |, ^, ~, <<, >> operators",
+          "details": "Bitwise operators work on binary representations of numbers. Learn about bitwise operations and their use cases.",
+          "code": "// Bitwise AND (&)\nconsole.log(5 & 3); // 1 (0101 & 0011 = 0001)\n\n// Bitwise OR (|)\nconsole.log(5 | 3); // 7 (0101 | 0011 = 0111)\n\n// Bitwise XOR (^)\nconsole.log(5 ^ 3); // 6 (0101 ^ 0011 = 0110)\n\n// Bitwise NOT (~)\nconsole.log(~5); // -6 (complement)\n\n// Left shift (<<)\nconsole.log(5 << 1); // 10 (multiply by 2)\n\n// Right shift (>>)\nconsole.log(5 >> 1); // 2 (divide by 2)"
+        },
+        {
+          "id": "control-flow",
+          "title": "Control Flow",
+          "description": "if/else, switch, loops, and conditional statements",
+          "details": "Control flow structures determine the order in which code is executed. Learn about conditional statements and loops.",
+          "code": "// if/else statements\nif (condition) {\n  // code to execute if condition is true\n} else if (anotherCondition) {\n  // code to execute if another condition is true\n} else {\n  // code to execute if all conditions are false\n}\n\n// switch statement\nswitch (expression) {\n  case value1:\n    // code for value1\n    break;\n  case value2:\n    // code for value2\n    break;\n  default:\n    // default code\n}\n\n// for loop\nfor (let i = 0; i < 5; i++) {\n  console.log(i); // 0, 1, 2, 3, 4\n}\n\n// while loop\nwhile (condition) {\n  // code to execute while condition is true\n}\n\n// do-while loop\ndo {\n  // code to execute at least once\n} while (condition);"
+        },
+        {
+          "id": "error-handling",
+          "title": "Error Handling",
+          "description": "try/catch/finally, throw, and custom errors",
+          "details": "Error handling allows you to gracefully handle runtime errors. Learn about try/catch blocks, throwing errors, and custom error types.",
+          "code": "// try/catch/finally\ntry {\n  // code that might throw an error\n  riskyOperation();\n} catch (error) {\n  console.error('Error occurred:', error.message);\n} finally {\n  // code that always executes\n  cleanup();\n}\n\n// throwing errors\nfunction validateAge(age) {\n  if (age < 0) {\n    throw new Error('Age cannot be negative');\n  }\n  return true;\n}\n\n// custom error types\nclass CustomError extends Error {\n  constructor(message) {\n    super(message);\n    this.name = 'CustomError';\n  }\n}\n\n// error handling with async/await\nasync function fetchData() {\n  try {\n    const response = await fetch('/api/data');\n    if (!response.ok) {\n      throw new Error('Network response was not ok');\n    }\n    return await response.json();\n  } catch (error) {\n    console.error('Fetch error:', error);\n    throw error; // re-throw if needed\n  }\n}"
+        },
+        {
+          "id": "closures",
+          "title": "Closures",
+          "description": "Understanding closures and lexical scope",
+          "details": "Closures are functions that have access to variables in their outer scope even after the outer function has returned.",
+          "code": "// Basic closure\nfunction outerFunction(x) {\n  return function(y) {\n    return x + y; // x is remembered from outer scope\n  };\n}\n\nconst addFive = outerFunction(5);\nconsole.log(addFive(3)); // 8\n\n// Closure with counter\nfunction createCounter() {\n  let count = 0;\n  return {\n    increment: function() {\n      count++;\n      return count;\n    },\n    decrement: function() {\n      count--;\n      return count;\n    },\n    getCount: function() {\n      return count;\n    }\n  };\n}\n\nconst counter = createCounter();\nconsole.log(counter.increment()); // 1\nconsole.log(counter.increment()); // 2\nconsole.log(counter.getCount()); // 2\n\n// Closure in loops (common pitfall)\nfor (var i = 0; i < 3; i++) {\n  setTimeout(function() {\n    console.log(i); // 3, 3, 3 (var is function scoped)\n  }, 100);\n}\n\n// Fix with let\nfor (let i = 0; i < 3; i++) {\n  setTimeout(function() {\n    console.log(i); // 0, 1, 2 (let is block scoped)\n  }, 100);\n}"
+        },
+        {
+          "id": "prototypes",
+          "title": "Prototypes & Inheritance",
+          "description": "Understanding prototype chain and inheritance",
+          "details": "JavaScript uses prototypal inheritance. Learn about prototype chains, constructor functions, and modern class syntax.",
+          "code": "// Constructor function\nfunction Person(name, age) {\n  this.name = name;\n  this.age = age;\n}\n\n// Adding methods to prototype\nPerson.prototype.greet = function() {\n  return `Hello, my name is ${this.name}`;\n};\n\n// Creating instances\nconst john = new Person('John', 30);\nconsole.log(john.greet()); // \"Hello, my name is John\"\n\n// Prototype chain\nfunction Employee(name, age, jobTitle) {\n  Person.call(this, name, age);\n  this.jobTitle = jobTitle;\n}\n\n// Inheriting prototype\nEmployee.prototype = Object.create(Person.prototype);\nEmployee.prototype.constructor = Employee;\n\nEmployee.prototype.work = function() {\n  return `${this.name} is working as a ${this.jobTitle}`;\n};\n\n// Modern class syntax\nclass Animal {\n  constructor(name) {\n    this.name = name;\n  }\n  \n  speak() {\n    return `${this.name} makes a sound`;\n  }\n}\n\nclass Dog extends Animal {\n  constructor(name, breed) {\n    super(name);\n    this.breed = breed;\n  }\n  \n  speak() {\n    return `${this.name} barks`;\n  }\n}\n\nconst dog = new Dog('Buddy', 'Golden Retriever');\nconsole.log(dog.speak()); // \"Buddy barks\""
+        },
+        {
+          "id": "modules",
+          "title": "Modules",
+          "description": "ES6 modules, import/export, and module systems",
+          "details": "Modules allow you to organize code into reusable components. Learn about ES6 modules, CommonJS, and dynamic imports.",
+          "code": "// Named exports (export.js)\nexport const PI = 3.14159;\nexport function calculateArea(radius) {\n  return PI * radius * radius;\n}\nexport class Circle {\n  constructor(radius) {\n    this.radius = radius;\n  }\n}\n\n// Default export (export.js)\nexport default function greet(name) {\n  return `Hello, ${name}!`;\n}\n\n// Importing (import.js)\nimport greet, { PI, calculateArea, Circle } from './export.js';\nimport * as math from './math.js'; // Import all as namespace\n\n// Dynamic imports\nasync function loadModule() {\n  const module = await import('./dynamic-module.js');\n  module.doSomething();\n}\n\n// CommonJS (Node.js)\n// Exporting\nmodule.exports = function() {\n  return 'Hello from CommonJS';\n};\n\n// Importing\nconst greet = require('./greet.js');"
+        },
+        {
+          "id": "destructuring",
+          "title": "Destructuring",
+          "description": "Array and object destructuring patterns",
+          "details": "Destructuring allows you to extract values from arrays and objects into distinct variables. Learn about destructuring assignments and patterns.",
+          "code": "// Array destructuring\nconst [first, second, third] = [1, 2, 3];\nconsole.log(first, second, third); // 1 2 3\n\n// Skipping elements\nconst [first, , third] = [1, 2, 3];\nconsole.log(first, third); // 1 3\n\n// Rest operator in destructuring\nconst [first, ...rest] = [1, 2, 3, 4];\nconsole.log(first, rest); // 1 [2, 3, 4]\n\n// Object destructuring\nconst person = { name: 'John', age: 30, city: 'New York' };\nconst { name, age } = person;\nconsole.log(name, age); // 'John' 30\n\n// Renaming variables\nconst { name: fullName, age: years } = person;\nconsole.log(fullName, years); // 'John' 30\n\n// Default values\nconst { name, country = 'USA' } = person;\nconsole.log(name, country); // 'John' 'USA'\n\n// Nested destructuring\nconst user = {\n  name: 'Alice',\n  address: {\n    street: '123 Main St',\n    city: 'Boston'\n  }\n};\nconst { address: { city } } = user;\nconsole.log(city); // 'Boston'\n\n// Function parameter destructuring\nfunction greetPerson({ name, age = 25 }) {\n  return `Hello ${name}, you are ${age} years old`;\n}\nconsole.log(greetPerson({ name: 'Bob' })); // \"Hello Bob, you are 25 years old\""
+        },
+        {
+          "id": "spread-operator",
+          "title": "Spread Operator",
+          "description": "Understanding spread (...) operator usage",
+          "details": "The spread operator allows you to expand iterable elements into individual elements. Learn about spread in arrays, objects, and function calls.",
+          "code": "// Array spreading\nconst arr1 = [1, 2, 3];\nconst arr2 = [...arr1, 4, 5]; // [1, 2, 3, 4, 5]\n\n// Copying arrays\nconst original = [1, 2, 3];\nconst copy = [...original]; // [1, 2, 3]\n\n// Combining arrays\nconst combined = [...arr1, ...arr2]; // [1, 2, 3, 1, 2, 3, 4, 5]\n\n// Function arguments\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\nconst nums = [1, 2, 3, 4];\nconsole.log(sum(...nums)); // 10\n\n// Object spreading\nconst person = { name: 'John', age: 30 };\nconst employee = { ...person, job: 'Developer' };\n// { name: 'John', age: 30, job: 'Developer' }\n\n// Overriding properties\nconst updated = { ...person, age: 31 };\n// { name: 'John', age: 31 }\n\n// Nested objects (shallow copy)\nconst original = {\n  name: 'Alice',\n  address: { city: 'Boston' }\n};\nconst copy = { ...original };\ncopy.address.city = 'New York'; // Affects original!\n\n// String spreading\nconst str = 'hello';\nconst chars = [...str]; // ['h', 'e', 'l', 'l', 'o']"
+        },
+        {
+          "id": "rest-parameters",
+          "title": "Rest Parameters",
+          "description": "Understanding rest (...) parameters in functions",
+          "details": "Rest parameters allow you to represent an indefinite number of arguments as an array. Learn about rest parameters vs arguments object.",
+          "code": "// Basic rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\nconsole.log(sum(1, 2, 3, 4)); // 10\n\n// Mixed with regular parameters\nfunction greet(greeting, ...names) {\n  names.forEach(name => {\n    console.log(`${greeting}, ${name}!`);\n  });\n}\ngreet('Hello', 'Alice', 'Bob', 'Charlie');\n// \"Hello, Alice!\"\n// \"Hello, Bob!\"\n// \"Hello, Charlie!\"\n\n// Destructuring with rest\nconst [first, ...rest] = [1, 2, 3, 4];\nconsole.log(first, rest); // 1 [2, 3, 4]\n\n// Object rest\nconst { name, ...rest } = { name: 'John', age: 30, city: 'NYC' };\nconsole.log(name, rest); // 'John' { age: 30, city: 'NYC' }\n\n// Arrow function with rest\nconst multiply = (...numbers) => \n  numbers.reduce((product, num) => product * num, 1);\nconsole.log(multiply(2, 3, 4)); // 24\n\n// vs arguments object\nfunction oldStyle() {\n  console.log(arguments); // Arguments object (array-like)\n  console.log(Array.from(arguments)); // Convert to array\n}\n\nfunction newStyle(...args) {\n  console.log(args); // Real array\n}"
+        },
+        {
+          "id": "template-literals",
+          "title": "Template Literals",
+          "description": "String interpolation and multi-line strings",
+          "details": "Template literals provide an easy way to create strings with embedded expressions and multi-line support.",
+          "code": "// Basic template literals\nconst name = 'John';\nconst greeting = `Hello, ${name}!`;\nconsole.log(greeting); // \"Hello, John!\"\n\n// Multi-line strings\nconst multiline = `\n  This is a\n  multi-line\n  string.\n`;\nconsole.log(multiline);\n\n// Expressions in template literals\nconst price = 19.99;\nconst quantity = 3;\nconst total = `Total: $${(price * quantity).toFixed(2)}`;\nconsole.log(total); // \"Total: $59.97\"\n\n// Function calls in templates\nfunction capitalize(str) {\n  return str.charAt(0).toUpperCase() + str.slice(1);\n}\nconst message = `Welcome, ${capitalize('john')}!`;\nconsole.log(message); // \"Welcome, John!\"\n\n// Conditional expressions\nconst user = { name: 'Alice', isAdmin: true };\nconst role = `${user.isAdmin ? 'Admin' : 'User'}`;\nconsole.log(role); // \"Admin\"\n\n// Tagged template literals\nfunction highlight(strings, ...values) {\n  return strings.reduce((result, str, i) => {\n    const value = values[i] ? `<strong>${values[i]}</strong>` : '';\n    return result + str + value;\n  }, '');\n}\n\nconst highlighted = highlight`Hello ${name}, welcome to ${'JavaScript'}!`;\nconsole.log(highlighted); // \"Hello <strong>John</strong>, welcome to <strong>JavaScript</strong>!\""
+        },
+        {
+          "id": "map-set",
+          "title": "Map & Set",
+          "description": "Understanding Map and Set data structures",
+          "details": "Map and Set are modern JavaScript data structures that provide efficient ways to store and manipulate collections of data.",
+          "code": "// Map - key-value pairs with any type as key\nconst userMap = new Map();\nuserMap.set('user1', { name: 'John', age: 30 });\nuserMap.set('user2', { name: 'Jane', age: 25 });\nconsole.log(userMap.get('user1')); // { name: 'John', age: 30 }\nconsole.log(userMap.size); // 2\n\n// Map methods\nuserMap.forEach((value, key) => console.log(key, value));\nfor (const [key, value] of userMap) {\n  console.log(key, value);\n}\n\n// Set - unique values\nconst uniqueNumbers = new Set([1, 2, 3, 3, 2, 1]);\nuniqueNumbers.add(4);\nconsole.log(uniqueNumbers); // Set {1, 2, 3, 4}\n\n// Set operations\nconst set1 = new Set([1, 2, 3]);\nconst set2 = new Set([3, 4, 5]);\nconst union = new Set([...set1, ...set2]); // {1, 2, 3, 4, 5}\nconst intersection = new Set([...set1].filter(x => set2.has(x))); // {3}\nconst difference = new Set([...set1].filter(x => !set2.has(x))); // {1, 2}\n\n// WeakMap and WeakSet (garbage collected)\nconst weakMap = new WeakMap();\nconst weakSet = new WeakSet();\n\n// Map vs Object performance\nconst obj = {};\nconst map = new Map();\nconsole.time('object');\nfor (let i = 0; i < 10000; i++) {\n  obj[i] = i;\n  map.set(i, i);\n}\nconsole.timeEnd('Object');\nconsole.time('Map');\nfor (let i = 0; i < 10000; i++) {\n  obj[i];\n  map.get(i);\n}\nconsole.timeEnd('Map');"
+        },
+        {
+          "id": "bigint",
+          "title": "BigInt",
+          "description": "Working with large integers beyond Number limits",
+          "details": "BigInt is a built-in object for working with integers larger than Number.MAX_SAFE_INTEGER. Learn about BigInt operations and conversions.",
+          "code": "// Creating BigInt\nconst big1 = 123n;\nconst big2 = BigInt(456);\nconst big3 = BigInt('7890123456789012345678901234567890');\n\n// BigInt operations\nconst sum = big1 + big2n; // 579n\nconst product = big1 * big2n; // 56088n\nconst division = big1 / big2n; // 0n (integer division)\n\n// Comparison with regular numbers\nconsole.log(123n === 123); // false (different types)\nconsole.log(123n == 123); // true (loose equality)\n\n// BigInt with Math operations\nconst big = 123456789012345678901234567890n;\nconsole.log(big + 1n); // 1234567890123456789012345678901234567891n\nconsole.log(big * 2n); // 2469135780246913578024691234567890n\n\n// Practical use: large IDs\nconst userId = 9007199254740992n;\nconst productId = 123456789012345678901234567890n;\n\n// Converting to Number (be careful with overflow)\nconst num = Number(bigInt);\nif (num > Number.MAX_SAFE_INTEGER) {\n  console.log('Too large for regular operations');\n}"
+        },
+        {
+          "id": "optional-chaining",
+          "title": "Optional Chaining",
+          "description": "Understanding optional chaining and nullish coalescing",
+          "details": "Optional chaining allows safe property access on potentially null/undefined values. Learn about ?. operator and nullish coalescing.",
+          "code": "// Optional chaining (?.)\nconst user = {\n  name: 'John',\n  address: {\n    city: 'Boston',\n    country: 'USA'\n  }\n};\n\n// Safe property access\nconst city = user?.address?.city; // 'Boston'\nconst zipCode = user?.address?.zipCode; // undefined\n\n// Method chaining\nconst upperName = user?.name?.toUpperCase(); // 'JOHN'\n\n// Deep optional chaining\nconst street = user?.address?.street?.name; // undefined if any part is missing\n\n// Nullish coalescing (??)\nconst displayName = user?.name ?? 'Guest';\nconst settings = user?.settings?.theme ?? 'light';\n\n// Combining with optional chaining\nconst message = user?.profile?.bio?.length > 100 \n  ? `${user.profile.bio.substring(0, 100)}...` \n  : user?.profile?.bio ?? 'No bio available';\n\n// Practical example: API response\nconst apiResponse = {\n  data: null,\n  message: 'Success'\n};\n\nconst userName = apiResponse.data?.user?.name ?? 'Unknown User';"
+        },
+        {
+          "id": "proxy-reflect",
+          "title": "Proxy & Reflect",
+          "description": "Understanding Proxy and Reflect APIs",
+          "details": "Proxy and Reflect provide powerful metaprogramming capabilities. Learn about creating object proxies and reflection utilities.",
+          "code": "// Basic Proxy\nconst handler = {\n  get: function(target, prop) {\n    console.log(`Getting ${prop}`);\n    return target[prop];\n  },\n  set: function(target, prop, value) {\n    console.log(`Setting ${prop} to ${value}`);\n    target[prop] = value;\n    return true;\n  }\n};\n\nconst proxy = new Proxy({}, handler);\nproxy.name = 'John'; // Calls setter\nconsole.log(proxy.name); // Calls getter\n\n// Proxy for validation\nconst validator = {\n  set: function(obj, prop, value) {\n    if (prop === 'age' && (typeof value !== 'number' || value < 0)) {\n      throw new Error('Invalid age');\n    }\n    obj[prop] = value;\n    return true;\n  }\n};\n\nconst userProxy = new Proxy({}, validator);\nuserProxy.age = 25; // OK\nuserProxy.age = -5; // Error: Invalid age\n\n// Reflect API\nconst obj = { name: 'John', age: 30 };\n\n// Reflect.get - safe property access\nconst name = Reflect.get(obj, 'name');\nconst age = Reflect.get(obj, 'age', 'default');\n\n// Reflect.has - check property existence\nconsole.log(Reflect.has(obj, 'name')); // true\nconsole.log(Reflect.has(obj, 'email')); // false\n\n// Reflect.ownKeys - get all properties\nconst keys = Reflect.ownKeys(obj);\nconsole.log(keys); // ['name', 'age']\n\n// Reflect.apply - call function with arguments\nfunction greet(greeting, name) {\n  console.log(`${greeting}, ${name}!`);\n}\n\nReflect.apply(greet, null, ['Hello', 'John']); // \"Hello, John!\"\n\n// Reflect.construct - create instance\nfunction Person(name, age) {\n  this.name = name;\n  this.age = age;\n}\n\nconst person = Reflect.construct(Person, ['Alice', 30]);"
+        },
+        {
+          "id": "regular-expressions",
+          "title": "Regular Expressions",
+          "description": "Understanding regex patterns and string manipulation",
+          "details": "Regular expressions provide powerful pattern matching capabilities for text processing and validation.",
+          "code": "// Basic regex patterns\nconst pattern = /\\d+/; // One or more digits\nconst emailPattern = /^[\\w.-]+@[\\w.-]+\\.[a-zA-Z]{2,}$/; // Email validation\nconst phonePattern = /\\(\\d{3}\\) \\d{3}-\\d{4}/; // Phone number format\n\n// Regex methods\nconst text = 'Hello World 123';\nconsole.log(pattern.test(text)); // true (contains digits)\nconsole.log(emailPattern.test('user@example.com')); // true\nconsole.log(emailPattern.test('invalid.email')); // false\n\n// String methods with regex\nconst cleaned = text.replace(/[^a-zA-Z]/g, ''); // Remove non-letters\nconst words = text.split(/\\s+/); // Split by whitespace\n\n// Match and capture groups\nconst datePattern = /(\\d{4})-(\\d{2})-(\\d{2})/;\nconst match = '2023-12-25'.match(datePattern);\nconsole.log(match[0]); // '2023-12-25'\nconsole.log(match[1]); // '12'\nconsole.log(match[2]); // '25'\n\n// Regex flags\nconst caseInsensitive = /hello/i; // Case insensitive\nconst global = /pattern/g; // Global search\nconst multiline = /pattern/m; // Multiline mode\n\n// Practical examples\nconst extractNumbers = (str) => str.match(/\\d+/g) || [];\nconst validatePassword = (pwd) => /^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}$/.test(pwd);"
+        },
+        {
+          "id": "date-time",
+          "title": "Date & Time",
+          "description": "Working with dates, times, and time zones",
+          "details": "JavaScript provides Date and Time APIs for handling temporal data. Learn about date creation, formatting, and manipulation.",
+          "code": "// Creating dates\nconst now = new Date(); // Current date and time\nconst specific = new Date('2023-12-25T10:30:00'); // Specific date\nconst fromTimestamp = new Date(1672531200000); // From timestamp\n\n// Date components\nconst date = new Date();\nconst year = date.getFullYear(); // 2023\nconst month = date.getMonth(); // 0-11 (January)\nconst day = date.getDate(); // 1-31\nconst hours = date.getHours(); // 0-23\nconst minutes = date.getMinutes(); // 0-59\nconst seconds = date.getSeconds(); // 0-59\n\n// Date formatting\nconst options = { \n  weekday: 'long', \n  year: 'numeric', \n  month: 'long', \n  day: 'numeric'\n};\nconsole.log(date.toLocaleDateString('en-US', options)); // 'December 25, 2023'\nconsole.log(date.toISOString()); // '2023-12-25T00:00:00.000Z'\n\n// Date manipulation\nconst tomorrow = new Date();\ntomorrow.setDate(date.getDate() + 1); // Add one day\nconst nextWeek = new Date();\nnextWeek.setDate(date.getDate() + 7); // Add one week\n\n// Time calculations\nconst start = Date.now();\nconst end = Date.now();\nconst elapsed = end - start; // Milliseconds\nconst seconds = Math.floor(elapsed / 1000); // Convert to seconds\n\n// Time zones\nconst utcDate = new Date();\nconst localDate = new Date(utcDate.getTime() + utcDate.getTimezoneOffset() * 60000);"
+        },
+        {
+          "id": "json",
+          "title": "JSON",
+          "description": "Understanding JSON serialization and data interchange",
+          "details": "JSON (JavaScript Object Notation) is the standard format for data interchange. Learn about serialization, parsing, and data manipulation.",
+          "code": "// JSON serialization\nconst user = { name: 'John', age: 30, isAdmin: false };\nconst jsonString = JSON.stringify(user); // Serialize to JSON string\nconsole.log(jsonString); // '{\"name\":\"John\",\"age\":30,\"isAdmin\":false}'\n\n// JSON with replacer function\nconst sensitiveData = { password: 'secret123', token: 'abc123' };\nconst safeJson = JSON.stringify(sensitiveData, (key, value) => {\n  if (key === 'password' || key === 'token') {\n    return undefined; // Exclude sensitive data\n  }\n  return value;\n});\n\n// JSON parsing\nconst data = '{\"name\":\"Alice\",\"age\":25}';\nconst parsed = JSON.parse(data);\nconsole.log(parsed.name); // 'Alice'\nconsole.log(parsed.age); // 25\n\n// Error handling\ntry {\n  const parsed = JSON.parse(invalidJson);\n} catch (error) {\n  console.error('JSON parsing error:', error.message);\n}\n\n// Working with arrays and objects\nconst users = [\n  { id: 1, name: 'John' },\n  { id: 2, name: 'Jane' }\n];\nconst usersJson = JSON.stringify(users, null, 2); // Pretty print with 2-space indentation\n\n// Deep cloning\nconst original = { nested: { data: [1, 2, 3] } };\nconst cloned = JSON.parse(JSON.stringify(original)); // Deep clone"
+        },
+        {
+          "id": "internationalization",
+          "title": "Internationalization (i18n)",
+          "description": "Building multilingual applications with locale-aware formatting",
+          "details": "Internationalization allows your application to support multiple languages and regions. Learn about locale-specific formatting and cultural considerations.",
+          "code": "// Locale detection\nconst userLocale = navigator.language || 'en-US'; // 'en-US'\nconst browserLocale = navigator.languages?.[0] || 'en'; // ['en-US', 'en']\n\n// Number formatting\nconst number = 1234567.89;\nconsole.log(number.toLocaleString('en-US')); // '1,234,567.89'\nconsole.log(number.toLocaleString('de-DE')); // '1.234.567,89'\nconsole.log(number.toLocaleString('ja-JP')); // Japanese formatting\n\n// Currency formatting\nconst price = 19.99;\nconsole.log(price.toLocaleString('en-US', { style: 'currency', currency: 'USD' })); // '$19.99'\nconsole.log(price.toLocaleString('en-GB', { style: 'currency', currency: 'GBP' })); // '£19.99'\n\n// Date formatting\nconst date = new Date();\nconsole.log(date.toLocaleDateString('en-US')); // '12/25/2023'\nconsole.log(date.toLocaleDateString('fr-FR')); // '25/12/2023'\n\n// Time formatting\nconst date = new Date();\nconsole.log(date.toLocaleTimeString('en-US')); // '2:30:00 PM'\nconsole.log(date.toLocaleTimeString('es-ES')); // '14:30:00'\n\n// Relative time formatting\nconst rtf = new Intl.RelativeTimeFormat('en-US', { numeric: 'auto' });\nconst now = new Date();\nconst yesterday = new Date(now.getTime() - 86400000); // 1 day ago\nconsole.log(rtf.format(yesterday)); // 'yesterday'\nconsole.log(rtf.format(now)); // 'now'\n\n// Pluralization\nconst count = 1;\nconsole.log(new Intl.PluralRules('en-US').select(count, { one: '1 item', other: '# items' })); // '1 item'\nconsole.log(new Intl.PluralRules('en-US').select(count, { one: '1 item', other: '# items' })); // '# items'"
+        },
+        {
+          "id": "async-programming",
+          "title": "Asynchronous Programming",
+          "description": "Understanding asynchronous JavaScript, callbacks, promises, and async/await",
+          "details": "Asynchronous operations don't block the main thread. Learn about callbacks, promises, async/await, and handling asynchronous operations.",
+          "code": "// Callbacks\nsetTimeout(function() { ... }, 1000); // Delayed execution\n\n// Promises\nnew Promise((resolve, reject) => { ... }); // Create promise\npromise.then(result => console.log(result)).catch(error => console.error(error));\n\n// Async/await\nasync function fetchData() {\n  const data = await fetch('/api/data'); // Wait for promise\n  return data;\n}"
+        }
+      ]
+    },
+    {
+      "id": "control-flow",
+      "title": "Control Flow",
+      "icon": "git-branch-outline",
+      "topics": [
+        {
+          "id": "if-statements",
+          "title": "if Statements",
+          "description": "Conditional execution with if, else if, else",
+          "details": "Conditional statements allow you to execute different code blocks based on different conditions.",
+          "code": "// Basic if statement\nlet age = 18;\n\nif (age >= 18) {\n  console.log('You are an adult');\n}\n\n// if-else statement\nif (age >= 18) {\n  console.log('You are an adult');\n} else {\n  console.log('You are a minor');\n}\n\n// if-else if-else statement\nlet score = 85;\n\nif (score >= 90) {\n  console.log('Grade: A');\n} else if (score >= 80) {\n  console.log('Grade: B');\n} else if (score >= 70) {\n  console.log('Grade: C');\n} else {\n  console.log('Grade: F');\n}\n\n// Nested if statements\nlet weather = 'sunny';\nlet temperature = 25;\n\nif (weather === 'sunny') {\n  if (temperature > 20) {\n    console.log('Perfect day for a walk!');\n  }\n}"
+        },
+        {
+          "id": "switch-statements",
+          "title": "switch Statements",
+          "description": "Multiple condition handling with switch case",
+          "details": "Switch statements provide a cleaner way to handle multiple conditions compared to multiple if-else statements.",
+          "code": "// Basic switch statement\nlet day = 'Monday';\n\nswitch (day) {\n  case 'Monday':\n    console.log('Start of the work week');\n    break;\n  case 'Friday':\n    console.log('End of the work week');\n    break;\n  case 'Saturday':\n  case 'Sunday':\n    console.log('Weekend!');\n    break;\n  default:\n    console.log('Regular day');\n}\n\n// Switch with expressions\nlet grade = 'A';\n\nswitch (grade) {\n  case 'A':\n  case 'B':\n    console.log('Good job!');\n    break;\n  case 'C':\n    console.log('Need improvement');\n    break;\n  default:\n    console.log('Invalid grade');\n}\n\n// Using return in switch\nfunction getDayType(day) {\n  switch (day) {\n    case 'Saturday':\n    case 'Sunday':\n      return 'Weekend';\n    default:\n      return 'Weekday';\n  }\n}"
+        },
+        {
+          "id": "for-loops",
+          "title": "for Loops",
+          "description": "Traditional for loops and for...in, for...of",
+          "details": "JavaScript provides several ways to iterate over data structures including traditional for loops, for...in loops, and for...of loops.",
+          "code": "// Traditional for loop\nfor (let i = 0; i < 5; i++) {\n  console.log(i); // 0, 1, 2, 3, 4\n}\n\n// for...in loop (iterates over object properties)\nlet person = {\n  name: 'John',\n  age: 30,\n  city: 'New York'\n};\n\nfor (let key in person) {\n  console.log(key + ': ' + person[key]);\n}\n\n// for...of loop (iterates over iterable objects)\nlet fruits = ['apple', 'banana', 'orange'];\n\nfor (let fruit of fruits) {\n  console.log(fruit);\n}\n\n// for...of with string\nfor (let char of 'Hello') {\n  console.log(char);\n}\n\n// Looping over array indices\nfor (let i in fruits) {\n  console.log(i + ': ' + fruits[i]);\n}"
+        },
+        {
+          "id": "while-loops",
+          "title": "while Loops",
+          "description": "While and do-while loop structures",
+          "details": "While loops execute code as long as a condition is true. Do-while loops execute at least once before checking the condition.",
+          "code": "// while loop\nlet count = 0;\nwhile (count < 5) {\n  console.log(count);\n  count++; // Important: increment to avoid infinite loop\n}\n\n// do-while loop (executes at least once)\nlet num = 0;\ndo {\n  console.log(num);\n  num++;\n} while (num < 3);\n\n// Practical example: validating input\nlet userInput;\ndo {\n  userInput = prompt('Enter a number greater than 0:');\n} while (userInput <= 0 || isNaN(userInput));\n\n// Infinite loop with break\nlet i = 0;\nwhile (true) {\n  console.log(i);\n  i++;\n  if (i >= 10) break;\n}"
+        },
+        {
+          "id": "loop-control",
+          "title": "break and continue",
+          "description": "Loop control statements",
+          "details": "Break and continue statements control the flow of loops. Break exits the loop entirely, while continue skips to the next iteration.",
+          "code": "// Using break to exit loop\nfor (let i = 0; i < 10; i++) {\n  if (i === 5) {\n    break; // Exit loop when i is 5\n  }\n  console.log(i); // 0, 1, 2, 3, 4\n}\n\n// Using continue to skip iteration\nfor (let i = 0; i < 10; i++) {\n  if (i % 2 === 0) {\n    continue; // Skip even numbers\n  }\n  console.log(i); // 1, 3, 5, 7, 9\n}\n\n// Labeled loops with break\nouter: for (let i = 0; i < 3; i++) {\n  for (let j = 0; j < 3; j++) {\n    if (i === 1 && j === 1) {\n      break outer; // Exit both loops\n    }\n    console.log(i, j);\n  }\n}\n\n// Finding first match\nlet numbers = [1, 3, 5, 7, 9];\nlet target = 5;\nlet found = false;\n\nfor (let num of numbers) {\n  if (num === target) {\n    found = true;\n    break;\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": "Functions",
+      "icon": "library-outline",
+      "topics": [
+        {
+          "id": "function-declaration",
+          "title": "Function Declaration",
+          "description": "Traditional function declarations",
+          "details": "Function declarations are hoisted and can be called before they are defined in the code.",
+          "code": "// Basic function declaration\nfunction greet(name) {\n  return 'Hello, ' + name + '!';\n}\n\nconsole.log(greet('John')); // 'Hello, John!'\n\n// Function with default parameters (ES6+)\nfunction greetWithDefault(name = 'Guest') {\n  return 'Hello, ' + name + '!';\n}\n\nconsole.log(greetWithDefault()); // 'Hello, Guest!'\nconsole.log(greetWithDefault('Jane')); // 'Hello, Jane!'\n\n// Function with multiple parameters\nfunction calculateArea(length, width) {\n  return length * width;\n}\n\nconsole.log(calculateArea(5, 3)); // 15\n\n// Function with rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\n\nconsole.log(sum(1, 2, 3, 4, 5)); // 15"
+        },
+        {
+          "id": "function-expression",
+          "title": "Function Expression",
+          "description": "Function expressions and anonymous functions",
+          "details": "Function expressions are not hoisted and must be defined before they are used. They can be anonymous or named.",
+          "code": "// Anonymous function expression\nconst greet = function(name) {\n  return 'Hello, ' + name + '!';\n};\n\nconsole.log(greet('John')); // 'Hello, John!'\n\n// Named function expression\nconst calculate = function multiply(a, b) {\n  return a * b;\n};\n\nconsole.log(calculate(5, 3)); // 15\n// multiply(5, 3); // ReferenceError: multiply is not defined\n\n// Function as argument\nfunction executeOperation(a, b, operation) {\n  return operation(a, b);\n}\n\nconst add = function(x, y) { return x + y; };\nconst multiply = function(x, y) { return x * y; };\n\nconsole.log(executeOperation(5, 3, add));      // 8\nconsole.log(executeOperation(5, 3, multiply));  // 15\n\n// Immediately Invoked Function Expression (IIFE)\n(function() {\n  console.log('This runs immediately!');\n})();"
+        },
+        {
+          "id": "arrow-functions",
+          "title": "Arrow Functions",
+          "description": "ES6 arrow function syntax",
+          "details": "Arrow functions provide a more concise syntax and have different 'this' binding compared to regular functions.",
+          "code": "// Basic arrow function\nconst greet = (name) => 'Hello, ' + name + '!';\nconsole.log(greet('John')); // 'Hello, John!'\n\n// Arrow function with multiple parameters\nconst add = (a, b) => a + b;\nconsole.log(add(5, 3)); // 8\n\n// Arrow function with multiple statements\nconst calculate = (a, b) => {\n  const sum = a + b;\n  const product = a * b;\n  return { sum, product };\n};\n\nconsole.log(calculate(5, 3)); // { sum: 8, product: 15 }\n\n// Arrow function and 'this' binding\nconst person = {\n  name: 'John',\n  age: 30,\n  // Regular function: 'this' refers to person\n  greetRegular: function() {\n    setTimeout(function() {\n      console.log('Regular: Hello, ' + this.name); // undefined\n    }, 100);\n  },\n  // Arrow function: 'this' inherits from outer scope\n  greetArrow: function() {\n    setTimeout(() => {\n      console.log('Arrow: Hello, ' + this.name); // 'John'\n    }, 100);\n  }\n};"
+        },
+        {
+          "id": "parameters-arguments",
+          "title": "Parameters and Arguments",
+          "description": "Function parameters, default values, and rest parameters",
+          "details": "JavaScript functions can accept parameters, have default values, and use rest parameters to handle variable numbers of arguments.",
+          "code": "// Basic parameters\nfunction greet(name, age) {\n  return name + ' is ' + age + ' years old';\n}\n\nconsole.log(greet('John', 25)); // 'John is 25 years old'\n\n// Default parameters\nfunction greetWithDefaults(name = 'Guest', age = 'unknown') {\n  return name + ' is ' + age + ' years old';\n}\n\nconsole.log(greetWithDefaults()); // 'Guest is unknown years old'\nconsole.log(greetWithDefaults('Jane')); // 'Jane is unknown years old'\n\n// Rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\n\nconsole.log(sum(1, 2, 3, 4, 5)); // 15\nconsole.log(sum(10, 20)); // 30\n\n// Mixed parameters and rest\nfunction calculate(operation, ...numbers) {\n  if (operation === 'sum') {\n    return numbers.reduce((a, b) => a + b, 0);\n  } else if (operation === 'multiply') {\n    return numbers.reduce((a, b) => a * b, 1);\n  }\n}\n\nconsole.log(calculate('sum', 1, 2, 3)); // 6\nconsole.log(calculate('multiply', 2, 3, 4)); // 24"
+        },
+        {
+          "id": "return-values",
+          "title": "Return Values",
+          "description": "Function return statements and multiple returns",
+          "details": "Functions can return values using the return statement. Functions without explicit return return undefined.",
+          "code": "// Single return value\nfunction add(a, b) {\n  return a + b;\n}\n\nconsole.log(add(5, 3)); // 8\n\n// Multiple return statements\nfunction getGrade(score) {\n  if (score >= 90) return 'A';\n  if (score >= 80) return 'B';\n  if (score >= 70) return 'C';\n  if (score >= 60) return 'D';\n  return 'F';\n}\n\nconsole.log(getGrade(85)); // 'B'\n\n// Returning objects\nfunction createPerson(name, age) {\n  return {\n    name: name,\n    age: age,\n    greet: function() {\n      return 'Hello, I\\'m ' + this.name;\n    }\n  };\n}\n\nconst person = createPerson('John', 30);\nconsole.log(person.greet()); // 'Hello, I'm John'\n\n// Returning arrays\nfunction getEvenNumbers(max) {\n  const evens = [];\n  for (let i = 0; i <= max; i += 2) {\n    evens.push(i);\n  }\n  return evens;\n}\n\nconsole.log(getEvenNumbers(10)); // [0, 2, 4, 6, 8, 10]\n\n// Early return for validation\nfunction divide(a, b) {\n  if (b === 0) {\n    return 'Cannot divide by zero';\n  }\n  return a / b;\n}"
+        },
+        {
+          "id": "higher-order-functions",
+          "title": "Higher-Order Functions",
+          "description": "Functions that accept or return other functions",
+          "details": "Higher-order functions are functions that take other functions as arguments or return functions as results.",
+          "code": "// Function that takes a function as argument\nfunction applyOperation(a, b, operation) {\n  return operation(a, b);\n}\n\nconst add = (x, y) => x + y;\nconst multiply = (x, y) => x * y;\n\nconsole.log(applyOperation(5, 3, add));      // 8\nconsole.log(applyOperation(5, 3, multiply));  // 15\n\n// Function that returns a function\nfunction createMultiplier(factor) {\n  return function(number) {\n    return number * factor;\n  };\n}\n\nconst double = createMultiplier(2);\nconst triple = createMultiplier(3);\n\nconsole.log(double(5)); // 10\nconsole.log(triple(5)); // 15\n\n// Array higher-order functions\nconst numbers = [1, 2, 3, 4, 5];\n\n// map: transforms each element\nconst doubled = numbers.map(x => x * 2);\nconsole.log(doubled); // [2, 4, 6, 8, 10]\n\n// filter: selects elements that meet a condition\nconst evens = numbers.filter(x => x % 2 === 0);\nconsole.log(evens); // [2, 4]\n\n// reduce: combines elements into single value\nconst sum = numbers.reduce((acc, x) => acc + x, 0);\nconsole.log(sum); // 15"
+        },
+        {
+          "id": "closures",
+          "title": "Closures",
+          "description": "Understanding closures and lexical scope",
+          "details": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has returned.",
+          "code": "// Basic closure example\nfunction outerFunction(x) {\n  // This variable is in the outer scope\n  let outerVariable = x;\n  \n  // Inner function has access to outerVariable\n  function innerFunction() {\n    return outerVariable;\n  }\n  \n  return innerFunction;\n}\n\nconst myClosure = outerFunction(10);\nconsole.log(myClosure()); // 10 (still has access to outerVariable)\n\n// Practical closure: counter\nfunction createCounter() {\n  let count = 0;\n  \n  return {\n    increment: function() {\n      count++;\n      return count;\n    },\n    decrement: function() {\n      count--;\n      return count;\n    },\n    getCount: function() {\n      return count;\n    }\n  };\n}\n\nconst counter = createCounter();\nconsole.log(counter.increment()); // 1\nconsole.log(counter.increment()); // 2\nconsole.log(counter.getCount());   // 2\nconsole.log(counter.decrement()); // 1\n\n// Closure in loops (common pitfall)\nfunction createFunctions() {\n  const functions = [];\n  \n  for (let i = 0; i < 3; i++) {\n    functions.push(function() {\n      return i; // 'let' creates a new binding each iteration\n    });\n  }\n  \n  return functions;\n}\n\nconst funcs = createFunctions();\nconsole.log(funcs[0]()); // 0\nconsole.log(funcs[1]()); // 1\nconsole.log(funcs[2]()); // 2"
+        },
+        {
+          "id": "recursion",
+          "title": "Recursion",
+          "description": "Recursive functions and base cases",
+          "details": "Recursion is a technique where a function calls itself to solve a problem by breaking it down into smaller subproblems.",
+          "code": "// Basic recursion: factorial\nfunction factorial(n) {\n  // Base case\n  if (n <= 1) {\n    return 1;\n  }\n  // Recursive case\n  return n * factorial(n - 1);\n}\n\nconsole.log(factorial(5)); // 120 (5 * 4 * 3 * 2 * 1)\n\n// Fibonacci sequence\nfunction fibonacci(n) {\n  // Base cases\n  if (n <= 1) {\n    return n;\n  }\n  // Recursive case\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nconsole.log(fibonacci(7)); // 13\n\n// Recursive tree traversal\nfunction traverseTree(node, result = []) {\n  if (!node) return result;\n  \n  // Process current node\n  result.push(node.value);\n  \n  // Recursively traverse children\n  if (node.left) traverseTree(node.left, result);\n  if (node.right) traverseTree(node.right, result);\n  \n  return result;\n}\n\n// Example tree\nconst tree = {\n  value: 1,\n  left: { value: 2, left: { value: 4 }, right: { value: 5 } },\n  right: { value: 3, left: { value: 6 }, right: { value: 7 } }\n};\n\nconsole.log(traverseTree(tree)); // [1, 2, 4, 5, 3, 6, 7]"
+        }
+      ]
+    },
+    {
+      "id": "es6-features",
+      "title": "ES6+ Features",
+      "icon": "star-outline",
+      "topics": [
+        {
+          "id": "let-const",
+          "title": "let and const",
+          "description": "Block-scoped variable declarations",
+          "details": "ES6 introduced let and const for block-scoped variable declarations, replacing var in modern JavaScript.",
+          "code": "// let - block scoped, can be reassigned\nlet age = 25;\nage = 26;\n\n// const - block scoped, cannot be reassigned\nconst PI = 3.14159;\n// PI = 3.14; // Error: Assignment to constant variable\n\n// Block scope demonstration\nif (true) {\n  let blockVar = 'block scoped';\n  const blockConst = 'also block scoped';\n}\n// console.log(blockVar); // ReferenceError: blockVar is not defined"
+        },
+        {
+          "id": "template-strings",
+          "title": "Template Strings",
+          "description": "String interpolation and multi-line strings",
+          "details": "Template literals provide an easy way to create strings with embedded expressions and multi-line support.",
+          "code": "// Basic template literals\nconst name = 'John';\nconst greeting = `Hello, ${name}!`;\n\n// Multi-line strings\nconst multiline = `\n  This is a\n  multi-line\n  string.\n`;\n\n// Expressions in template literals\nconst price = 19.99;\nconst quantity = 3;\nconst total = `Total: $${(price * quantity).toFixed(2)}`;\n\n// Tagged template literals\nfunction highlight(strings, ...values) {\n  return strings.reduce((result, str, i) => {\n    const value = values[i] ? `<strong>${values[i]}</strong>` : '';\n    return result + str + value;\n  }, '');\n}"
+        },
+        {
+          "id": "destructuring",
+          "title": "Destructuring Assignment",
+          "description": "Extract values from arrays and objects",
+          "details": "Destructuring allows you to extract values from arrays and objects into distinct variables.",
+          "code": "// Array destructuring\nconst [first, second, third] = [1, 2, 3];\n\n// Object destructuring\nconst person = { name: 'John', age: 30 };\nconst { name, age } = person;\n\n// Renaming variables\nconst { name: fullName, age: years } = person;\n\n// Default values\nconst { name, country = 'USA' } = person;\n\n// Nested destructuring\nconst user = {\n  name: 'Alice',\n  address: {\n    city: 'Boston',\n    state: 'MA'\n  }\n};\nconst { address: { city } } = user;"
+        },
+        {
+          "id": "spread-rest",
+          "title": "Spread and Rest Operators",
+          "description": "Understanding ... operator for spreading and resting",
+          "details": "The spread operator expands iterable elements, while rest parameters collect multiple elements.",
+          "code": "// Spread operator with arrays\nconst arr1 = [1, 2, 3];\nconst arr2 = [...arr1, 4, 5]; // [1, 2, 3, 4, 5]\n\n// Spread operator with objects\nconst person = { name: 'John', age: 30 };\nconst employee = { ...person, job: 'Developer' };\n\n// Rest parameters\nfunction sum(...numbers) {\n  return numbers.reduce((total, num) => total + num, 0);\n}\nconsole.log(sum(1, 2, 3, 4, 5)); // 15\n\n// Rest in destructuring\nconst [first, ...rest] = [1, 2, 3, 4, 5];\nconsole.log(first, rest); // 1 [2, 3, 4, 5]"
+        }
+      ]
+    },
+    {
+      "id": "async-javascript",
+      "title": "Asynchronous JavaScript",
+      "icon": "time-outline",
+      "topics": [
+        {
+          "id": "callbacks",
+          "title": "Callbacks",
+          "description": "Understanding callback functions and callback hell",
+          "details": "Callbacks are functions passed as arguments to other functions, commonly used in asynchronous operations.",
+          "code": "// Basic callback\nfunction greet(name, callback) {\n  console.log('Hello, ' + name);\n  callback();\n}\n\ngreet('John', function() {\n  console.log('Callback executed!');\n});\n\n// Asynchronous callback\nfunction fetchData(callback) {\n  setTimeout(function() {\n    callback('Data received');\n  }, 1000);\n}\n\nfetchData(function(data) {\n  console.log(data);\n});\n\n// Callback hell (pyramid of doom)\ngetData(function(a) {\n  getMoreData(a, function(b) {\n    getMoreData(b, function(c) {\n      getMoreData(c, function(d) {\n        console.log(d);\n      });\n    });\n  });\n});"
+        },
+        {
+          "id": "promises",
+          "title": "Promises",
+          "description": "Understanding Promises, then, catch, and finally",
+          "details": "Promises represent the eventual completion (or failure) of an asynchronous operation and its resulting value.",
+          "code": "// Creating a promise\nconst promise = new Promise(function(resolve, reject) {\n  setTimeout(function() {\n    resolve('Success!');\n  }, 1000);\n});\n\n// Using then and catch\npromise\n  .then(function(result) {\n    console.log(result);\n  })\n  .catch(function(error) {\n    console.error(error);\n  });\n\n// Promise chaining\nfetch('/api/user/1')\n  .then(response => response.json())\n  .then(user => fetch(`/api/posts/${user.id}`))\n  .then(response => response.json())\n  .then(posts => console.log(posts))\n  .catch(error => console.error('Error:', error));\n\n// Promise methods\nPromise.all([promise1, promise2, promise3])\n  .then(results => console.log(results));\n\nPromise.race([promise1, promise2])\n  .then(result => console.log(result));"
+        },
+        {
+          "id": "async-await",
+          "title": "Async/Await",
+          "description": "Modern async programming with async/await",
+          "details": "Async/await is syntactic sugar built on top of Promises that makes asynchronous code look and behave more like synchronous code.",
+          "code": "// Basic async function\nasync function fetchData() {\n  const response = await fetch('/api/data');\n  const data = await response.json();\n  return data;\n}\n\n// Using async function\nfetchData().then(data => console.log(data));\n\n// Async function with error handling\nasync function getUserData(userId) {\n  try {\n    const user = await fetch(`/api/users/${userId}`);\n    const userData = await user.json();\n    return userData;\n  } catch (error) {\n    console.error('Error fetching user:', error);\n    throw error;\n  }\n}\n\n// Parallel async operations\nasync function fetchMultipleData() {\n  const [users, posts, comments] = await Promise.all([\n    fetch('/api/users'),\n    fetch('/api/posts'),\n    fetch('/api/comments')\n  ]);\n  \n  return {\n    users: await users.json(),\n    posts: await posts.json(),\n    comments: await comments.json()\n  };\n}"
+        }
+      ]
+    },
+    {
+      "id": "advanced-concepts",
+      "title": "Advanced Concepts",
+      "icon": "server-outline",
+      "topics": [
+        {
+          "id": "prototypes",
+          "title": "Prototypes and Inheritance",
+          "description": "Understanding prototype chain and inheritance",
+          "details": "JavaScript uses prototypal inheritance. Learn about prototype chains, constructor functions, and modern class syntax.",
+          "code": "// Constructor function\nfunction Person(name, age) {\n  this.name = name;\n  this.age = age;\n}\n\n// Adding methods to prototype\nPerson.prototype.greet = function() {\n  return `Hello, my name is ${this.name}`;\n};\n\n// Creating instances\nconst john = new Person('John', 30);\nconsole.log(john.greet());\n\n// Prototype chain\nfunction Employee(name, age, jobTitle) {\n  Person.call(this, name, age);\n  this.jobTitle = jobTitle;\n}\n\nEmployee.prototype = Object.create(Person.prototype);\nEmployee.prototype.constructor = Employee;\n\n// Modern class syntax\nclass Animal {\n  constructor(name) {\n    this.name = name;\n  }\n  \n  speak() {\n    return `${this.name} makes a sound`;\n  }\n}\n\nclass Dog extends Animal {\n  constructor(name, breed) {\n    super(name);\n    this.breed = breed;\n  }\n  \n  speak() {\n    return `${this.name} barks`;\n  }\n}"
+        },
+        {
+          "id": "this-keyword",
+          "title": "The 'this' Keyword",
+          "description": "Understanding 'this' binding in different contexts",
+          "details": "The 'this' keyword refers to different objects depending on how it's called: global object, object method, constructor, or explicit binding.",
+          "code": "// Global context\nconsole.log(this === window); // true in browser\n\n// Object method\nconst person = {\n  name: 'John',\n  greet: function() {\n    return `Hello, I'm ${this.name}`;\n  }\n};\nconsole.log(person.greet()); // 'Hello, I'm John'\n\n// Constructor function\nfunction Person(name) {\n  this.name = name;\n}\nconst john = new Person('John');\nconsole.log(john.name); // 'John'\n\n// Call, Apply, Bind\nconst person1 = { name: 'Alice' };\nconst person2 = { name: 'Bob' };\n\nfunction greet() {\n  return `Hello, I'm ${this.name}`;\n}\n\nconsole.log(greet.call(person1)); // 'Hello, I'm Alice'\nconsole.log(greet.apply(person2)); // 'Hello, I'm Bob'\n\nconst greetAlice = greet.bind(person1);\nconsole.log(greetAlice()); // 'Hello, I'm Alice'\n\n// Arrow function 'this'\nconst obj = {\n  name: 'Charlie',\n  greetRegular: function() {\n    setTimeout(function() {\n      console.log(`Regular: ${this.name}`); // undefined\n    }, 100);\n  },\n  greetArrow: function() {\n    setTimeout(() => {\n      console.log(`Arrow: ${this.name}`); // 'Charlie'\n    }, 100);\n  }\n};"
+        },
+        {
+          "id": "event-loop",
+          "title": "Event Loop",
+          "description": "Understanding JavaScript's event loop and concurrency model",
+          "details": "The event loop is the mechanism that allows JavaScript to perform non-blocking operations despite being single-threaded.",
+          "code": "// Synchronous vs Asynchronous\nconsole.log('Start');\n\nsetTimeout(function() {\n  console.log('Timeout callback');\n}, 0);\n\nPromise.resolve().then(function() {\n  console.log('Promise callback');\n});\n\nconsole.log('End');\n\n// Output order:\n// Start\n// End\n// Promise callback\n// Timeout callback\n\n// Microtasks vs Macrotasks\nconsole.log('Script start');\n\nsetTimeout(function() {\n  console.log('setTimeout - macrotask');\n}, 0);\n\nPromise.resolve()\n  .then(function() {\n    console.log('Promise 1 - microtask');\n  })\n  .then(function() {\n    console.log('Promise 2 - microtask');\n  });\n\nconsole.log('Script end');\n\n// Event loop phases:\n// 1. Timers (setTimeout, setInterval)\n// 2. I/O callbacks\n// 3. Poll phase\n// 4. Check phase (setImmediate)\n// 5. Close callbacks"
+        },
+        {
+          "id": "memory-management",
+          "title": "Memory Management",
+          "description": "Understanding garbage collection and memory leaks",
+          "details": "JavaScript uses automatic memory management with garbage collection. Understanding memory management helps prevent memory leaks.",
+          "code": "// Stack vs Heap\n// Primitive types (stack)\nlet a = 10;\nlet b = a;\nb = 20;\nconsole.log(a); // 10 (unchanged)\n\n// Objects (heap)\nlet obj1 = { name: 'John' };\nlet obj2 = obj1;\nobj2.name = 'Jane';\nconsole.log(obj1.name); // 'Jane' (changed)\n\n// Common memory leaks\n\n// 1. Global variables\nvar globalVar = {}; // Never garbage collected\n\n// 2. Timers\nlet element = document.getElementById('myElement');\nsetInterval(function() {\n  // If element is removed from DOM, this interval still holds reference\n  console.log(element);\n}, 1000);\n\n// 3. Closures\nfunction createLeakyFunction() {\n  let largeObject = { /* large data */ };\n  return function() {\n    // This closure keeps largeObject in memory even if not used\n    return 'Hello';\n  };\n}\n\n// 4. Event listeners\nelement.addEventListener('click', function handler() {\n  // If element is removed, listener still holds reference\n});\n\n// Preventing memory leaks\n// - Remove event listeners when not needed\n// - Clear intervals and timeouts\n// - Use weak references when appropriate\n// - Avoid unnecessary global variables"
+        }
+      ]
+    },
+    {
+      "id": "modern-javascript",
+      "title": "Modern JavaScript",
+      "icon": "rocket-outline",
+      "topics": [
+        {
+          "id": "modules",
+          "title": "ES6 Modules",
+          "description": "Import/Export and module systems",
+          "details": "ES6 modules provide a standardized way to organize and share code between files.",
+          "code": "// Named exports (math.js)\nexport const PI = 3.14159;\nexport function add(a, b) {\n  return a + b;\n}\nexport function multiply(a, b) {\n  return a * b;\n}\n\n// Default export (utils.js)\nexport default function formatDate(date) {\n  return date.toLocaleDateString();\n}\n\n// Importing (app.js)\nimport formatDate, { PI, add, multiply } from './utils.js';\nimport * as math from './math.js';\n\n// Dynamic imports\nasync function loadModule() {\n  const module = await import('./dynamic-module.js');\n  module.doSomething();\n}\n\n// Re-exporting\nexport { add, multiply } from './math.js';\nexport { default as formatDate } from './utils.js';"
+        },
+        {
+          "id": "generators",
+          "title": "Generators",
+          "description": "Understanding generator functions and yield",
+          "details": "Generators are functions that can be paused and resumed, allowing for lazy evaluation and custom iteration.",
+          "code": "// Basic generator\nfunction* numberGenerator() {\n  yield 1;\n  yield 2;\n  yield 3;\n}\n\nconst gen = numberGenerator();\nconsole.log(gen.next()); // { value: 1, done: false }\nconsole.log(gen.next()); // { value: 2, done: false }\nconsole.log(gen.next()); // { value: 3, done: false }\nconsole.log(gen.next()); // { value: undefined, done: true }\n\n// Generator with parameters\nfunction* range(start, end) {\n  for (let i = start; i <= end; i++) {\n    yield i;\n  }\n}\n\nfor (const num of range(1, 5)) {\n  console.log(num); // 1, 2, 3, 4, 5\n}\n\n// Infinite generator\nfunction* fibonacci() {\n  let a = 0, b = 1;\n  while (true) {\n    yield a;\n    [a, b] = [b, a + b];\n  }\n}\n\nconst fib = fibonacci();\nconsole.log(fib.next().value); // 0\nconsole.log(fib.next().value); // 1\nconsole.log(fib.next().value); // 1\nconsole.log(fib.next().value); // 2\n\n// Generator for async operations\nfunction* fetchData() {\n  const users = yield fetch('/api/users');\n  const posts = yield fetch('/api/posts');\n  return { users, posts };\n}"
+        },
+        {
+          "id": "symbols",
+          "title": "Symbols",
+          "description": "Understanding Symbol primitive type",
+          "details": "Symbols are unique and immutable primitive values that can be used as object property keys.",
+          "code": "// Creating symbols\nconst sym1 = Symbol('description');\nconst sym2 = Symbol('description');\nconsole.log(sym1 === sym2); // false\n\n// Using symbols as object keys\nconst obj = {\n  [Symbol('id')]: 123,\n  [Symbol('name')]: 'John'\n};\n\n// Global symbols\nconst GLOBAL_SYM = Symbol.for('globalKey');\nconst sameGlobalSym = Symbol.for('globalKey');\nconsole.log(GLOBAL_SYM === sameGlobalSym); // true\n\n// Well-known symbols\nclass MyCollection {\n  *[Symbol.iterator]() {\n    yield 1;\n    yield 2;\n    yield 3;\n  }\n}\n\nconst collection = new MyCollection();\nfor (const item of collection) {\n  console.log(item); // 1, 2, 3\n}\n\n// Symbol properties\nconst person = {\n  name: 'John',\n  [Symbol('age')]: 30\n};\n\nconsole.log(Object.keys(person)); // ['name']\nconsole.log(Object.getOwnPropertySymbols(person)); // [Symbol('age')]"
+        },
+        {
+          "id": "iterators-iterables",
+          "title": "Iterators and Iterables",
+          "description": "Understanding iteration protocols",
+          "details": "Iterators provide a standardized way to access elements of a collection sequentially.",
+          "code": "// Iterable protocol\nconst myIterable = {\n  [Symbol.iterator]() {\n    let step = 0;\n    return {\n      next() {\n        step++;\n        if (step <= 3) {\n          return { value: step, done: false };\n        }\n        return { value: undefined, done: true };\n      }\n    };\n  }\n};\n\nfor (const value of myIterable) {\n  console.log(value); // 1, 2, 3\n}\n\n// Custom iterator\nclass Range {\n  constructor(start, end) {\n    this.start = start;\n    this.end = end;\n  }\n  \n  [Symbol.iterator]() {\n    let current = this.start;\n    const end = this.end;\n    \n    return {\n      next() {\n        if (current <= end) {\n          return { value: current++, done: false };\n        }\n        return { value: undefined, done: true };\n      }\n    };\n  }\n}\n\nfor (const num of new Range(1, 5)) {\n  console.log(num); // 1, 2, 3, 4, 5\n}\n\n// Iterator methods\nconst array = [1, 2, 3];\nconst iterator = array[Symbol.iterator]();\nconsole.log(iterator.next()); // { value: 1, done: false }\nconsole.log(iterator.next()); // { value: 2, done: false }\nconsole.log(iterator.next()); // { value: 3, done: false }\nconsole.log(iterator.next()); // { value: undefined, done: true }"
+        }
+      ]
+    },
+    {
+      "id": "web-apis",
+      "title": "Web APIs",
+      "icon": "grid-outline",
+      "topics": [
+        {
+          "id": "fetch-api",
+          "title": "Fetch API",
+          "description": "Modern HTTP requests with Fetch API",
+          "details": "The Fetch API provides a modern interface for making HTTP requests, replacing XMLHttpRequest.",
+          "code": "// Basic GET request\nfetch('/api/users')\n  .then(response => {\n    if (!response.ok) {\n      throw new Error('Network response was not ok');\n    }\n    return response.json();\n  })\n  .then(users => console.log(users))\n  .catch(error => console.error('Error:', error));\n\n// POST request\nfetch('/api/users', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n  },\n  body: JSON.stringify({\n    name: 'John',\n    email: 'john@example.com'\n  })\n})\n  .then(response => response.json())\n  .then(user => console.log(user));\n\n// Async/await with fetch\nasync function fetchUserData(userId) {\n  try {\n    const response = await fetch(`/api/users/${userId}`);\n    if (!response.ok) {\n      throw new Error(`HTTP error! status: ${response.status}`);\n    }\n    const user = await response.json();\n    return user;\n  } catch (error) {\n    console.error('Fetch error:', error);\n  }\n}\n\n// Request options\nconst options = {\n  method: 'GET',\n  headers: {\n    'Authorization': 'Bearer token123',\n    'Content-Type': 'application/json'\n  },\n  mode: 'cors',\n  cache: 'no-cache'\n};\n\nfetch('/api/data', options);\n\n// Response methods\nfetch('/api/data')\n  .then(response => {\n    console.log(response.status); // 200\n    console.log(response.statusText); // 'OK'\n    console.log(response.headers.get('content-type'));\n    \n    return response.text(); // or .json(), .blob(), .formData()\n  });"
+        },
+        {
+          "id": "local-storage",
+          "title": "Local Storage & Session Storage",
+          "description": "Client-side storage APIs",
+          "details": "Web Storage API provides mechanisms for storing data in the browser, including localStorage and sessionStorage.",
+          "code": "// Local Storage (persists until manually cleared)\nlocalStorage.setItem('username', 'John');\nlocalStorage.setItem('theme', 'dark');\n\n// Get items\nconst username = localStorage.getItem('username');\nconst theme = localStorage.getItem('theme');\n\n// Remove items\nlocalStorage.removeItem('theme');\n\n// Clear all items\nlocalStorage.clear();\n\n// Store objects (need to stringify)\nconst user = { name: 'John', age: 30 };\nlocalStorage.setItem('user', JSON.stringify(user));\n\n// Retrieve and parse objects\nconst storedUser = JSON.parse(localStorage.getItem('user'));\n\n// Session Storage (cleared when tab is closed)\nsessionStorage.setItem('currentPage', 'dashboard');\nsessionStorage.setItem('formData', JSON.stringify(formData));\n\n// Storage events\nwindow.addEventListener('storage', function(e) {\n  console.log('Storage changed:', e.key, e.oldValue, e.newValue);\n});\n\n// Check storage availability\nfunction isStorageAvailable(type) {\n  try {\n    const storage = window[type];\n    const testKey = '__storage_test__';\n    storage.setItem(testKey, testKey);\n    storage.removeItem(testKey);\n    return true;\n  } catch (e) {\n    return false;\n  }\n}\n\nif (isStorageAvailable('localStorage')) {\n  // Use localStorage\n} else {\n  // Fallback to cookies or server-side storage\n}"
+        },
+        {
+          "id": "web-workers",
+          "title": "Web Workers",
+          "description": "Background processing with Web Workers",
+          "details": "Web Workers allow running JavaScript in background threads, enabling parallel processing without blocking the main thread.",
+          "code": "// Main thread (main.js)\nconst worker = new Worker('worker.js');\n\n// Send data to worker\nworker.postMessage({\n  command: 'calculate',\n  data: [1, 2, 3, 4, 5]\n});\n\n// Receive data from worker\nworker.onmessage = function(e) {\n  console.log('Result from worker:', e.data);\n};\n\n// Handle worker errors\nworker.onerror = function(e) {\n  console.error('Worker error:', e.message);\n};\n\n// Terminate worker\nworker.terminate();\n\n// Worker thread (worker.js)\nself.onmessage = function(e) {\n  const { command, data } = e.data;\n  \n  if (command === 'calculate') {\n    const result = data.reduce((sum, num) => sum + num, 0);\n    self.postMessage(result);\n  }\n};\n\n// Dedicated Worker with promise\nfunction runInWorker(script, data) {\n  return new Promise((resolve, reject) => {\n    const worker = new Worker(script);\n    \n    worker.postMessage(data);\n    \n    worker.onmessage = function(e) {\n      resolve(e.data);\n      worker.terminate();\n    };\n    \n    worker.onerror = function(e) {\n      reject(e.error);\n      worker.terminate();\n    };\n  });\n}\n\n// Shared Worker (shared across tabs)\nconst sharedWorker = new SharedWorker('shared-worker.js');\nsharedWorker.port.onmessage = function(e) {\n  console.log('Shared worker message:', e.data);\n};\nsharedWorker.port.start();"
+        },
+        {
+          "id": "websockets",
+          "title": "WebSockets",
+          "description": "Real-time communication with WebSockets",
+          "details": "WebSockets provide a persistent connection between client and server for real-time, bidirectional communication.",
+          "code": "// Creating WebSocket connection\nconst socket = new WebSocket('ws://localhost:8080');\n\n// Connection opened\nsocket.onopen = function(event) {\n  console.log('Connected to WebSocket server');\n  \n  // Send message to server\n  socket.send(JSON.stringify({\n    type: 'message',\n    content: 'Hello Server!'\n  }));\n};\n\n// Listen for messages\nsocket.onmessage = function(event) {\n  const message = JSON.parse(event.data);\n  console.log('Message from server:', message);\n};\n\n// Handle errors\nsocket.onerror = function(error) {\n  console.error('WebSocket error:', error);\n};\n\n// Connection closed\nsocket.onclose = function(event) {\n  console.log('WebSocket connection closed:', event.code, event.reason);\n};\n\n// Send different types of messages\nfunction sendMessage(type, content) {\n  socket.send(JSON.stringify({ type, content }));\n}\n\n// Chat application example\nsocket.onmessage = function(event) {\n  const { type, data } = JSON.parse(event.data);\n  \n  switch (type) {\n    case 'chat':\n      displayChatMessage(data.user, data.message);\n      break;\n    case 'userJoined':\n      updateUserList(data.users);\n      break;\n    case 'typing':\n      showTypingIndicator(data.user);\n      break;\n  }\n};\n\n// WebSocket with reconnection\nfunction createWebSocket(url) {\n  const socket = new WebSocket(url);\n  \n  socket.onclose = function(event) {\n    if (event.code !== 1000) {\n      // Unexpected close, attempt reconnection\n      setTimeout(() => createWebSocket(url), 3000);\n    }\n  };\n  \n  return socket;\n}"
+        }
+      ]
+    },
+    {
+      "id": "testing-debugging",
+      "title": "Testing & Debugging",
+      "icon": "bug-outline",
+      "topics": [
+        {
+          "id": "debugging-techniques",
+          "title": "Debugging Techniques",
+          "description": "Effective debugging strategies and tools",
+          "details": "Learn various debugging techniques including console methods, breakpoints, and browser developer tools.",
+          "code": "// Console debugging methods\nconsole.log('Debug message');\nconsole.error('Error message');\nconsole.warn('Warning message');\nconsole.info('Info message');\n\n// Console with formatting\nconsole.log('User: %s, Age: %d', name, age);\nconsole.log('Object:', { name, age });\nconsole.table(users); // Display array as table\n\n// Console groups\nconsole.group('User Details');\nconsole.log('Name:', user.name);\nconsole.log('Email:', user.email);\nconsole.groupEnd();\n\n// Console assertion\nconsole.assert(user.age >= 18, 'User must be 18 or older');\n\n// Console trace\nfunction traceFunction() {\n  console.trace('Function call trace');\n}\n\n// Performance timing\nconsole.time('operation');\n// ... perform operation\nconsole.timeEnd('operation');\n\n// Debugging with debugger statement\nfunction buggyFunction(arr) {\n  debugger; // Pauses execution in browser dev tools\n  return arr.map(item => item * 2);\n}\n\n// Error handling with try-catch\ntry {\n  riskyOperation();\n} catch (error) {\n  console.error('Caught error:', error);\n  console.error('Stack trace:', error.stack);\n}\n\n// Custom error throwing\nfunction validateAge(age) {\n  if (typeof age !== 'number') {\n    throw new TypeError('Age must be a number');\n  }\n  if (age < 0) {\n    throw new RangeError('Age cannot be negative');\n  }\n  return true;\n}"
+        },
+        {
+          "id": "unit-testing",
+          "title": "Unit Testing",
+          "description": "Writing and running unit tests",
+          "details": "Unit testing involves testing individual components or functions in isolation to ensure they work correctly.",
+          "code": "// Simple test framework\nclass TestRunner {\n  constructor() {\n    this.tests = [];\n    this.passed = 0;\n    this.failed = 0;\n  }\n  \n  test(name, testFn) {\n    this.tests.push({ name, testFn });\n  }\n  \n  run() {\n    this.tests.forEach(({ name, testFn }) => {\n      try {\n        testFn();\n        console.log(`✓ ${name}`);\n        this.passed++;\n      } catch (error) {\n        console.error(`✗ ${name}: ${error.message}`);\n        this.failed++;\n      }\n    });\n    \n    console.log(`\\nResults: ${this.passed} passed, ${this.failed} failed`);\n  }\n}\n\n// Assertion functions\nfunction assert(condition, message) {\n  if (!condition) {\n    throw new Error(message || 'Assertion failed');\n  }\n}\n\nfunction assertEquals(actual, expected, message) {\n  if (actual !== expected) {\n    throw new Error(message || `Expected ${expected}, got ${actual}`);\n  }\n}\n\nfunction assertThrows(fn, message) {\n  let threw = false;\n  try {\n    fn();\n  } catch (error) {\n    threw = true;\n  }\n  if (!threw) {\n    throw new Error(message || 'Expected function to throw');\n  }\n}\n\n// Example tests\nconst runner = new TestRunner();\n\n// Test math functions\nrunner.test('add function adds numbers', () => {\n  assertEquals(add(2, 3), 5);\n  assertEquals(add(-1, 1), 0);\n});\n\nrunner.test('add function handles strings', () => {\n  assertThrows(() => add('a', 'b'));\n});\n\n// Test array functions\nrunner.test('filter filters correctly', () => {\n  const numbers = [1, 2, 3, 4, 5];\n  const evens = numbers.filter(n => n % 2 === 0);\n  assertEquals(evens.length, 2);\n  assert(evens.includes(2) && evens.includes(4));\n});\n\n// Run tests\nrunner.run();"
+        },
+        {
+          "id": "performance-optimization",
+          "title": "Performance Optimization",
+          "description": "Optimizing JavaScript code for better performance",
+          "details": "Learn techniques to improve JavaScript performance including memoization, debouncing, and efficient algorithms.",
+          "code": "// Memoization - caching function results\nfunction memoize(fn) {\n  const cache = new Map();\n  \n  return function(...args) {\n    const key = JSON.stringify(args);\n    \n    if (cache.has(key)) {\n      return cache.get(key);\n    }\n    \n    const result = fn.apply(this, args);\n    cache.set(key, result);\n    return result;\n  };\n}\n\nconst factorial = memoize(function(n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n});\n\n// Debouncing - limiting function calls\nfunction debounce(func, wait) {\n  let timeout;\n  \n  return function executedFunction(...args) {\n    const later = () => {\n      clearTimeout(timeout);\n      func.apply(this, args);\n    };\n    \n    clearTimeout(timeout);\n    timeout = setTimeout(later, wait);\n  };\n}\n\n// Throttling - limiting function execution rate\nfunction throttle(func, limit) {\n  let inThrottle;\n  \n  return function(...args) {\n    if (!inThrottle) {\n      func.apply(this, args);\n      inThrottle = true;\n      setTimeout(() => inThrottle = false, limit);\n    }\n  };\n}\n\n// Lazy loading\nfunction lazyLoad() {\n  const images = document.querySelectorAll('img[data-src]');\n  \n  const imageObserver = new IntersectionObserver((entries, observer) => {\n    entries.forEach(entry => {\n      if (entry.isIntersecting) {\n        const img = entry.target;\n        img.src = img.dataset.src;\n        observer.unobserve(img);\n      }\n    });\n  });\n  \n  images.forEach(img => imageObserver.observe(img));\n}\n\n// Performance measurement\nfunction measurePerformance(fn, label) {\n  const start = performance.now();\n  const result = fn();\n  const end = performance.now();\n  \n  console.log(`${label}: ${end - start} milliseconds`);\n  return result;\n}\n\n// Efficient DOM manipulation\nfunction efficientDOMUpdate(items) {\n  const fragment = document.createDocumentFragment();\n  \n  items.forEach(item => {\n    const element = document.createElement('div');\n    element.textContent = item;\n    fragment.appendChild(element);\n  });\n  \n  document.body.appendChild(fragment);\n}"
+        }
+      ]
+    },
+    {
+      "id": "advanced-async",
+      "title": "Advanced Asynchronous Patterns",
+      "icon": "time-outline",
+      "topics": [
+        {
+          "id": "promise-methods",
+          "title": "Promise Methods",
+          "description": "Advanced Promise methods and patterns",
+          "details": "Learn about Promise.all(), Promise.allSettled(), Promise.race(), Promise.any(), and other Promise utilities.",
+          "code": "// Promise.all - waits for all promises to resolve\nconst promises = [\n  fetch('/api/user/1'),\n  fetch('/api/user/2'),\n  fetch('/api/user/3')\n];\n\nPromise.all(promises)\n  .then(users => {\n    console.log('All users loaded:', users);\n  })\n  .catch(error => console.error('Error loading users:', error));\n\n// Promise.allSettled - waits for all promises to settle (resolve or reject)\nconst promises = [\n  Promise.resolve(1),\n  Promise.reject(new Error('Failed')),\n  Promise.resolve(3)\n];\n\nPromise.allSettled(promises)\n  .then(results => {\n    results.forEach((result, index) => {\n      if (result.status === 'fulfilled') {\n        console.log(`Promise ${index} resolved:`, result.value);\n      } else {\n        console.log(`Promise ${index} rejected:`, result.reason);\n      }\n    });\n});\n\n// Promise.race - returns first promise that settles\nconst racePromises = [\n  new Promise(resolve => setTimeout(() => resolve('first'), 1000)),\n  new Promise(resolve => setTimeout(() => resolve('second'), 2000))\n];\n\nPromise.race(racePromises)\n  .then(winner => console.log('Winner:', winner));\n\n// Promise.any - returns first fulfilled promise\nconst anyPromises = [\n  Promise.reject(new Error('fail1')),\n  Promise.reject(new Error('fail2')),\n  Promise.resolve('success')\n];\n\nPromise.any(anyPromises)\n  .then(result => console.log('First success:', result));\n  .catch(errors => console.error('All failed:', errors));\n\n// Promise utilities\nPromise.resolve('value')\n  .then(value => console.log(value)); // 'value'\n\nPromise.reject(new Error('error'))\n  .catch(error => console.error(error)); // 'error'\n\n// Promise constructor\nconst deferred = Promise.defer(); // Creates deferred promise\ndeferred.resolve('value'); // Resolves with 'value'\ndeferred.reject(new Error('error')); // Rejects with error"
+        },
+        {
+          "id": "generators-iteration",
+          "title": "Generators & Async Iteration",
+          "description": "Understanding function* syntax and yield for async iteration",
+          "details": "Generators provide a way to create iterators and handle asynchronous streams efficiently.",
+          "code": "// Basic generator function\nfunction* numberGenerator() {\n  let i = 0;\n  while (true) {\n    yield i++;\n  }\n}\n\n// Using for...of with generators\nfor (const num of numberGenerator()) {\n  console.log(num); // 1, 2, 3, ...\n}\n\n// Async generator\nasync function* asyncGenerator() {\n  const promises = [];\n  \n  for (let i = 0; i < 5; i++) {\n    promises.push(fetch(`/api/data/${i}`));\n  }\n  \n  for (const result of promises) {\n    yield await result;\n  }\n}\n\n// Converting generator to array\nconst gen = numberGenerator();\nconst array = [...gen]; // [1, 2, 3, 4, 5]\n\n// Generator for async streams\nfunction* readStream(stream) {\n  const reader = stream.getReader();\n  \n  while (true) {\n    const { done, value } = await reader.read();\n    if (done) break;\n    yield value;\n  }\n}"
+        },
+        {
+          "id": "event-loop-deep-dive",
+          "title": "Event Loop Deep Dive",
+          "description": "Understanding JavaScript's event loop, call stack, task queue, and microtask queue",
+          "details": "Deep dive into how JavaScript handles asynchronous operations and event loop mechanism.",
+          "code": "// Event loop phases\nconsole.log('Script start');\n\n// Macrotasks (callbacks, setTimeout, setInterval)\nsetTimeout(() => console.log('Macrotask 1'), 0);\n\n// Microtasks (Promise callbacks)\nPromise.resolve().then(() => console.log('Microtask 1'));\n\nconsole.log('Script end');\n\n// Output order demonstration\nconsole.log('Start');\nsetTimeout(() => console.log('Timeout callback'), 0);\nPromise.resolve().then(() => console.log('Promise callback'));\nconsole.log('End');\n\n// Call stack and task queue\nfunction checkCallStack() {\n  console.log('Call stack:', new Error().stack);\n}\n\n// Measuring performance\nconst { performance, observer } = createPerformanceObserver();\nperformance.mark('operation-start');\n// ... perform operation\nperformance.mark('operation-end');\nperformance.measure('operation', 'operation-start', 'operation-end');"
+        }
+      ]
+    },
+    {
+      "id": "performance-apis",
+      "title": "Performance APIs",
+      "icon": "rocket-outline",
+      "topics": [
+        {
+          "id": "performance-timing",
+          "title": "Performance Timing",
+          "description": "Measuring execution time and performance metrics",
+          "details": "Learn about performance timing APIs, performance marks, and performance measurements.",
+          "code": "// Performance timing\nconsole.time('operation');\n// ... perform operation\nconsole.timeEnd('operation'); // Logs elapsed time\n\n// High resolution timing\nconst start = performance.now();\n// ... perform operation\nconst end = performance.now();\nconst duration = end - start;\nconsole.log(`Operation took ${duration.toFixed(2)}ms`);\n\n// Performance marks\nperformance.mark('operation-start');\n// ... perform operation\nperformance.mark('operation-end');\n\n// Performance measures\nperformance.measure('operation', 'operation-start', 'operation-end');\nconst measures = performance.getEntriesByName('operation');\nconsole.log('Measures:', measures);\n\n// Performance observer\nconst observer = new PerformanceObserver((list) => {\n  list.getEntries().forEach(entry => {\n    console.log('Performance entry:', entry.name, entry.duration);\n  });\n});\n\nobserver.observe({ entryTypes: ['measure', 'paint'] });"
+        },
+        {
+          "id": "memory-management",
+          "title": "Memory Management",
+          "description": "Understanding garbage collection and memory leak prevention",
+          "details": "Learn about JavaScript memory management, garbage collection, and preventing memory leaks.",
+          "code": "// Memory usage monitoring\nif (performance.memory) {\n  const memory = performance.memory;\n  console.log(`Used: ${(memory.usedJSHeapSize / 1048576).toFixed(2)} MB`);\n  console.log(`Total: ${(memory.totalJSHeapSize / 1048576).toFixed(2)} MB`);\n  console.log(`Limit: ${(memory.jsHeapSizeLimit / 1048576).toFixed(2)} MB`);\n}\n\n// Memory leak prevention\n// 1. Avoid global variables\nvar globalLeak = {}; // Never garbage collected\n\n// 2. Clear timers and intervals\nfunction clearTimers() {\n  const maxTimerId = setTimeout(() => {}, 0);\n  for (let i = 1; i < maxTimerId; i++) {\n    clearTimeout(i);\n  }\n}\n\n// 3. Remove event listeners\nfunction addEventListenerSafe(element, event, handler) {\n  element.addEventListener(event, handler);\n  \n  // Return cleanup function\n  return () => {\n    element.removeEventListener(event, handler);\n  };\n}\n\n// 4. Use WeakMap/WeakSet\nconst weakCache = new WeakMap();\nconst obj = { data: 'large data' };\nweakCache.set(obj, obj); // Automatically garbage collected when obj is no longer referenced"
+        },
+        {
+          "id": "performance-optimization",
+          "title": "Performance Optimization",
+          "description": "Optimizing JavaScript code for better performance",
+          "details": "Learn techniques to improve JavaScript performance including memoization, debouncing, and efficient algorithms.",
+          "code": "// Memoization - caching function results\nfunction memoize(fn) {\n  const cache = new Map();\n  \n  return function(...args) {\n    const key = JSON.stringify(args);\n    \n    if (cache.has(key)) {\n      return cache.get(key);\n    }\n    \n    const result = fn.apply(this, args);\n    cache.set(key, result);\n    return result;\n  };\n}\n\nconst factorial = memoize(function(n) {\n  if (n <= 1) return 1;\n  return n * factorial(n - 1);\n});\n\n// Debouncing - limiting function calls\nfunction debounce(func, wait) {\n  let timeout;\n  \n  return function executedFunction(...args) {\n    const later = () => {\n      clearTimeout(timeout);\n      func.apply(this, args);\n    };\n    \n    clearTimeout(timeout);\n    timeout = setTimeout(later, wait);\n  };\n}\n\n// Throttling - limiting function execution rate\nfunction throttle(func, limit) {\n  let inThrottle;\n  \n  return function(...args) {\n    if (!inThrottle) {\n      func.apply(this, args);\n      inThrottle = true;\n      setTimeout(() => inThrottle = false, limit);\n    }\n  };\n}\n\n// Lazy loading\nfunction lazyLoad() {\n  const images = document.querySelectorAll('img[data-src]');\n  \n  const imageObserver = new IntersectionObserver((entries, observer) => {\n    entries.forEach(entry => {\n      if (entry.isIntersecting) {\n        const img = entry.target;\n        img.src = img.dataset.src;\n        observer.unobserve(img);\n      }\n    });\n  });\n  \n  images.forEach(img => imageObserver.observe(img));\n}\n\n// Performance measurement\nfunction measurePerformance(fn, label) {\n  const start = performance.now();\n  const result = fn();\n  const end = performance.now();\n  \n  console.log(`${label}: ${end - start} milliseconds`);\n  return result;\n}"
+        }
+      ]
+    },
+    {
+      "id": "security-cors",
+      "title": "Security & CORS",
+      "icon": "lock-closed-outline",
+      "topics": [
+        {
+          "id": "cors-policies",
+          "title": "CORS Policies",
+          "description": "Understanding Cross-Origin Resource Sharing policies",
+          "details": "Learn about CORS headers, preflight requests, and security policies for cross-origin requests.",
+          "code": "// CORS configuration\nconst express = require('express');\napp.use((req, res, next) => {\n  res.header('Access-Control-Allow-Origin', '*');\n  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');\n  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');\n  next();\n});\n\n// Preflight requests\n// OPTIONS requests for CORS preflight\napp.options('*', (req, res) => {\n  res.header('Access-Control-Allow-Origin', '*');\n  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');\n  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');\n  res.send();\n});\n\n// Client-side CORS handling\nfetch('https://api.example.com/data', {\n  mode: 'cors',\n  credentials: 'include',\n  headers: {\n    'Content-Type': 'application/json'\n  }\n})\n  .then(response => response.json())\n  .catch(error => console.error('CORS error:', error));"
+        },
+        {
+          "id": "content-security-policy",
+          "title": "Content Security Policy",
+          "description": "Implementing CSP headers and security policies",
+          "details": "Learn about Content Security Policy, XSS prevention, and secure coding practices.",
+          "code": "// Content Security Policy (CSP)\nconst csp = \"default-src 'self'; script-src 'self' https://trusted.cdn.com\";\nres.setHeader('Content-Security-Policy', csp);\n\n// CSP with nonce\nconst nonce = crypto.randomBytes(16).toString('hex');\nconst cspWithNonce = `script-src 'self' 'nonce-${nonce}';`;\nres.setHeader('Content-Security-Policy', cspWithNonce);\n\n// XSS prevention\nconst userInput = '<script>alert(\"XSS\")</script>';\nconst safeInput = userInput.replace(/</g, '&gt;').replace(/</g, '&lt;');\n\n// Secure JSON parsing\nconst data = JSON.parse(jsonString);\nif (!isValid(data)) {\n  throw new Error('Invalid data');\n}\n\n// HTTPS enforcement\nif (location.protocol !== 'https:') {\n  location.replace('https://');\n}\n\n// Subresource Integrity\nconst script = document.createElement('script');\nscript.integrity = 'sha384-...';\nscript.crossOrigin = 'anonymous';"
+        }
+      ]
+    },
+    {
+      "id": "browser-apis-advanced",
+      "title": "Advanced Browser APIs",
+      "icon": "earth-outline",
+      "topics": [
+        {
+          "id": "geolocation-api",
+          "title": "Geolocation API",
+          "description": "Accessing device location services",
+          "details": "Learn about geolocation API, position tracking, and location-based features.",
+          "code": "// Geolocation API\nif ('geolocation' in navigator) {\n  navigator.geolocation.getCurrentPosition(\n    position => {\n      console.log(`Lat: ${position.coords.latitude}, Lon: ${position.coords.longitude}`);\n      console.log(`Accuracy: ${position.coords.accuracy} meters`);\n    },\n    error => {\n      console.error('Geolocation error:', error.message);\n    },\n    {\n      enableHighAccuracy: true,\n      timeout: 10000,\n      maximumAge: 0\n    }\n  );\n  \n  // Watch position changes\n  navigator.geolocation.watchPosition(\n    position => {\n      console.log('Position updated:', position.coords);\n    },\n    error => {\n      console.error('Watch error:', error.message);\n    }\n  );\n}"
+        },
+        {
+          "id": "media-devices",
+          "title": "Media Devices API",
+          "description": "Accessing camera, microphone, and media streams",
+          "details": "Learn about getUserMedia API, media constraints, and device access.",
+          "code": "// Camera API\nif ('mediaDevices' in navigator && navigator.mediaDevices.getUserMedia) {\n  navigator.mediaDevices.getUserMedia({ \n    video: { \n      width: { ideal: 1280 },\n      height: { ideal: 720 }\n    },\n    audio: true \n  })\n    .then(stream => {\n      const video = document.createElement('video');\n      video.srcObject = stream;\n      document.body.appendChild(video);\n    })\n    .catch(error => {\n      console.error('Media access error:', error);\n    });\n  \n  // List available devices\n  navigator.mediaDevices.enumerateDevices()\n    .then(devices => {\n      devices.forEach(device => {\n        console.log(`${device.kind}: ${device.label}`);\n      });\n    });\n}"
+        },
+        {
+          "id": "device-apis",
+          "title": "Device APIs",
+          "description": "Battery, vibration, screen orientation, and device capabilities",
+          "details": "Learn about device-specific APIs for accessing hardware capabilities.",
+          "code": "// Screen Orientation API\nif ('screen' in screen && screen.orientation) {\n  console.log('Orientation:', screen.orientation.type);\n  screen.orientation.addEventListener('change', () => {\n    console.log('Orientation changed:', screen.orientation.type);\n  });\n}\n\n// Battery API\nif ('getBattery' in navigator) {\n  navigator.getBattery().then(battery => {\n    console.log('Battery level:', battery.level * 100 + '%');\n    console.log('Charging:', battery.charging);\n    \n    battery.addEventListener('levelchange', () => {\n      console.log('Battery level changed:', battery.level * 100 + '%');\n    });\n  });\n}\n\n// Vibration API\nif ('vibrate' in navigator) {\n  navigator.vibrate([200, 100, 200]); // Vibration pattern\n  navigator.vibrate(0); // Stop vibration\n}\n\n// Device Memory API\nif ('deviceMemory' in navigator) {\n  console.log('Device memory:', navigator.deviceMemory + ' GB');\n}\n\n// Network Information API\nif ('connection' in navigator) {\n  console.log('Connection type:', navigator.connection.effectiveType);\n  console.log('Downlink:', navigator.connection.downlink + ' Mbps');\n}"
+        }
+      ]
+    },
+    {
+      "id": "storage-apis-advanced",
+      "title": "Advanced Storage APIs",
+      "icon": "server-outline",
+      "topics": [
+        {
+          "id": "indexeddb",
+          "title": "IndexedDB",
+          "description": "Client-side database for storing large amounts of structured data",
+          "details": "IndexedDB is a low-level API for client-side storage of significant amounts of structured data, supporting transactions and indexes.",
+          "code": "// Opening IndexedDB database\nconst request = indexedDB.open('MyDatabase', 1);\n\nrequest.onerror = function(event) {\n  console.error('Database error:', event.target.error);\n};\n\nrequest.onsuccess = function(event) {\n  const db = event.target.result;\n  \n  // Create object store\n  if (!db.objectStoreNames.contains('users')) {\n    const objectStore = db.createObjectStore('users', { keyPath: 'id', autoIncrement: true });\n    \n    // Create index for faster queries\n    objectStore.createIndex('email', 'email', { unique: true });\n  }\n};\n\n// Adding data\nconst addUser = (user) => {\n  const transaction = db.transaction(['users'], 'readwrite');\n  const store = transaction.objectStore('users');\n  \n  const request = store.add(user);\n  \n  request.onsuccess = function() {\n    console.log('User added:', user.name);\n  };\n  \n  request.onerror = function() {\n    console.error('Error adding user:', this.error);\n  };\n};\n\n// Querying data\nconst getUser = (id) => {\n  const transaction = db.transaction(['users'], 'readonly');\n  const store = transaction.objectStore('users');\n  \n  const request = store.get(id);\n  \n  request.onsuccess = function() {\n    console.log('User found:', this.result);\n  };\n};\n\n// Using cursors for large datasets\nconst getAllUsers = () => {\n  const transaction = db.transaction(['users'], 'readonly');\n  const store = transaction.objectStore('users');\n  \n  const request = store.openCursor();\n  \n  request.onsuccess = function(event) {\n    const cursor = event.target.result;\n    \n    cursor.onsuccess = function(event) {\n      const user = event.target.result;\n      console.log('User:', user);\n      cursor.continue();\n    };\n  };\n};"
+        },
+        {
+          "id": "cache-api",
+          "title": "Cache API",
+          "description": "Service Worker cache for offline functionality",
+          "details": "Cache API provides programmatic control over browser cache for offline applications.",
+          "code": "// Cache API in Service Worker\nself.addEventListener('install', event => {\n  event.waitUntil(\n    caches.open('v1').then(cache => {\n      return cache.addAll([\n        '/',\n        '/index.html',\n        '/styles.css',\n        '/app.js',\n        '/logo.png'\n      ]);\n    })\n  );\n});\n\n// Cache API in main thread\nconst cacheName = 'my-cache-v1';\n\n// Add to cache\nconst addToCache = async (url, response) => {\n  const cache = await caches.open(cacheName);\n  await cache.put(url, response);\n};\n\n// Get from cache\nconst getFromCache = async (url) => {\n  const cache = await caches.open(cacheName);\n  return await cache.match(url);\n};\n\n// Cache-first strategy\nself.addEventListener('fetch', event => {\n  event.respondWith(\n    caches.match(event.request)\n      .then(response => {\n        return response || fetch(event.request);\n      })\n  );\n});\n\n// Cache management\nconst deleteCache = async () => {\n  const cacheNames = await caches.keys();\n  await Promise.all(\n    cacheNames.map(name => caches.delete(name))\n  );\n};"
+        }
+      ]
+    },
+    {
+      "id": "network-apis-advanced",
+      "title": "Advanced Network APIs",
+      "icon": "wifi-outline",
+      "topics": [
+        {
+          "id": "webrtc",
+          "title": "WebRTC",
+          "description": "Real-time peer-to-peer communication",
+          "details": "WebRTC enables real-time communication between browsers without intermediate servers.",
+          "code": "// WebRTC peer connection\nconst configuration = { \n  iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] \n};\n\nconst peerConnection = new RTCPeerConnection(configuration);\nconst dataChannel = peerConnection.createDataChannel('chat');\n\ndataChannel.onopen = () => console.log('Data channel opened');\ndataChannel.onmessage = (event) => console.log('Received:', event.data);\ndataChannel.send('Hello from peer!');\n\n// Signaling server simulation\nconst signalingServer = {\n  async sendMessage(message) {\n    // In real app, this would send to WebSocket server\n    console.log('Signaling message:', message);\n  }\n};\n\n// Offer creation\nconst createOffer = async () => {\n  const offer = await peerConnection.createOffer();\n  await peerConnection.setLocalDescription(offer);\n  \n  await signalingServer.sendMessage({\n    type: 'offer',\n    sdp: offer.sdp\n  });\n  \n  return offer;\n};\n\n// Answer creation\nconst createAnswer = async (offer) => {\n  await peerConnection.setRemoteDescription(offer);\n  const answer = await peerConnection.createAnswer();\n  await peerConnection.setLocalDescription(answer);\n  \n  await signalingServer.sendMessage({\n    type: 'answer',\n    sdp: answer.sdp\n  });\n  \n  return answer;\n};"
+        },
+        {
+          "id": "service-workers",
+          "title": "Service Workers",
+          "description": "Background processing and offline functionality",
+          "details": "Service Workers enable background processing, push notifications, and offline capabilities.",
+          "code": "// Service Worker registration\nif ('serviceWorker' in navigator) {\n  navigator.serviceWorker.register('/sw.js')\n    .then(registration => {\n      console.log('Service Worker registered:', registration.scope);\n      \n      // Check for updates\n      registration.addEventListener('updatefound', () => {\n        const newWorker = registration.installing;\n        console.log('New Service Worker found');\n      });\n    })\n    .catch(error => console.error('Service Worker error:', error));\n}\n\n// Service Worker script (sw.js)\nself.addEventListener('install', event => {\n  console.log('Service Worker installing');\n  \n  // Cache essential files\n  event.waitUntil(\n    caches.open('v1').then(cache => {\n      return cache.addAll([\n        '/',\n        '/index.html',\n        '/styles.css',\n        '/app.js'\n      ]);\n    })\n  );\n});\n\nself.addEventListener('activate', event => {\n  console.log('Service Worker activated');\n  \n  // Clean up old caches\n  event.waitUntil(\n    caches.keys().then(keys => {\n      return Promise.all(\n        keys.map(key => {\n          if (key !== 'v1') {\n            return caches.delete(key);\n          }\n        })\n      );\n    })\n  );\n});\n\n// Push notifications\nself.addEventListener('push', event => {\n  console.log('Push message received:', event.data);\n  \n  const options = {\n    body: 'New notification!',\n    icon: '/icon.png',\n    badge: '/badge.png'\n  };\n  \n  event.waitUntil(\n    self.registration.showNotification('Push Notification', options)\n  );\n});"
+        }
+      ]
+    },
+    {
+      "id": "oop-advanced",
+      "title": "Advanced OOP",
+      "icon": "school-outline",
+      "topics": [
+        {
+          "id": "private-class-features",
+          "title": "Private Class Features",
+          "description": "Using # prefix for private fields and methods",
+          "details": "Learn about private class fields, methods, and access control in modern JavaScript.",
+          "code": "// Private class fields (ES2022+)\nclass BankAccount {\n  #balance = 0; // Private field\n  \n  deposit(amount) {\n    this.#balance += amount;\n    return this.#balance;\n  }\n  \n  getBalance() {\n    return this.#balance;\n  }\n  \n  #validateAmount(amount) {\n    return amount > 0 && amount <= 10000;\n  }\n}\n\n// Private methods\nclass Logger {\n  #log(message) {\n    console.log(`[${new Date().toISOString()}] ${message}`);\n  }\n  \n  logInfo(message) {\n    this.#log(`INFO: ${message}`);\n  }\n  \n  logError(message) {\n    this.#log(`ERROR: ${message}`);\n  }\n}\n\n// Private static fields\nclass Config {\n  static #apiKey = 'secret-key';\n  \n  static getApiKey() {\n    return Config.#apiKey;\n  }\n  \n  static setApiKey(newKey) {\n    Config.#apiKey = newKey;\n  }\n}"
+        },
+        {
+          "id": "static-members",
+          "title": "Static Members",
+          "description": "Using static keyword for class-level properties and methods",
+          "details": "Learn about static properties, methods, and class-level initialization.",
+          "code": "// Static properties and methods\nclass MathUtils {\n  static PI = 3.14159;\n  static version = '1.0.0';\n  \n  static circleArea(radius) {\n    return MathUtils.PI * radius * radius;\n  }\n  \n  static random(min, max) {\n    return Math.floor(Math.random() * (max - min + 1)) + min;\n  }\n  \n  static factorial(n) {\n    if (n <= 1) return 1;\n    return n * MathUtils.factorial(n - 1);\n  }\n}\n\n// Using static members\nconsole.log(MathUtils.PI); // 3.14159\nconsole.log(MathUtils.circleArea(5)); // 78.53975\nconsole.log(MathUtils.random(1, 100)); // Random number 1-100\n\n// Static blocks for initialization\nclass Database {\n  static connection = null;\n  \n  static {\n    // This runs when class is defined\n    try {\n      Database.connection = new DatabaseConnection();\n    } catch (error) {\n      console.error('Database connection failed:', error);\n    }\n  }\n}\n\n// Static private fields\nclass AppConfig {\n  static #instance = null;\n  \n  static getInstance() {\n    if (!AppConfig.#instance) {\n      AppConfig.#instance = new AppConfig();\n    }\n    return AppConfig.#instance;\n  }\n}"
+        },
+        {
+          "id": "getters-setters",
+          "title": "Getters and Setters",
+          "description": "Using get and set for controlled property access",
+          "details": "Learn about property descriptors, getters, setters, and value validation.",
+          "code": "// Getters and setters in classes\nclass Temperature {\n  #celsius = 0; // Private field\n  \n  get celsius() {\n    return this.#celsius;\n  }\n  \n  set celsius(value) {\n    if (typeof value !== 'number') {\n      throw new TypeError('Temperature must be a number');\n    }\n    this.#celsius = value;\n  }\n  \n  get fahrenheit() {\n    return (this.#celsius * 9/5) + 32;\n  }\n  \n  set fahrenheit(value) {\n    if (typeof value !== 'number') {\n      throw new TypeError('Temperature must be a number');\n    }\n    this.#celsius = (value - 32) * 5/9;\n  }\n}\n\n// Computed properties with validation\nclass User {\n  #name = '';\n  #age = 0;\n  \n  get name() {\n    return this.#name;\n  }\n  \n  set name(value) {\n    if (typeof value !== 'string' || value.trim().length === 0) {\n      throw new Error('Name must be a non-empty string');\n    }\n    this.#name = value.trim();\n  }\n  \n  get age() {\n    return this.#age;\n  }\n  \n  set age(value) {\n    if (typeof value !== 'number' || value < 0 || value > 150) {\n      throw new Error('Age must be a number between 0 and 150');\n    }\n    this.#age = value;\n  }\n  \n  get isAdult() {\n    return this.#age >= 18;\n  }\n}"
+        },
+        {
+          "id": "composition-inheritance",
+          "title": "Composition vs Inheritance",
+          "description": "Patterns for building flexible object structures",
+          "details": "Learn about composition patterns, mixins, and flexible object design.",
+          "code": "// Composition over inheritance\nclass Engine {\n  constructor(type, horsepower) {\n    this.type = type;\n    this.horsepower = horsepower;\n  }\n  \n  start() {\n    console.log(`${this.type} engine with ${this.horsepower} HP starting...`);\n  }\n}\n\nclass Transmission {\n  constructor(type) {\n    this.type = type;\n  }\n  \n  shift() {\n    console.log(`Shifting to ${this.type}`);\n  }\n}\n\nclass Car {\n  #engine;\n  #transmission;\n  \n  constructor(engine, transmission) {\n    this.#engine = engine;\n    this.#transmission = transmission;\n  }\n  \n  start() {\n    this.#engine.start();\n  }\n  \n  shift() {\n    this.#transmission.shift();\n  }\n}\n\n// Using composition\nconst v8Engine = new Engine('V8', 500);\nconst autoTransmission = new Transmission('Automatic');\nconst composedCar = new Car(v8Engine, autoTransmission);\n\ncomposedCar.start(); // Engine starts\ncomposedCar.shift(); // Transmission shifts\n\n// Mixin pattern\nclass Loggable {\n  log(message) {\n    console.log(`[${new Date().toISOString()}] ${message}`);\n  }\n}\n\nclass User extends Loggable {\n  constructor(name) {\n    super(); // Call mixin constructor if needed\n    this.name = name;\n  }\n  \n  greet() {\n    this.log(`User ${this.name} says hello!`);\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "functional-programming-advanced",
+      "title": "Advanced Functional Programming",
+      "icon": "code-outline",
+      "topics": [
+        {
+          "id": "pure-functions",
+          "title": "Pure Functions",
+          "description": "Functions with no side effects",
+          "details": "Learn about pure functions, immutability, and functional programming principles.",
+          "code": "// Pure functions\nconst add = (a, b) => a + b; // Always returns same result for same inputs\n\nconst multiply = (a, b) => a * b; // No side effects\n\n// Impure function (for comparison)\nlet counter = 0;\nconst impureAdd = (a, b) => {\n  counter++; // Side effect\n  return a + b;\n};\n\n// Pure function benefits\nconst square = (x) => x * x;\nconst double = (x) => x * 2;\n\n// Composable pure functions\nconst calculateArea = (radius) => Math.PI * radius * radius;\nconst calculateCircumference = (radius) => 2 * Math.PI * radius;\n\n// Pure function with object input\nconst getUserDisplayName = (user) => \n  user.firstName && user.lastName \n    ? `${user.firstName} ${user.lastName}` \n    : 'Anonymous';\n\n// Testability\nconst testAdd = () => {\n  console.assert(add(2, 3) === 5, 'add should work');\n  console.assert(add(2, 3) === 5, 'add should be consistent');\n};"
+        },
+        {
+          "id": "immutability",
+          "title": "Immutability",
+          "description": "Working with data without mutating original states",
+          "details": "Learn about immutable patterns, deep cloning, and functional data structures.",
+          "code": "// Immutability with spread operator\nconst originalArray = [1, 2, 3];\nconst newArray = [...originalArray, 4]; // Creates new array\n\nconst originalObject = { name: 'John', age: 30 };\nconst newObject = { ...originalObject, city: 'Boston' }; // Creates new object\n\n// Using Object.freeze\nconst frozen = Object.freeze({ count: 0 });\n// frozen.count = 1; // Error in strict mode\n\n// Immutable array operations\nconst immutableAdd = (array, item) => [...array, item];\nconst immutableRemove = (array, index) => [\n  ...array.slice(0, index),\n  ...array.slice(index + 1)\n];\n\n// Immutable object operations\nconst immutableUpdate = (obj, key, value) => ({\n  ...obj,\n  [key]: value\n});\n\nconst immutableDelete = (obj, key) => {\n  const { [key]: deleted, ...rest } = obj;\n  return rest;\n};\n\n// Using libraries for immutability\n// Immutable.js example\nimport { Map as ImmutableMap } from 'immutable';\n\nconst originalMap = ImmutableMap({ name: 'John', age: 30 });\nconst updatedMap = originalMap.set('city', 'Boston'); // Returns new map\n\n// Deep cloning for immutability\nconst deepClone = (obj) => {\n  if (structuredClone) {\n    return structuredClone(obj);\n  }\n  \n  // Manual deep clone\n  const clone = {};\n  for (const key in obj) {\n    if (typeof obj[key] === 'object' && obj[key] !== null) {\n      clone[key] = deepClone(obj[key]);\n    } else {\n      clone[key] = obj[key];\n    }\n  }\n  return clone;\n};"
+        },
+        {
+          "id": "currying-composition",
+          "title": "Currying & Composition",
+          "description": "Advanced functional patterns for function composition",
+          "details": "Learn about currying, function composition, and advanced functional patterns.",
+          "code": "// Currying\nconst curry = (fn) => {\n  return function(a) {\n    return function(b) {\n      return fn(a, b);\n    };\n  };\n};\n\nconst add = (a, b) => a + b;\nconst curriedAdd = curry(add);\nconst add5 = curriedAdd(5);\nconsole.log(add5(3)); // 8\n\n// Multi-argument currying\nconst curryN = (fn) => {\n  return function(...args) {\n    if (args.length >= fn.length) {\n      return fn(...args);\n    }\n    \n    return function(...moreArgs) {\n      return curryN(fn)(...args, ...moreArgs);\n    };\n  };\n};\n\nconst multiply = (a, b, c) => a * b * c;\nconst curriedMultiply = curryN(multiply);\nconst multiply2 = curriedMultiply(2);\nconst multiply2x3x4 = multiply2(3)(4); // 24\n\n// Function composition\nconst compose = (f, g) => (x) => f(g(x));\nconst compose3 = (f, g, h) => (x) => f(g(h(x)));\nconst composeN = (...functions) => (arg) => \n  functions.reduceRight((acc, fn) => fn(acc), arg);\n\n// Practical examples\nconst multiplyBy2 = (x) => x * 2;\nconst add3 = (x) => x + 3;\nconst multiplyBy2ThenAdd3 = compose(multiplyBy2, add3);\nconsole.log(multiplyBy2ThenAdd3(5)); // 13\n\n// Pipe function (left-to-right composition)\nconst pipe = (...functions) => (arg) => \n  functions.reduce((acc, fn) => fn(acc), arg);\n\nconst add1 = (x) => x + 1;\nconst double = (x) => x * 2;\nconst square = (x) => x * x;\n\nconst result = pipe(add1, double, square)(3); // ((3 + 1) * 2) ^ 2 = 64"
+        },
+        {
+          "id": "higher-order-functions-advanced",
+          "title": "Higher-Order Functions",
+          "description": "Functions that take or return other functions",
+          "details": "Learn about advanced higher-order functions and functional patterns.",
+          "code": "// Custom higher-order functions\nconst withLogging = (fn) => {\n  return function(...args) {\n    console.log(`Calling ${fn.name} with:`, args);\n    const result = fn.apply(this, args);\n    console.log(`Result:`, result);\n    return result;\n  };\n};\n\nconst loggedAdd = withLogging((a, b) => a + b);\nloggedAdd(2, 3); // Logs and returns 5\n\n// Memoization as higher-order function\nconst memoize = (fn) => {\n  const cache = new Map();\n  \n  return function(...args) {\n    const key = JSON.stringify(args);\n    \n    if (cache.has(key)) {\n      return cache.get(key);\n    }\n    \n    const result = fn.apply(this, args);\n    cache.set(key, result);\n    return result;\n  };\n};\n\n// Function decorators\nconst withRetry = (fn, maxRetries = 3) => {\n  return async function(...args) {\n    let lastError;\n    \n    for (let i = 0; i < maxRetries; i++) {\n      try {\n        return await fn.apply(this, args);\n      } catch (error) {\n        lastError = error;\n        console.log(`Attempt ${i + 1} failed:`, error.message);\n      }\n    }\n    \n    throw lastError;\n  };\n};\n\n// Function factory\nconst createValidator = (schema) => {\n  return (data) => {\n    for (const [key, rules] of Object.entries(schema)) {\n      if (rules.required && !data[key]) {\n        throw new Error(`${key} is required`);\n      }\n      \n      if (rules.type && typeof data[key] !== rules.type) {\n        throw new Error(`${key} must be ${rules.type}`);\n      }\n    }\n    \n    return data;\n  };\n};"
+        }
+      ]
+    },
+    {
+      "id": "tooling-environment",
+      "title": "Tooling & Environment",
+      "icon": "construct-outline",
+      "topics": [
+        {
+          "id": "strict-mode",
+          "title": "Strict Mode",
+          "description": "Benefits and restrictions of 'use strict'",
+          "details": "Learn about strict mode benefits, error catching, and performance optimizations.",
+          "code": "// Strict mode\n'use strict';\n\n// Benefits of strict mode\n// 1. Prevents accidental global variables\nfunction strictFunction() {\n  mistypedVar = 'error'; // ReferenceError in strict mode\n}\n\n// 2. Prevents duplicate parameter names\nfunction duplicateParams(a, a, b) { // SyntaxError in strict mode\n  return a + b;\n}\n\n// 3. Prevents octal literals\nconst octal = 012; // SyntaxError in strict mode\n\n// 4. Prevents deleting undeletable properties\nconst obj = {};\n// delete obj.toString; // TypeError in strict mode\n\n// 5. 'this' is undefined in function calls\nfunction strictThis() {\n  'use strict';\n  console.log(this); // undefined in strict mode\n}\n\n// 6. Prevents writing to read-only properties\nconst readOnly = {};\nObject.defineProperty(readOnly, 'prop', {\n  value: 'value',\n  writable: false\n});\nreadOnly.prop = 'new'; // TypeError in strict mode\n\n// Function-level strict mode\nfunction strictFunction() {\n  'use strict';\n  // This function runs in strict mode\n}"
+        },
+        {
+          "id": "transpilation-bundling",
+          "title": "Transpilation & Bundling",
+          "description": "Overview of Babel, Webpack, Vite, and build tools",
+          "details": "Learn about modern build tools, transpilation, and bundling concepts.",
+          "code": "// Babel configuration (.babelrc)\n{\n  \"presets\": [\n    [\"@babel/preset-env\"]\n  ],\n  \"plugins\": [\n    \"@babel/plugin-proposal-class-properties\",\n    \"@babel/plugin-transform-runtime\"\n  ]\n}\n\n// Webpack configuration (webpack.config.js)\nmodule.exports = {\n  entry: './src/index.js',\n  output: {\n    filename: 'bundle.js',\n    path: __dirname + '/dist'\n  },\n  module: {\n    rules: [\n      {\n        test: /\\.js$/,\n        exclude: /node_modules/,\n        use: {\n          loader: 'babel-loader'\n        }\n      }\n    ]\n  },\n  plugins: [\n    new webpack.ProvidePlugin({\n      $: 'jquery',\n      jQuery: 'jquery'\n    })\n  ]\n};\n\n// Vite configuration (vite.config.js)\nimport { defineConfig } from 'vite';\nimport react from '@vitejs/plugin-react';\n\nexport default defineConfig({\n  plugins: [react()],\n  build: {\n    rollupOptions: {\n      output: {\n        manualChunks: {\n          vendor: ['react', 'react-dom']\n        }\n      }\n    }\n  }\n});\n\n// Package.json scripts\n{\n  \"scripts\": {\n    \"build\": \"webpack --mode production\",\n    \"dev\": \"webpack serve --mode development\",\n    \"build:vite\": \"vite build\",\n    \"dev:vite\": \"vite\"\n  }\n}"
+        },
+        {
+          "id": "testing-fundamentals",
+          "title": "Testing Fundamentals",
+          "description": "Unit testing concepts and testing frameworks",
+          "details": "Learn about testing principles, test patterns, and modern testing frameworks.",
+          "code": "// Test structure (Jest example)\ndescribe('Math utilities', () => {\n  describe('add function', () => {\n    test('adds positive numbers', () => {\n      expect(add(2, 3)).toBe(5);\n    });\n    \n    test('adds negative numbers', () => {\n      expect(add(-2, -3)).toBe(-5);\n    });\n    \n    test('handles zero', () => {\n      expect(add(0, 0)).toBe(0);\n    });\n  });\n});\n\n// Async testing\ndescribe('API calls', () => {\n  test('fetches user data', async () => {\n    const user = await fetchUser(1);\n    expect(user.name).toBe('John');\n    expect(user.age).toBe(30);\n  });\n});\n\n// Mocking\nconst mockFetch = jest.fn();\nmockFetch.mockResolvedValue({ name: 'John', age: 30 });\n\n// Test setup and teardown\nbeforeEach(() => {\n  // Setup before each test\n  console.log('Test setup');\n});\n\nafterEach(() => {\n  // Cleanup after each test\n  console.log('Test cleanup');\n});\n\n// Test coverage\n// Run: npm test --coverage\n// Generates coverage report in coverage/\n\n// Integration testing\ndescribe('User flow', () => {\n  test('complete user registration flow', async () => {\n    const response = await registerUser({\n      name: 'John',\n      email: 'john@example.com',\n      password: 'password123'\n    });\n    \n    expect(response.status).toBe(201);\n    expect(response.data.user.name).toBe('John');\n  });\n});"
+        }
+      ]
+    }
+  ]
+}
